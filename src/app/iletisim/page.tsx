@@ -64,9 +64,7 @@ export default function IletisimPage() {
           </div>
         </section>
 
-        <section className="flex flex-col gap-1 text-xs text-slate-500 pt-2 border-t border-slate-100">
-          <p>Fiziksel Adres: <em>[ADRES]</em> · Ticari Bilgiler: <em>[ŞİRKET UNVANI]</em> · Vergi Dairesi: <em>[VERGİ DAİRESİ / NO]</em></p>
-        </section>
+
       </div>
     </article>
   );

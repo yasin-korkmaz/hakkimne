@@ -21,7 +21,7 @@ Bu doküman, **HakkımNe?** uygulamasının derleme, Cloudflare Pages üzerinde 
 2. **Depo Seçimi:** GitHub hesabınızı yetkilendirip `hakkimne` deposunu seçin.
 3. **Yapılandırma Ayarları (Build settings):**
    - **Framework preset:** `None` veya `Next.js Static`
-   - **Build command:** `npm run build:release` *(Not: Oranlar henüz resmi olarak doğrulanmadıysa `npm run build` kullanılır [DOĞRULANACAK])*
+   - **Build command:** `npm run build:release` *(Not: `src/config/rates.json` içindeki tüm dönemler `verified: true` değilse `npm run build` kullanılır; oranlar güncellenip doğrulandıktan sonra `build:release` ile yayına geçilmelidir.)*
    - **Build output directory:** `out`
    - **Root directory:** `/` (boş bırakın)
 4. **Ortam Değişkenleri (Environment variables):**
@@ -44,7 +44,7 @@ Bu doküman, **HakkımNe?** uygulamasının derleme, Cloudflare Pages üzerinde 
    - Cloudflare Universal SSL sertifikası alan adı bağlandığında otomatik olarak sağlanır ve yönetilir.
 3. **Kanonik Yönlendirme (Apex <-> WWW):**
    - Tek bir kanonik adres (`https://hakkimne.com` veya `https://www.hakkimne.com`) belirlenir.
-   - Diğer varyasyon, Cloudflare Dashboard > **Page Rules** veya **Bulk Redirects** [DOĞRULANACAK] üzerinden 301 kalıcı yönlendirme ile kanonik domaine aktarılır.
+   - Diğer varyasyon, Cloudflare Dashboard > **Page Rules** veya **Redirect Rules** (eski Page Rules'un yerini almıştır) üzerinden 301 kalıcı yönlendirme ile kanonik domaine aktarılır.
 
 ---
 
@@ -70,7 +70,7 @@ Statik yayın sırasında `public/_headers` dosyası Cloudflare Pages tarafında
 Canlı yayına çıkmadan veya `main` dalına merge etmeden önce:
 - [ ] `npm run check:rates` komutu hatasız geçiyor mu (`process.exit(0)`)?
 - [ ] `src/config/rates.json` içindeki tüm oranlar ve dönemler resmi HMB genelgesiyle dolduruldu ve `verified: true` yapıldı mı?
-- [ ] `src/config/rates.json` içindeki `source_url` resmi genelge URL'si mi (`DOĞRULANACAK` temizlendi mi)?
+- [ ] `src/config/rates.json` içindeki `source_url` alanları resmi HMB genelge URL'si ile dolduruldu mu?
 - [ ] `src/config/site.ts` dosyasında `ALLOW_INDEXING = true` olarak ayarlandı mı?
 - [ ] `npm test` çalıştırıldığında tüm testler başarılı mı?
 - [ ] `npm run lint` hatasız ve uyarısız geçiyor mu?

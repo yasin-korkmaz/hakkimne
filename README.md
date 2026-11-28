@@ -89,4 +89,6 @@ HakkımNe? üzerinde sunulan hesaplama sonuçları yalnızca genel bilgilendirme
 
 ## Lisans
 
-MIT [DOĞRULANACAK: Resmi açık kaynak lisansı teyit edilecek].
+© 2026 Yasin Korkmaz — Tüm Haklar Saklıdır.
+
+Bu yazılımın kaynak kodu, tasarımı ve içeriği özel mülkiyete aittir. İzinsiz kopyalanamaz, dağıtılamaz, değiştirilemez veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](./LICENSE) dosyasına bakınız.
