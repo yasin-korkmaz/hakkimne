@@ -1,0 +1,13 @@
+name: Zamanlanmış Cloudflare Build
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cloudflare Pages build tetikle
+        run: curl -X POST "${{ secrets.CF_PAGES_BUILD_HOOK }}"
