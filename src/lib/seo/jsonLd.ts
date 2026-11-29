@@ -1,4 +1,6 @@
+import { authors, type AuthorId } from "@/config/authors";
 import { siteConfig } from "@/config/site";
+import type { GundemPost } from "@/lib/gundem";
 
 /**
  * jsonLd.ts — Schema.org Yapısal Veri (JSON-LD) Üreteçleri
@@ -124,6 +126,55 @@ export function buildArticleSchema(params: {
     },
     datePublished: params.datePublished || siteConfig.lastContentUpdate,
     dateModified: params.dateModified || siteConfig.lastContentUpdate,
+    inLanguage: "tr-TR",
+  };
+}
+
+/**
+ * Gündem haber detay sayfaları için NewsArticle şeması üretir.
+ */
+export function buildNewsArticleSchema(post: GundemPost) {
+  const { frontmatter, slug } = post;
+  const authorEntry =
+    frontmatter.author in authors
+      ? authors[frontmatter.author as AuthorId]
+      : { name: frontmatter.author, url: "/hakkinda" };
+
+  const imagePath = frontmatter.image?.src ?? siteConfig.defaultOgImage;
+  const imageUrl = imagePath.startsWith("http")
+    ? imagePath
+    : `${siteConfig.siteUrl}${imagePath}`;
+
+  const authorUrl = authorEntry.url.startsWith("http")
+    ? authorEntry.url
+    : `${siteConfig.siteUrl}${authorEntry.url}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: frontmatter.title,
+    description: frontmatter.description,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${siteConfig.siteUrl}/gundem/${slug}/`,
+    },
+    image: [imageUrl],
+    author: {
+      "@type": "Person",
+      name: authorEntry.name,
+      url: authorUrl,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.siteName,
+      url: siteConfig.siteUrl,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteConfig.siteUrl}/logo.svg`,
+      },
+    },
+    datePublished: frontmatter.publishedAt,
+    dateModified: frontmatter.updatedAt || frontmatter.publishedAt,
     inLanguage: "tr-TR",
   };
 }
