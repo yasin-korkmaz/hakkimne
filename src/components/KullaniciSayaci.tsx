@@ -4,14 +4,14 @@
  * KullaniciSayaci.tsx — Canlı Hesaplama ve Kullanıcı Sayacı
  * Dayanak: WCAG 2.1 AA (canlı bölge), Cloudflare Workers D1 REST API.
  * Yüklenirken: Animasyonlu "---"
- * Hata anında: "14.800+" (Fallback)
+ * Hata anında: null (sahte veya sabit sayı gösterilmez)
  * Başarılı: "14.8K" (1000 üstü K formatı)
+ * Gerekçe ("use client"): Tarayıcıda fetch ile canlı sayaç verisi çekmek için gereklidir.
  */
 
 import React, { useEffect, useState } from "react";
 
 export const SAYAC_API_URL = "https://sayac.hakkimnedir.workers.dev/api/sayac";
-export const FALLBACK_COUNT = "14.800+";
 
 export function formatSayacDegeri(count: number): string {
   if (count < 1000) {
@@ -24,6 +24,7 @@ export function formatSayacDegeri(count: number): string {
 export default function KullaniciSayaci() {
   const [displayText, setDisplayText] = useState<string>("---");
   const [loading, setLoading] = useState<boolean>(true);
+  const [hasError, setHasError] = useState<boolean>(false);
 
   useEffect(() => {
     let isMounted = true;
@@ -57,7 +58,7 @@ export default function KullaniciSayaci() {
         }
       } catch {
         if (isMounted) {
-          setDisplayText(FALLBACK_COUNT);
+          setHasError(true);
           setLoading(false);
         }
       }
@@ -69,6 +70,10 @@ export default function KullaniciSayaci() {
       isMounted = false;
     };
   }, []);
+
+  if (hasError) {
+    return null;
+  }
 
   return (
     <span

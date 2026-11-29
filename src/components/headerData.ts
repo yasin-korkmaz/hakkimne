@@ -4,7 +4,6 @@ import {
   Calendar,
   Clock,
   Hourglass,
-  TrendingUp,
   ShieldCheck,
   Lock,
   Code2,
@@ -28,8 +27,7 @@ export const MORE_TOOLS = [
 ];
 
 export const TRUST_METRICS = [
-  { icon: TrendingUp, text: "Bu ay 14.800+ hesaplama" },
   { icon: ShieldCheck, text: `Mevzuat güncellendi: ${siteConfig.lastContentUpdate || "Eki 2026"}` },
-  { icon: Lock, text: "Veriler tarayıcıdan çıkmaz" },
-  { icon: Code2, text: "Açık kaynak & Ücretsiz" },
+  { icon: Lock, text: "Hesaplama girdisi kayıt yok" },
+  { icon: Code2, text: "Ücretsiz & KVKK uyumlu" },
 ];

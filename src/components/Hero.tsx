@@ -1,18 +1,17 @@
 import React from "react";
 import Link from "next/link";
 import {
-  TrendingUp,
   Wrench,
   CheckCircle2,
   ShieldCheck,
   Calculator,
   BookOpen,
 } from "lucide-react";
-import KullaniciSayaci from "./KullaniciSayaci";
+import HesaplamaSayaci from "./HesaplamaSayaci";
 
 /**
  * Hero.tsx — Ana Sayfa Karşılama ve Güven Metrikleri Bölümü
- * H1 ana başlık, alt başlık, 2 CTA butonu ve 4 adet güven istatistiği kartı içerir.
+ * H1 ana başlık, alt başlık, 2 CTA butonu ve güven istatistiği kartlarını içerir.
  * Dayanak: WCAG 2.1 AA ve LCP < 2.5s performans ilkeleri.
  */
 export default function Hero() {
@@ -20,14 +19,8 @@ export default function Hero() {
     stat: React.ReactNode;
     label: string;
     desc: string;
-    icon: typeof TrendingUp;
+    icon: typeof Wrench;
   }> = [
-    {
-      stat: <KullaniciSayaci />,
-      label: "Hesaplama Sayısı",
-      desc: "Bu ay kullanıcılar tarafından yapılan",
-      icon: TrendingUp,
-    },
     {
       stat: "8+",
       label: "Araç Sayısı",
@@ -37,7 +30,7 @@ export default function Hero() {
     {
       stat: "%100",
       label: "Tamamen Ücretsiz",
-      desc: "Açık kaynak, sıfır veri kaydı & reklamsız",
+      desc: "Veriler tarayıcında, kayıt yok",
       icon: CheckCircle2,
     },
     {
@@ -63,7 +56,7 @@ export default function Hero() {
 
       {/* Alt Başlık */}
       <p className="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
-        Kıdem ve ihbar tazminatını 30 saniyede güvenle hesaplayın. Verileriniz tarayıcınızdan çıkmaz.
+        Kıdem ve ihbar tazminatını 30 saniyede güvenle hesaplayın. Hesaplama girdileriniz (maaş, tarih) sunucumuza gönderilmez.
       </p>
 
       {/* CTA Butonları */}
@@ -87,8 +80,9 @@ export default function Hero() {
         </Link>
       </div>
 
-      {/* 4 Güven İstatistiği Kartı */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 w-full mt-6 text-left">
+      {/* Güven İstatistiği Kartları */}
+      <div className="grid grid-cols-2 md:grid-cols-3 has-[[data-sayac-kart]]:md:grid-cols-4 gap-3 w-full mt-6 text-left">
+        <HesaplamaSayaci />
         {STATS.map((item, idx) => {
           const Icon = item.icon;
           return (

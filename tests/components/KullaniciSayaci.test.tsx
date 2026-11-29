@@ -6,7 +6,8 @@
 import React from "react";
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { render, screen, waitFor } from "@testing-library/react";
-import KullaniciSayaci, { formatSayacDegeri, FALLBACK_COUNT } from "@/components/KullaniciSayaci";
+import KullaniciSayaci, { formatSayacDegeri } from "@/components/KullaniciSayaci";
+import HesaplamaSayaci from "@/components/HesaplamaSayaci";
 import Hero from "@/components/Hero";
 
 describe("formatSayacDegeri", () => {
@@ -21,7 +22,7 @@ describe("formatSayacDegeri", () => {
   });
 });
 
-describe("KullaniciSayaci Bileşeni", () => {
+describe("KullaniciSayaci ve HesaplamaSayaci Bileşenleri", () => {
   beforeEach(() => {
     vi.restoreAllMocks();
   });
@@ -38,26 +39,28 @@ describe("KullaniciSayaci Bileşeni", () => {
 
     render(<KullaniciSayaci />);
 
-    // Başlangıçta --- olmalı
     expect(screen.getByText("---")).toBeInTheDocument();
 
-    // API tamamlanınca 14.8K olmalı
     await waitFor(() => {
       expect(screen.getByText("14.8K")).toBeInTheDocument();
     });
   });
 
-  it("API hatası oluştuğunda '14.800+' fallback değerini göstermeli", async () => {
-    vi.spyOn(globalThis, "fetch").mockRejectedValueOnce(new Error("Ağ hatası"));
+  it("API hatası oluştuğunda KullaniciSayaci ve HesaplamaSayaci null dönerek gizlenmeli", async () => {
+    vi.spyOn(globalThis, "fetch").mockRejectedValue(new Error("Ağ hatası"));
 
-    render(<KullaniciSayaci />);
-
+    const { container: sayacContainer } = render(<KullaniciSayaci />);
     await waitFor(() => {
-      expect(screen.getByText(FALLBACK_COUNT)).toBeInTheDocument();
+      expect(sayacContainer.firstChild).toBeNull();
+    });
+
+    const { container: kartContainer } = render(<HesaplamaSayaci />);
+    await waitFor(() => {
+      expect(kartContainer.firstChild).toBeNull();
     });
   });
 
-  it("Hero bileşeninde hesaplama sayısı kartı içinde KullaniciSayaci render edilmeli", async () => {
+  it("Hero bileşeninde hesaplama sayısı kartı içinde HesaplamaSayaci render edilmeli", async () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValueOnce({
       ok: true,
       json: async () => ({ toplam: 14800 }),

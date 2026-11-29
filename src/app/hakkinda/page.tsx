@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Hakkında",
   description: "HakkımNedir? Bağımsız Kıdem ve İhbar Tazminatı Hesaplama Platformu",
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://hakkimnedir.com.tr/hakkinda" },
+  alternates: { canonical: "/hakkinda" },
 };
 
 /**

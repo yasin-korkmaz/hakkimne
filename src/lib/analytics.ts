@@ -91,6 +91,7 @@ export function setCookieConsent(granted: boolean): void {
  * Çerez onayı verildiğinde GA4 scriptini dinamik olarak <head> içine enjekte eder.
  */
 export function initGA(measurementId: string = GA_MEASUREMENT_ID): void {
+  if (!measurementId || measurementId === "G-XXXXXXXXXX") return;
   if (typeof window === "undefined") return;
   if (document.getElementById("ga4-script")) return;
 
