@@ -4,6 +4,8 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import NoticePeriodCalculator from "@/features/notice-period/NoticePeriodCalculator";
 import JsonLd from "@/components/JsonLd";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import {
   buildBreadcrumbSchema,
   buildWebApplicationSchema,
@@ -108,6 +110,8 @@ export default function IhbarSuresiPage() {
           </table>
         </div>
       </section>
+
+      <IlgiliGelismeler news={getRelatedNews("ihbar-suresi-hesaplama", 3)} />
     </div>
   );
 }

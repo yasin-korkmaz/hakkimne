@@ -5,6 +5,8 @@ import { siteConfig } from "@/config/site";
 import TrustBadge from "@/components/TrustBadge";
 import Calculator from "@/components/Calculator";
 import JsonLd from "@/components/JsonLd";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import {
   buildBreadcrumbSchema,
   buildWebApplicationSchema,
@@ -79,6 +81,8 @@ export default function IhbarTazminatiPage() {
           Detaylı hesaplama yöntemini incele →
         </Link>
       </div>
+
+      <IlgiliGelismeler news={getRelatedNews("ihbar-tazminati-hesaplama", 3)} />
     </div>
   );
 }

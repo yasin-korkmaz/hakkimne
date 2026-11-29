@@ -5,6 +5,8 @@ import { siteConfig } from "@/config/site";
 import TrustBadge from "@/components/TrustBadge";
 import Calculator from "@/components/Calculator";
 import JsonLd from "@/components/JsonLd";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import {
   buildBreadcrumbSchema,
   buildWebApplicationSchema,
@@ -81,6 +83,8 @@ export default function KidemTazminatiPage() {
           Detaylı hesaplama yöntemini ve kanun maddelerini incele →
         </Link>
       </div>
+
+      <IlgiliGelismeler news={getRelatedNews("kidem-tazminati-hesaplama", 3)} />
     </div>
   );
 }

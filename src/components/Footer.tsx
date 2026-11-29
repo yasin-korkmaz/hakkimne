@@ -15,6 +15,7 @@ const LEGAL_LINKS = [
   { href: "/kullanim-kosullari", label: "Kullanım Koşulları" },
   { href: "/hakkinda", label: "Hakkında" },
   { href: "/iletisim", label: "İletişim" },
+  { href: "/gundem", label: "Gündem" },
 ];
 
 export default function Footer() {

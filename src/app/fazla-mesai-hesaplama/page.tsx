@@ -4,6 +4,8 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import OvertimeCalculator from "@/features/overtime/OvertimeCalculator";
 import JsonLd from "@/components/JsonLd";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import {
   buildBreadcrumbSchema,
   buildWebApplicationSchema,
@@ -91,6 +93,8 @@ export default function FazlaMesaiPage() {
           </p>
         </div>
       </section>
+
+      <IlgiliGelismeler news={getRelatedNews("fazla-mesai-hesaplama", 3)} />
     </div>
   );
 }

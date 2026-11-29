@@ -4,6 +4,8 @@ import { siteConfig } from "@/config/site";
 import NetBrutForm from "@/components/NetBrutForm";
 import JsonLd from "@/components/JsonLd";
 import FAQSchema from "@/components/FAQSchema";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import { buildBreadcrumbSchema, buildWebApplicationSchema } from "@/lib/seo/jsonLd";
 
 export const metadata: Metadata = {
@@ -136,6 +138,8 @@ export default function NetBrutUcretPage() {
           ))}
         </div>
       </section>
+
+      <IlgiliGelismeler news={getRelatedNews("net-brut-ucret-hesaplama", 3)} />
     </div>
   );
 }

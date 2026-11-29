@@ -77,8 +77,8 @@ describe("MDX Blog Altyapısı Aşama 2 & 3 Testleri", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: "İstifa Eden İşçi Kıdem Tazminatı Alabilir mi? (2026 Güncel Rehber)" })
     ).toBeInTheDocument();
-    expect(screen.getByText("Kıdem Tazminatı")).toBeInTheDocument();
-    expect(screen.getByText("2026-11-08")).toBeInTheDocument();
+    expect(screen.getAllByText("Kıdem Tazminatı").length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText(/Son güncelleme: 8 Kasım 2026/i)).toBeInTheDocument();
     expect(screen.getByTestId("mdx-remote-mock")).toBeInTheDocument();
 
     const scripts = container.querySelectorAll("script[type='application/ld+json']");

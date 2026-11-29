@@ -4,6 +4,8 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import AnnualLeaveCalculator from "@/features/annual-leave/AnnualLeaveCalculator";
 import JsonLd from "@/components/JsonLd";
+import { IlgiliGelismeler } from "@/components/gundem/IlgiliGelismeler";
+import { getRelatedNews } from "@/lib/gundem";
 import {
   buildBreadcrumbSchema,
   buildWebApplicationSchema,
@@ -83,6 +85,8 @@ export default function YillikIzinPage() {
           (md. 53/5). İşten çıkışta kullanılmayan izin günleri ücrete çevrilir (md. 59).
         </p>
       </section>
+
+      <IlgiliGelismeler news={getRelatedNews("yillik-izin-ucreti-hesaplama", 3)} />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
+import { getCategoriesWithNews, getPublishedNews } from "@/lib/gundem";
 import { getAllPosts } from "@/lib/mdx";
 
 export const dynamic = "force-static";
@@ -66,5 +67,47 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticEntries, ...postEntries];
+  // 3. Gündem, Asgari Ücret Hub ve Yayındaki Haber/Kategori Rotaları
+  const news = getPublishedNews().filter((p) => p.frontmatter.noindex !== true);
+  const gundemLastMod =
+    news.length > 0
+      ? new Date(
+          news[0].frontmatter.updatedAt ??
+            news[0].frontmatter.publishedAt ??
+            siteConfig.lastContentUpdate
+        )
+      : new Date();
+
+  const gundemEntries: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/gundem/`,
+      lastModified: gundemLastMod,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/asgari-ucret/`,
+      lastModified: new Date(siteConfig.lastContentUpdate),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...news.map((item) => ({
+      url: `${baseUrl}/gundem/${item.slug}/`,
+      lastModified: new Date(
+        item.frontmatter.updatedAt ??
+          item.frontmatter.publishedAt ??
+          siteConfig.lastContentUpdate
+      ),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
+    ...getCategoriesWithNews().map((kategori) => ({
+      url: `${baseUrl}/gundem/kategori/${kategori}/`,
+      lastModified: gundemLastMod,
+      changeFrequency: "daily" as const,
+      priority: 0.7,
+    })),
+  ];
+
+  return [...staticEntries, ...postEntries, ...gundemEntries];
 }
