@@ -16,4 +16,17 @@ export const siteConfig = {
     provider: "cloudflare" as const, // Cloudflare Web Analytics (çerezsiz, KVKK & GDPR tam uyumlu)
     token: process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN || "",
   },
+
+  defaultOgImage: "/og-default.png",
+  gundem: {
+    homeCount: 4,
+    staleDays: 180,
+    seasonBanner: {
+      enabled: false,
+      text: "",
+      href: "",
+      startDate: "",
+      endDate: "",
+    },
+  },
 };
