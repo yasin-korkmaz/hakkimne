@@ -7,6 +7,7 @@ import { buildReceipt } from "@/lib/receipt/buildReceipt";
 import { buildNotices } from "@/lib/receipt/buildNotices";
 import { formatTRY } from "@/lib/utils/format";
 import { trackEvent } from "@/lib/analytics";
+import { siteConfig } from "@/config/site";
 import { Share2, ChevronDown } from "lucide-react";
 import ResultSummary from "./ResultSummary";
 import ReceiptTable from "./ReceiptTable";
@@ -125,8 +126,8 @@ export default function ResultScreen({
       {/* 3. Şimdi Ne Yapmalıyım? Eylem Kartı (pdf-content dışında) */}
       <NextStepsCard />
 
-      {/* 4. E-Posta / Lead Toplama Kartı (pdf-content dışında) */}
-      <LeadCapture />
+      {/* 4. E-Posta / Lead Toplama Kartı (pdf-content dışında; bayrak açıkken gösterilir) */}
+      {siteConfig.leadCaptureEnabled && <LeadCapture />}
     </div>
   );
 }

@@ -8,6 +8,7 @@ export const siteConfig = {
   contactEmail: "yasinkorkmaz.devtr@gmail.com",
   lastContentUpdate: "2026-10-21",
   allowIndexing: true, // Faz 4: Kontrollü yayın kapsamında arama motoru indekslemesi açık
+  leadCaptureEnabled: false, // Gerçek bir e-posta kayıt servisi bağlanana kadar kapalıdır
 
   // FAZ 8: Gizlilik Odaklı Analitik Altyapısı (Zero-PII & Cookieless)
   analytics: {
