@@ -1,82 +1,14 @@
 import React from "react";
 import Link from "next/link";
-import {
-  Scale,
-  FileText,
-  Calendar,
-  Clock,
-  Hourglass,
-  Wallet,
-  Percent,
-  Award,
-  ArrowUpRight,
-} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { ARACLAR } from "@/config/araclar";
 
 /**
  * AracGrid.tsx — 2x4 Araç Kartları Grid Bileşeni
- * 5 aktif hesaplayıcı ve 3 yakında eklenecek hesaplayıcı kartını listeler.
+ * 6 aktif hesaplayıcı ve 2 yakında eklenecek hesaplayıcı kartını merkezî katalogdan listeler.
  * Dayanak: Mobil uyum (grid-cols-2 md:grid-cols-4), WCAG 2.1 AA erişilebilirlik.
  */
 export default function AracGrid() {
-  const TOOLS = [
-    {
-      title: "Kıdem Tazminatı",
-      desc: "1475 md. 14 tavan ve giydirilmiş ücret hesabı",
-      href: "/kidem-tazminati-hesaplama",
-      icon: Scale,
-      isComingSoon: false,
-    },
-    {
-      title: "İhbar Tazminatı",
-      desc: "4857 md. 17 kademeli bildirim önelleri",
-      href: "/ihbar-tazminati-hesaplama",
-      icon: FileText,
-      isComingSoon: false,
-    },
-    {
-      title: "Yıllık İzin",
-      desc: "md. 53/59 hak ediş gün ve brüt/net ücreti",
-      href: "/yillik-izin-ucreti-hesaplama",
-      icon: Calendar,
-      isComingSoon: false,
-    },
-    {
-      title: "Fazla Mesai",
-      desc: "Haftalık 45 saat aşımı ve %50 zamlı saat ücreti",
-      href: "/fazla-mesai-hesaplama",
-      icon: Clock,
-      isComingSoon: false,
-    },
-    {
-      title: "İhbar Süresi",
-      desc: "Kıdeme göre ihbar haftası ve kesin bitiş tarihi",
-      href: "/ihbar-suresi-hesaplama",
-      icon: Hourglass,
-      isComingSoon: false,
-    },
-    {
-      title: "Net / Brüt Maaş",
-      desc: "Vergi dilimleri ve kümülatif matrah dönüşümü",
-      href: "/net-brut-ucret-hesaplama",
-      icon: Wallet,
-      isComingSoon: false,
-    },
-    {
-      title: "SGK Primi",
-      desc: "İşçi & işveren payı ve teşvik indirimleri",
-      href: "#",
-      icon: Percent,
-      isComingSoon: true,
-    },
-    {
-      title: "Emeklilik",
-      desc: "EYT, prim günü ve yaş haddi hesaplayıcı",
-      href: "#",
-      icon: Award,
-      isComingSoon: true,
-    },
-  ];
-
   return (
     <section aria-labelledby="araclar-baslik" className="w-full flex flex-col gap-4">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-100 pb-3">
@@ -94,7 +26,7 @@ export default function AracGrid() {
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-        {TOOLS.map((tool, idx) => {
+        {ARACLAR.map((tool, idx) => {
           const Icon = tool.icon;
 
           if (tool.isComingSoon) {
