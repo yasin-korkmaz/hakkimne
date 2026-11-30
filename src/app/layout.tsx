@@ -60,8 +60,8 @@ export const metadata: Metadata = {
     images: ["/og-default.png"],
   },
   icons: {
-    icon: "/favicon.png",
-    apple: "/apple-icon.png",
+    icon: "/favicon.png?v=2",
+    apple: "/apple-icon.png?v=2",
   },
 };
 

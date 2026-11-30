@@ -54,7 +54,7 @@ export default function Header() {
             width={180}
             height={40}
             priority
-            className="h-16 md:h-20 w-auto object-contain"
+            className="h-16 md:h-20 w-auto object-contain mix-blend-multiply"
           />
           <span
             className="hidden sm:inline-block text-slate-300 font-light text-xs"
