@@ -159,9 +159,9 @@ export function validateEditorialGates(
       const msg = formatRuleMessage(slug, "E17", `Gövde en az 40 kelime olmalıdır (mevcut: ${wordCount}).`);
       if (isPublished) errors.push(msg);
       else warnings.push(msg);
-    } else if (wordCount < 80 || wordCount > 600) {
+    } else if (wordCount < 150 || wordCount > 600) {
       warnings.push(
-        formatRuleMessage(slug, "E17", `Gövde uzunluğu önerilen 80-600 kelime aralığının dışında (${wordCount}).`)
+        formatRuleMessage(slug, "E17", `Gövde uzunluğu önerilen 150-600 kelime aralığının dışında (${wordCount}).`)
       );
     }
   }

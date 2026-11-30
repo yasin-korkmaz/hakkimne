@@ -6,7 +6,7 @@ import { validateGundemFrontmatter, type ValidateOptions } from "@/lib/gundemVal
  * Dayanak: Her kural için en az 1 geçerli (pass) ve 1 ihlal (fail) senaryosunun doğrulanması.
  */
 
-const VALID_BODY = Array.from({ length: 85 }, (_, i) => `kelime${i + 1}`).join(" ");
+const VALID_BODY = Array.from({ length: 155 }, (_, i) => `kelime${i + 1}`).join(" ");
 
 function makeValidFrontmatter(): Record<string, unknown> {
   return {
@@ -121,5 +121,15 @@ describe("validateGundemFrontmatter — E01..E17 Geçmez Senaryolar", () => {
     expect(res.errors).toEqual([]);
     expect(res.warnings.some((w) => w.includes("UYARI-A"))).toBe(true);
     expect(res.warnings.some((w) => w.includes("UYARI-B"))).toBe(true);
+  });
+
+  it("E17 uyarısı gövde 40-149 kelime aralığındayken tetiklenir", () => {
+    const shortBody = Array.from({ length: 100 }, (_, i) => `kelime${i + 1}`).join(" ");
+    const res = validateGundemFrontmatter(makeValidFrontmatter(), "kidem-tavani-guncellemesi", {
+      ...VALID_OPTS,
+      content: shortBody,
+    });
+    expect(res.errors).toEqual([]);
+    expect(res.warnings.some((w) => w.includes("E17") && w.includes("150-600"))).toBe(true);
   });
 });
