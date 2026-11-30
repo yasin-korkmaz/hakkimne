@@ -46,7 +46,7 @@ export default function Header() {
         <Link
           href="/"
           aria-label={`${siteConfig.siteName} - İş hayatında hakkını bil`}
-          className="inline-flex items-center gap-2.5 py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
+          className="inline-flex items-center py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
         >
           <Image
             src="/logo.png"
@@ -54,15 +54,18 @@ export default function Header() {
             width={180}
             height={40}
             priority
-            className="h-16 md:h-20 w-auto object-contain mix-blend-multiply"
+            className="h-9 md:h-11 w-auto object-contain mix-blend-multiply"
           />
+          <span className="font-extrabold text-xl md:text-2xl text-slate-900 tracking-tight ml-3">
+            Hakkım Nedir
+          </span>
           <span
-            className="hidden sm:inline-block text-slate-300 font-light text-xs"
+            className="hidden sm:inline-block text-slate-300 font-light text-xs ml-2.5"
             aria-hidden="true"
           >
             |
           </span>
-          <span className="text-xs font-medium text-slate-500 hidden sm:inline-block leading-none">
+          <span className="text-xs font-medium text-slate-500 hidden sm:inline-block leading-none ml-2.5">
             İş hayatında hakkını bil
           </span>
         </Link>

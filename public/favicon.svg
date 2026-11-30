@@ -1,12 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
-  <rect width="40" height="40" rx="10" fill="#0B1F33"/>
-  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="9.25" stroke="#123C68" stroke-width="1.5"/>
+  <style>
+    .primary { stroke: #1769E0; }
+    .accent { stroke: #059669; fill: #10B981; fill-opacity: 0.3; }
+    @media (prefers-color-scheme: dark) {
+      .primary { stroke: #60A5FA; }
+      .accent { stroke: #34D399; fill: #34D399; fill-opacity: 0.35; }
+    }
+  </style>
   <!-- Central Balance Pillar & Beam -->
-  <path d="M20 10V30" stroke="#1769E0" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M12 16H28" stroke="#1769E0" stroke-width="2" stroke-linecap="round"/>
-  <!-- Scales / Verification Marks -->
-  <path d="M12 16L9 22H15L12 16Z" fill="#4CC9B0" fill-opacity="0.25" stroke="#4CC9B0" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M28 16L25 22H31L28 16Z" fill="#4CC9B0" fill-opacity="0.25" stroke="#4CC9B0" stroke-width="1.5" stroke-linejoin="round"/>
+  <path class="primary" d="M20 7V33" stroke-width="3" stroke-linecap="round"/>
+  <path class="primary" d="M9 15H31" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Scales -->
+  <path class="accent" d="M9 15L5 23H13L9 15Z" stroke-width="1.8" stroke-linejoin="round"/>
+  <path class="accent" d="M31 15L27 23H35L31 15Z" stroke-width="1.8" stroke-linejoin="round"/>
   <!-- Base Pedestal -->
-  <path d="M15 30H25" stroke="#4CC9B0" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="accent" d="M13 33H27" stroke-width="3" stroke-linecap="round"/>
 </svg>
