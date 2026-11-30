@@ -48,16 +48,16 @@ export default function Header() {
           aria-label={`${siteConfig.siteName} - İş hayatında hakkını bil`}
           className="inline-flex items-center py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
         >
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1">
             <Image
               src="/logo.png"
               alt="Hakkım Nedir"
               width={180}
               height={40}
               priority
-              className="h-8 md:h-10 w-auto object-contain mix-blend-multiply"
+              className="h-14 md:h-18 w-auto object-contain -mr-4 md:-mr-5 mix-blend-multiply"
             />
-            <span className="font-extrabold text-xl md:text-2xl text-slate-900 tracking-tight">
+            <span className="font-extrabold text-2xl md:text-3xl text-slate-900 tracking-tight whitespace-nowrap">
               Hakkım Nedir
             </span>
           </div>
