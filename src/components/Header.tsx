@@ -48,19 +48,19 @@ export default function Header() {
           aria-label={`${siteConfig.siteName} - İş hayatında hakkını bil`}
           className="inline-flex items-center py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
         >
-          <div className="flex items-center gap-1">
-            <Image
-              src="/logo.png"
-              alt="Hakkım Nedir"
-              width={180}
-              height={40}
-              priority
-              className="h-11 md:h-14 w-auto object-contain -mr-3 md:-mr-4 mix-blend-multiply"
-            />
-            <span className="font-extrabold text-xl md:text-2xl text-slate-900 tracking-tight whitespace-nowrap">
-              Hakkım Nedir
-            </span>
-          </div>
+          <div className="flex items-center gap-0">
+  <Image
+    src="/logo.png"
+    alt="Hakkım Nedir"
+    width={180}
+    height={40}
+    priority
+    className="h-11 md:h-14 w-auto object-contain -mr-6 md:-mr-7 mix-blend-multiply"
+  />
+  <span className="font-extrabold text-xl md:text-2xl text-slate-900 tracking-tight whitespace-nowrap">
+    Hakkım Nedir
+  </span>
+</div>
           <span className="text-xs font-medium text-slate-500 hidden sm:inline-block leading-none ml-4 pl-4 border-l border-slate-200">
             İş hayatında hakkını bil
           </span>
