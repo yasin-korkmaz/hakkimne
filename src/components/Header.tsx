@@ -49,7 +49,7 @@ export default function Header() {
           className="inline-flex items-center gap-2.5 py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
         >
           <Image
-            src="/logo.jpg"
+            src="/logo.png"
             alt="Hakkım Nedir"
             width={180}
             height={40}
