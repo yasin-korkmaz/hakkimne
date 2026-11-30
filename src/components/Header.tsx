@@ -74,13 +74,13 @@ export default function Header() {
         <nav aria-label="Ana menü" className="flex items-center gap-1 sm:gap-2">
           <Link
             href="/rehber"
-            className="inline-flex items-center px-2.5 py-1.5 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 rounded-lg transition-colors min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
+            className="hidden sm:inline-flex items-center px-2.5 py-1.5 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 rounded-lg transition-colors min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
           >
             Rehber
           </Link>
           <Link
             href="/gundem"
-            className="inline-flex items-center px-2.5 py-1.5 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 rounded-lg transition-colors min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
+            className="hidden sm:inline-flex items-center px-2.5 py-1.5 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 rounded-lg transition-colors min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
           >
             Gündem
           </Link>
@@ -116,11 +116,28 @@ export default function Header() {
                     href={tool.href}
                     role="menuitem"
                     onClick={() => setIsOpen(false)}
-                    className="flex items-center px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors min-h-[40px]"
+                    className="flex items-center px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors min-h-[40px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
                   >
                     {tool.title}
                   </Link>
                 ))}
+                <hr className="my-1 border-slate-100 sm:hidden" />
+                <Link
+                  href="/rehber"
+                  role="menuitem"
+                  onClick={() => setIsOpen(false)}
+                  className="flex sm:hidden items-center px-3 py-2 text-xs font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors min-h-[40px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
+                >
+                  Rehber
+                </Link>
+                <Link
+                  href="/gundem"
+                  role="menuitem"
+                  onClick={() => setIsOpen(false)}
+                  className="flex sm:hidden items-center px-3 py-2 text-xs font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors min-h-[40px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0]"
+                >
+                  Gündem
+                </Link>
               </div>
             )}
           </div>
