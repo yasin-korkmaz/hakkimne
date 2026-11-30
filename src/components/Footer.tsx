@@ -26,7 +26,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center sm:items-start justify-between gap-4 border-b border-slate-100 pb-5">
           <div className="flex items-center gap-2.5">
             <img
-              src="/logo-icon.svg"
+              src="/icon.png"
               alt=""
               width="28"
               height="28"
