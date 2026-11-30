@@ -2,6 +2,7 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ChevronDown, Wrench } from "lucide-react";
 import { getAktifAraclar } from "@/config/araclar";
 import { siteConfig } from "@/config/site";
@@ -40,25 +41,21 @@ export default function Header() {
 
   return (
     <header className="w-full bg-transparent">
-      <div className="max-w-6xl mx-auto px-4 py-3 sm:py-3.5 flex items-center justify-between">
-        {/* Sol: Logo ve Slogan */}
+      <div className="max-w-6xl mx-auto px-4 py-2 sm:py-2.5 flex items-center justify-between">
+        {/* Sol: Logo */}
         <Link
           href="/"
           aria-label={`${siteConfig.siteName} - İş hayatında hakkını bil`}
-          className="inline-flex items-center gap-2.5 py-1 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
+          className="inline-flex items-center gap-2.5 py-0.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1769E0] min-h-[44px]"
         >
-          <img
-            src="/logo-icon.svg"
-            alt=""
-            width="28"
-            height="28"
-            className="w-7 h-7 shrink-0"
-            aria-hidden="true"
+          <Image
+            src="/logo.jpg"
+            alt="Hakkım Nedir"
+            width={180}
+            height={40}
+            priority
+            className="h-16 md:h-20 w-auto object-contain"
           />
-          <span className="text-lg font-extrabold tracking-tight leading-none">
-            <span className="text-[#0B1F33]">Hakkım</span>
-            <span className="text-[#1769E0]">Nedir?</span>
-          </span>
           <span
             className="hidden sm:inline-block text-slate-300 font-light text-xs"
             aria-hidden="true"

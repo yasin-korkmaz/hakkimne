@@ -60,13 +60,8 @@ export const metadata: Metadata = {
     images: ["/og-default.png"],
   },
   icons: {
-    icon: [
-      { url: "/logo-icon.svg", type: "image/svg+xml" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
-    shortcut: "/logo-icon.svg",
-    apple: "/logo-icon.svg",
+    icon: "/favicon.jpg",
+    apple: "/apple-icon.png",
   },
 };
 
