@@ -22,6 +22,7 @@ export function GundemBolumu({ news }: GundemBolumuProps) {
   if (news.length === 0) return null;
 
   const [manset, ...digerleri] = news;
+  const kucukHaberler = digerleri.slice(0, 3);
 
   return (
     <section
@@ -44,9 +45,9 @@ export function GundemBolumu({ news }: GundemBolumuProps) {
         <div>
           <HaberManset post={manset} />
         </div>
-        {digerleri.length > 0 && (
-          <div className="flex flex-col gap-4">
-            {digerleri.map((post) => (
+        {kucukHaberler.length > 0 && (
+          <div className="grid grid-cols-1 gap-4 lg:grid-rows-3">
+            {kucukHaberler.map((post) => (
               <HaberKarti key={post.slug} post={post} size="small" />
             ))}
           </div>

@@ -31,7 +31,7 @@ export function HaberKarti({ post, size = "standard" }: HaberKartiProps) {
 
   return (
     <article className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-200 hover:border-slate-300 hover:shadow-sm motion-reduce:transition-none motion-reduce:transform-none">
-      {frontmatter.image ? (
+      {!isSmall && frontmatter.image && (
         <Link
           href={`/gundem/${slug}`}
           tabIndex={-1}
@@ -47,13 +47,6 @@ export function HaberKarti({ post, size = "standard" }: HaberKartiProps) {
             className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:transform-none"
           />
         </Link>
-      ) : (
-        <Link
-          href={`/gundem/${slug}`}
-          tabIndex={-1}
-          aria-hidden="true"
-          className="block aspect-video w-full overflow-hidden bg-blue-50"
-        />
       )}
 
       <div className={isSmall ? "flex flex-1 flex-col p-4" : "flex flex-1 flex-col p-5"}>

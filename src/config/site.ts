@@ -19,7 +19,7 @@ export const siteConfig = {
 
   defaultOgImage: "/og-default.png",
   gundem: {
-    homeCount: 6,
+    homeCount: 4,
     staleDays: 180,
     seasonBanner: {
       enabled: false,
