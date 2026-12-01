@@ -57,8 +57,8 @@ export default function Header() {
     priority
     className="h-9 md:h-11 w-auto object-contain"
   />
-  <span className="font-extrabold text-lg md:text-xl text-slate-900 tracking-tight whitespace-nowrap">
-    Hakkım Nedir
+  <span className="font-extrabold text-lg md:text-xl tracking-tight whitespace-nowrap">
+    <span className="text-slate-900">Hakkım</span><span className="text-blue-600">Nedir?</span>
   </span>
 </div>
           <span className="text-xs font-medium text-slate-500 hidden sm:inline-block leading-none ml-4 pl-4 border-l border-slate-200">
