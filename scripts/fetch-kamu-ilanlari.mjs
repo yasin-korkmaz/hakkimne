@@ -100,34 +100,48 @@ function buildItem(rawTitle, basvuruUrl, extra = {}) {
 async function scrapeKariyerKapisi(browser) {
   const page = await browser.newPage();
   const collected = [];
+  let rawRows = [];
   page.on("response", async (res) => {
     try {
       if (res.request().method() === "OPTIONS") return;
       if (!(res.headers()["content-type"] || "").includes("application/json")) return;
       const data = await res.json();
       const list = Array.isArray(data) ? data : data?.searchIlan || data?.data || data?.items || data?.result || [];
-      if (!Array.isArray(list)) return;
-      for (const row of list) {
-        const title = row.ilanBaslik || row.baslik || row.ilanAdi || row.title || row.pozisyon;
-        if (!title) continue;
-        const url = "https://kariyerkapisi.gov.tr/isealim";
-        const detayText = [row.aciklama, row.ozet, row.ilanTuru, row.birimAdi].filter(Boolean).join(" — ");
-        const item = buildItem(String(title), url, {
-          kurum: row.kurumAdi || row.kurum || "",
-          detayMetni: detayText,
-          sartMaddeleri: detayText ? [detayText] : undefined,
-        });
-        if (item) {
-          if (row.basTarih) item.baslangicTarihi = String(row.basTarih).slice(0, 10);
-          if (row.bitTarih) item.bitisTarihi = String(row.bitTarih).slice(0, 10);
-          collected.push(item);
-        }
-      }
+      if (Array.isArray(list) && list.length > 0) rawRows = list;
     } catch {}
   });
   try {
     await page.goto("https://kariyerkapisi.gov.tr/isealim", { waitUntil: "networkidle2", timeout: 30000 });
     await sleep(1500);
+    for (const row of rawRows) {
+      const title = row.ilanBaslik || row.baslik || row.ilanAdi || row.title || row.pozisyon;
+      if (!title) continue;
+      let detailText = "";
+      if (row.guid) {
+        detailText = await page.evaluate(async (guid) => {
+          try {
+            const r = await fetch(`https://api.kariyerkapisi.gov.tr/api/ilan/GetIlanDetay?guid=${guid}`);
+            if (!r.ok) return "";
+            const d = await r.json();
+            return [d?.aciklama, d?.genelSartlar, d?.ozelSartlar, d?.bolumler, d?.ilanMetni]
+              .filter(Boolean).join(" ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+          } catch { return ""; }
+        }, row.guid);
+      }
+      const fallbackText = [row.aciklama, row.ozet, row.ilanTuru, row.birimAdi].filter(Boolean).join(" — ");
+      const fullDetail = detailText || fallbackText;
+      const bullets = fullDetail.split(/(?<=[.!?])\s+/).filter((s) => s.length > 20).slice(0, 4);
+      const item = buildItem(String(title), "https://kariyerkapisi.gov.tr/isealim", {
+        kurum: row.kurumAdi || row.kurum || "",
+        detayMetni: fullDetail,
+        sartMaddeleri: bullets.length ? bullets : [fallbackText],
+      });
+      if (item) {
+        if (row.basTarih) item.baslangicTarihi = String(row.basTarih).slice(0, 10);
+        if (row.bitTarih) item.bitisTarihi = String(row.bitTarih).slice(0, 10);
+        collected.push(item);
+      }
+    }
   } catch (e) {
     console.warn(`[uyari] Kariyer Kapısı: ${e.message}`);
   } finally {

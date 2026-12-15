@@ -14,6 +14,7 @@ import { KamuFilterForm } from "./KamuFilterForm";
 import { KamuPositionCard } from "./KamuPositionCard";
 import { KamuIlanlariTab, type KamuIlani } from "./KamuIlanlariTab";
 import { NitelikSozlukTab, type NitelikKoduItem } from "./NitelikSozlukTab";
+import { IlanDetayModal } from "./IlanDetayModal";
 import ilanlarRaw from "@/data/kamu-ilanlari.json";
 import kodlarRaw from "@/data/nitelik-kodlari.json";
 
@@ -32,6 +33,7 @@ type KamuTab = "ilanlar" | "matcher" | "sozluk";
 export function KamuHub() {
   const [activeTab, setActiveTab] = useState<KamuTab>("ilanlar");
   const [params, setParams] = useState<KamuFilterParams>(DEFAULT_PARAMS);
+  const [seciliIlan, setSeciliIlan] = useState<KamuIlani | null>(null);
 
   const { matches, summary } = useMemo(() => matchPublicPositions(params), [params]);
 
@@ -53,11 +55,11 @@ export function KamuHub() {
           return { ilan, etiket: "Bölüm Eşleşmesi" as const };
         }
         if (kodObj && (ilan.ogrenimDuzeyi === kodObj.duzey || ilan.ogrenimDuzeyi === "Karma") && ilan.nitelikKodlari.some((k) => genelKodlar.has(k))) {
-          return { ilan, etiket: "Genel Şart" as const };
+          return { ilan, etiket: "Genel Mezuniyet Şartı" as const };
         }
         return null;
       })
-      .filter((x): x is { ilan: KamuIlani; etiket: "Tam Kod Eşleşmesi" | "Bölüm Eşleşmesi" | "Genel Şart" } => x !== null)
+      .filter((x): x is { ilan: KamuIlani; etiket: "Tam Kod Eşleşmesi" | "Bölüm Eşleşmesi" | "Genel Mezuniyet Şartı" } => x !== null)
       .slice(0, 6);
   }, [params.graduationCode]);
 
@@ -161,6 +163,48 @@ export function KamuHub() {
             </div>
           </div>
 
+          {akilliIlanEslesmeleri.length > 0 && (
+            <div className="mb-8 space-y-3">
+              <div className="flex items-center gap-2">
+                <h3 className="text-base font-bold text-[#0B1F33]">
+                  Şu An Başvurabileceğin Güncel İlanlar
+                </h3>
+                <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-50 text-[#1769E0]">
+                  {akilliIlanEslesmeleri.length}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {akilliIlanEslesmeleri.map(({ ilan, etiket }) => (
+                  <button
+                    key={ilan.id}
+                    type="button"
+                    onClick={() => setSeciliIlan(ilan)}
+                    className="text-left bg-white border border-slate-200 hover:border-[#1769E0] rounded-xl p-4 space-y-2 transition-colors"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-xs font-semibold text-[#1769E0]">{ilan.kurum}</span>
+                      <span
+                        className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
+                          etiket === "Tam Kod Eşleşmesi"
+                            ? "bg-emerald-50 text-emerald-700"
+                            : etiket === "Bölüm Eşleşmesi"
+                            ? "bg-blue-50 text-[#1769E0]"
+                            : "bg-slate-100 text-slate-700"
+                        }`}
+                      >
+                        {etiket}
+                      </span>
+                    </div>
+                    <p className="text-sm font-bold text-[#0B1F33]">{ilan.baslik}</p>
+                    <p className="text-xs text-slate-500">
+                      {ilan.kontenjan} Kontenjan • {ilan.kpssPuanTuru} • Son: {ilan.bitisTarihi}
+                    </p>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
           {matches.length > 0 ? (
             <div className="space-y-4">
               {matches.map((item) => (
@@ -184,42 +228,12 @@ export function KamuHub() {
               </button>
             </div>
           )}
-
-          {akilliIlanEslesmeleri.length > 0 && (
-            <div className="mt-8 space-y-3">
-              <h3 className="text-base font-bold text-[#0B1F33]">
-                {params.graduationCode} Kodu İçin Akıllı İlan Eşleşmeleri ({akilliIlanEslesmeleri.length})
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                {akilliIlanEslesmeleri.map(({ ilan, etiket }) => (
-                  <div key={ilan.id} className="bg-white border border-slate-200 rounded-xl p-4 space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-semibold text-[#1769E0]">{ilan.kurum}</span>
-                      <span
-                        className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
-                          etiket === "Tam Kod Eşleşmesi"
-                            ? "bg-emerald-50 text-emerald-700"
-                            : etiket === "Bölüm Eşleşmesi"
-                            ? "bg-blue-50 text-[#1769E0]"
-                            : "bg-slate-100 text-slate-700"
-                        }`}
-                      >
-                        {etiket}
-                      </span>
-                    </div>
-                    <p className="text-sm font-bold text-[#0B1F33]">{ilan.baslik}</p>
-                    <p className="text-xs text-slate-500">
-                      {ilan.kontenjan} Kontenjan • {ilan.kpssPuanTuru} • Son: {ilan.bitisTarihi}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
         </div>
       )}
 
       {activeTab === "sozluk" && <NitelikSozlukTab />}
+
+      <IlanDetayModal ilan={seciliIlan} onClose={() => setSeciliIlan(null)} />
 
       <div className="mt-8 border-t border-slate-200 pt-4 flex items-center justify-between gap-3 text-xs text-slate-500">
         <div className="flex items-center gap-1.5">
