@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { Calendar, ExternalLink, MapPin, Users, X } from "lucide-react";
+import { Calendar, Check, Copy, ExternalLink, MapPin, Users, X } from "lucide-react";
 import type { KamuIlani } from "./KamuIlanlariTab";
 
 interface IlanDetayModalProps {
@@ -14,6 +14,8 @@ interface IlanDetayModalProps {
  * IlanDetayModal — Seçilen kamu ilanının tüm detaylarını gösteren erişilebilir modal.
  */
 export function IlanDetayModal({ ilan, onClose }: IlanDetayModalProps) {
+  const [copied, setCopied] = useState(false);
+
   useEffect(() => {
     if (!ilan) return;
     const onKey = (e: KeyboardEvent) => {
@@ -122,6 +124,12 @@ export function IlanDetayModal({ ilan, onClose }: IlanDetayModalProps) {
           ) : null}
         </div>
 
+        {(ilan.basvuruUrl || ilan.kaynakUrl).includes("kariyerkapisi.gov.tr") && (
+          <p className="text-xs text-slate-600 bg-blue-50/70 border border-blue-200 rounded-xl px-3.5 py-2.5">
+            Kariyer Kapısı&apos;nda e-Devlet ile giriş yaptıktan sonra kurum adını aratarak başvurabilirsiniz.
+          </p>
+        )}
+
         <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-end gap-3">
           <button
             type="button"
@@ -130,6 +138,20 @@ export function IlanDetayModal({ ilan, onClose }: IlanDetayModalProps) {
           >
             Kapat
           </button>
+          {(ilan.basvuruUrl || ilan.kaynakUrl).includes("kariyerkapisi.gov.tr") && (
+            <button
+              type="button"
+              onClick={() => {
+                navigator.clipboard?.writeText(ilan.kurum);
+                setCopied(true);
+                setTimeout(() => setCopied(false), 2000);
+              }}
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-[#0B1F33] text-xs sm:text-sm font-semibold min-h-[44px]"
+            >
+              {copied ? <Check className="w-4 h-4 text-emerald-600" aria-hidden="true" /> : <Copy className="w-4 h-4" aria-hidden="true" />}
+              {copied ? "Kopyalandı" : "Kurum Adını Kopyala"}
+            </button>
+          )}
           <a
             href={ilan.basvuruUrl || ilan.kaynakUrl}
             target="_blank"

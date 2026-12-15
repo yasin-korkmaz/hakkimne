@@ -1,8 +1,9 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import puppeteer from "puppeteer-core";
 
 const DATA_PATH = path.resolve(process.cwd(), "src/data/kamu-ilanlari.json");
+const KODLAR_PATH = path.resolve(process.cwd(), "src/data/nitelik-kodlari.json");
 const EDGE_PATH = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 const TR_MONTHS = {
   ocak: 1, şubat: 2, mart: 3, nisan: 4, mayıs: 5, haziran: 6,
@@ -55,6 +56,8 @@ function extractBolumler(text) {
   return list.filter((b) => l.includes(trLower(b)));
 }
 
+let VALID_KODLAR = new Set();
+
 function buildItem(rawTitle, basvuruUrl, extra = {}) {
   const id = canonicalId(rawTitle);
   if (!id) return null;
@@ -78,7 +81,7 @@ function buildItem(rawTitle, basvuruUrl, extra = {}) {
   const kpssPuanTuru = ogrenimDuzeyi === "Ortaöğretim" ? "KPSSP94"
     : ogrenimDuzeyi === "Önlisans" ? "KPSSP93"
     : ogrenimDuzeyi === "Lisans" ? "KPSSP3" : "KPSS Şartsız";
-  const codes = [...new Set(fullText.match(/\b[23467]\d{3}\b/g) || [])].slice(0, 10);
+  const codes = [...new Set((fullText.match(/\b\d{4}\b/g) || []).filter((c) => VALID_KODLAR.has(c)))].slice(0, 10);
   const bolumler = extractBolumler(fullText);
   const [y, m, d] = baslangicTarihi.split("-");
   const rgFallback = `https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/${y}/${m}/${y}${m}${d}-4.htm`;
@@ -107,12 +110,12 @@ async function scrapeKariyerKapisi(browser) {
       for (const row of list) {
         const title = row.ilanBaslik || row.baslik || row.ilanAdi || row.title || row.pozisyon;
         if (!title) continue;
-        const url = row.guid
-          ? `https://kariyerkapisi.gov.tr/isealim/ilan/${row.guid}`
-          : row.url || "https://kariyerkapisi.gov.tr/isealim";
+        const url = "https://kariyerkapisi.gov.tr/isealim";
+        const detayText = [row.aciklama, row.ozet, row.ilanTuru, row.birimAdi].filter(Boolean).join(" — ");
         const item = buildItem(String(title), url, {
           kurum: row.kurumAdi || row.kurum || "",
-          detayMetni: row.aciklama || row.ozet || `${row.ilanTuru || ""} ${row.birimAdi || ""}`.trim(),
+          detayMetni: detayText,
+          sartMaddeleri: detayText ? [detayText] : undefined,
         });
         if (item) {
           if (row.basTarih) item.baslangicTarihi = String(row.basTarih).slice(0, 10);
@@ -185,6 +188,8 @@ async function scrapeSbbWithPool(browser) {
 }
 
 async function main() {
+  const kodlar = JSON.parse(await readFile(KODLAR_PATH, "utf8"));
+  VALID_KODLAR = new Set(kodlar.map((k) => k.kod));
   const today = new Date().toISOString().slice(0, 10);
   const browser = await puppeteer.launch({ executablePath: EDGE_PATH, headless: "new", args: ["--no-sandbox"] });
   try {
