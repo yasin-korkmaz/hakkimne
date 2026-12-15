@@ -1,9 +1,10 @@
 "use client";
 
 /**
- * KamuHub.tsx — Kamu & KPSS Nitelik Kodları Ana Bileşeni
- * Kadro eşleştirme aracı, taban puan filtresi ve tercih rehberi sekmelerini yönetir.
- * Dayanak: ÖSYM KPSS Önlisans Kılavuzu ve WCAG 2.1 AA kuralları.
+ * KamuHub.tsx — Kamu İlanları, KPSS Kadro Eşleştirici ve Nitelik Kodu Merkezi
+ * Algoritma: Güncel kamu alım ilanları, P93 kadro eşleştirme motoru ve nitelik kodu
+ * sözlüğünü tek merkezde 3 sekmeli yapıda sunar.
+ * Dayanak: ÖSYM KPSS Kılavuzu ve WCAG 2.1 AA kuralları.
  */
 
 import React, { useState, useMemo } from "react";
@@ -11,7 +12,9 @@ import { KamuFilterParams } from "./types";
 import { matchPublicPositions } from "./kamuEngine";
 import { KamuFilterForm } from "./KamuFilterForm";
 import { KamuPositionCard } from "./KamuPositionCard";
-import { KamuGuideSection } from "./KamuGuideSection";
+import { KamuIlanlariTab } from "./KamuIlanlariTab";
+import { NitelikSozlukTab } from "./NitelikSozlukTab";
+import ilanlarRaw from "@/data/kamu-ilanlari.json";
 
 const DEFAULT_PARAMS: KamuFilterParams = {
   p93Score: undefined,
@@ -23,11 +26,23 @@ const DEFAULT_PARAMS: KamuFilterParams = {
   searchQuery: "",
 };
 
+type KamuTab = "ilanlar" | "matcher" | "sozluk";
+
 export function KamuHub() {
-  const [activeTab, setActiveTab] = useState<"matcher" | "guide">("matcher");
+  const [activeTab, setActiveTab] = useState<KamuTab>("ilanlar");
   const [params, setParams] = useState<KamuFilterParams>(DEFAULT_PARAMS);
 
   const { matches, summary } = useMemo(() => matchPublicPositions(params), [params]);
+
+  const ilanOzet = useMemo(() => {
+    const aktifler = ilanlarRaw.filter((i) => i.durum === "aktif");
+    const toplamKontenjan = aktifler.reduce((acc, i) => acc + (i.kontenjan || 0), 0);
+    return {
+      aktifSayi: aktifler.length,
+      toplamKontenjan,
+      sonGuncelleme: "15 Aralık 2026",
+    };
+  }, []);
 
   const handleReset = () => {
     setParams(DEFAULT_PARAMS);
@@ -35,38 +50,69 @@ export function KamuHub() {
 
   return (
     <div className="w-full">
-      {/* Sekme Seçici */}
-      <div className="flex border-b border-slate-200 mb-6 gap-2">
+      {/* Canlı Özet Metrikleri */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+        <div className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs flex items-center justify-between sm:flex-col sm:justify-center sm:text-center">
+          <span className="text-xs text-slate-500">Aktif İlan Sayısı</span>
+          <span className="text-xl font-extrabold text-[#0B1F33]">{ilanOzet.aktifSayi}</span>
+        </div>
+        <div className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs flex items-center justify-between sm:flex-col sm:justify-center sm:text-center">
+          <span className="text-xs text-slate-500">Toplam Kontenjan</span>
+          <span className="text-xl font-extrabold text-[#1769E0]">
+            {ilanOzet.toplamKontenjan.toLocaleString("tr-TR")}
+          </span>
+        </div>
+        <div className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs flex items-center justify-between sm:flex-col sm:justify-center sm:text-center">
+          <span className="text-xs text-slate-500">Son Güncelleme</span>
+          <span className="text-sm sm:text-base font-bold text-[#123C68]">
+            {ilanOzet.sonGuncelleme}
+          </span>
+        </div>
+      </div>
+
+      {/* 3 Sekmeli Seçici */}
+      <div className="flex flex-wrap border-b border-slate-200 mb-6 gap-1 sm:gap-2">
+        <button
+          type="button"
+          onClick={() => setActiveTab("ilanlar")}
+          className={`pb-3 px-3 sm:px-4 text-xs sm:text-sm font-bold border-b-2 transition-colors min-h-[44px] flex items-center ${
+            activeTab === "ilanlar"
+              ? "border-[#1769E0] text-[#1769E0]"
+              : "border-transparent text-slate-500 hover:text-slate-800"
+          }`}
+        >
+          Güncel Kamu İlanları
+        </button>
         <button
           type="button"
           onClick={() => setActiveTab("matcher")}
-          className={`pb-3 px-4 text-xs sm:text-sm font-bold border-b-2 transition-colors min-h-[44px] flex items-center ${
+          className={`pb-3 px-3 sm:px-4 text-xs sm:text-sm font-bold border-b-2 transition-colors min-h-[44px] flex items-center ${
             activeTab === "matcher"
               ? "border-[#1769E0] text-[#1769E0]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
-          Kadro & Puan Eşleştirme
+          KPSS Kadro &amp; Puan Eşleştirici
         </button>
         <button
           type="button"
-          onClick={() => setActiveTab("guide")}
-          className={`pb-3 px-4 text-xs sm:text-sm font-bold border-b-2 transition-colors min-h-[44px] flex items-center ${
-            activeTab === "guide"
+          onClick={() => setActiveTab("sozluk")}
+          className={`pb-3 px-3 sm:px-4 text-xs sm:text-sm font-bold border-b-2 transition-colors min-h-[44px] flex items-center ${
+            activeTab === "sozluk"
               ? "border-[#1769E0] text-[#1769E0]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
-          KPSS & Nitelik Kodları Rehberi
+          Nitelik Kodu Sözlüğü
         </button>
       </div>
 
+      {activeTab === "ilanlar" && <KamuIlanlariTab />}
+
       {activeTab === "matcher" && (
         <div>
-          {/* Filtreleme Formu */}
           <KamuFilterForm params={params} onChange={setParams} onReset={handleReset} />
 
-          {/* İstatistik ve Özet Çubuğu */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
             <div className="bg-white border border-slate-200 rounded-xl p-3 shadow-xs text-center">
               <span className="text-[11px] text-slate-500 block">Başvurulabilir Kadro</span>
@@ -88,7 +134,6 @@ export function KamuHub() {
             </div>
           </div>
 
-          {/* Kadro Listesi */}
           {matches.length > 0 ? (
             <div className="space-y-4">
               {matches.map((item) => (
@@ -97,7 +142,9 @@ export function KamuHub() {
             </div>
           ) : (
             <div className="bg-white border border-slate-200 rounded-xl p-8 text-center text-slate-500">
-              <p className="text-sm font-semibold text-slate-700 mb-1">Seçilen Kriterlere Uygun Kadro Bulunamadı</p>
+              <p className="text-sm font-semibold text-slate-700 mb-1">
+                Seçilen Kriterlere Uygun Kadro Bulunamadı
+              </p>
               <p className="text-xs text-slate-500 mb-4">
                 Lütfen filtreleri esnetmeyi veya 3001 genel kadrolarını dahil etmeyi deneyin.
               </p>
@@ -113,15 +160,16 @@ export function KamuHub() {
         </div>
       )}
 
-      {activeTab === "guide" && <KamuGuideSection />}
+      {activeTab === "sozluk" && <NitelikSozlukTab />}
 
-      {/* Güvenlik ve Gizlilik Bildirimi */}
       <div className="mt-8 border-t border-slate-200 pt-4 flex items-center justify-between gap-3 text-xs text-slate-500">
         <div className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500" />
           <span>Sıfır Sunucu Mimarisi: KPSS puanınız ve tercihleriniz yalnızca cihazınızda işlenir.</span>
         </div>
-        <span className="hidden sm:inline font-mono text-[11px] text-slate-400">ÖSYM P93 Veritabanı</span>
+        <span className="hidden sm:inline font-mono text-[11px] text-slate-400">
+          ÖSYM KPSS Veritabanı
+        </span>
       </div>
     </div>
   );

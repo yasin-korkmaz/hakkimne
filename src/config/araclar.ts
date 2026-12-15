@@ -8,6 +8,7 @@ import {
   Wallet,
   Percent,
   Award,
+  Building2,
 } from "lucide-react";
 
 /**
@@ -27,7 +28,7 @@ export type AracSlug =
   | "net-brut-ucret-hesaplama";
 
 export interface AracTanimi {
-  slug: AracSlug | "sgk-primi" | "emeklilik";
+  slug: AracSlug | "kamu" | "emeklilik";
   title: string;
   desc: string;
   href: string;
@@ -94,12 +95,12 @@ export const ARACLAR: readonly AracTanimi[] = [
     isComingSoon: false,
   },
   {
-    slug: "sgk-primi",
-    title: "SGK Primi",
-    desc: "İşçi & işveren payı ve teşvik indirimleri",
-    href: "#",
-    icon: Percent,
-    isComingSoon: true,
+    slug: "kamu",
+    title: "Kamu İlanları & KPSS",
+    desc: "Güncel kamu alımları ve nitelik kodu rehberi",
+    href: "/kamu",
+    icon: Building2,
+    isComingSoon: false,
   },
   {
     slug: "emeklilik",

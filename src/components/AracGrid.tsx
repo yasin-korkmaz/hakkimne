@@ -21,7 +21,7 @@ export default function AracGrid() {
           </p>
         </div>
         <span className="text-xs font-semibold text-slate-400">
-          6 Aktif / 2 Yakında
+          7 Aktif / 1 Yakında
         </span>
       </div>
 
