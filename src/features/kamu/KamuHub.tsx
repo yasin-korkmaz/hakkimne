@@ -12,9 +12,10 @@ import { KamuFilterParams } from "./types";
 import { matchPublicPositions } from "./kamuEngine";
 import { KamuFilterForm } from "./KamuFilterForm";
 import { KamuPositionCard } from "./KamuPositionCard";
-import { KamuIlanlariTab } from "./KamuIlanlariTab";
-import { NitelikSozlukTab } from "./NitelikSozlukTab";
+import { KamuIlanlariTab, type KamuIlani } from "./KamuIlanlariTab";
+import { NitelikSozlukTab, type NitelikKoduItem } from "./NitelikSozlukTab";
 import ilanlarRaw from "@/data/kamu-ilanlari.json";
+import kodlarRaw from "@/data/nitelik-kodlari.json";
 
 const DEFAULT_PARAMS: KamuFilterParams = {
   p93Score: undefined,
@@ -33,6 +34,32 @@ export function KamuHub() {
   const [params, setParams] = useState<KamuFilterParams>(DEFAULT_PARAMS);
 
   const { matches, summary } = useMemo(() => matchPublicPositions(params), [params]);
+
+  const akilliIlanEslesmeleri = useMemo(() => {
+    const kod = (params.graduationCode || "").trim();
+    const kodObj = (kodlarRaw as NitelikKoduItem[]).find((k) => k.kod === kod);
+    const bolumAnahtarlari = (kodObj?.bolumler || [])
+      .map((b) => b.toLocaleLowerCase("tr-TR"))
+      .filter((b) => b.length > 3 && !b.includes("tüm "));
+    const genelKodlar = new Set(["2001", "3001", "4001"]);
+
+    return (ilanlarRaw as KamuIlani[])
+      .map((ilan) => {
+        const text = `${ilan.baslik} ${ilan.detayMetni || ""} ${(ilan.bolumler || []).join(" ")}`.toLocaleLowerCase("tr-TR");
+        if (ilan.nitelikKodlari.includes(kod)) {
+          return { ilan, etiket: "Tam Kod Eşleşmesi" as const };
+        }
+        if (bolumAnahtarlari.some((b) => text.includes(b))) {
+          return { ilan, etiket: "Bölüm Eşleşmesi" as const };
+        }
+        if (kodObj && (ilan.ogrenimDuzeyi === kodObj.duzey || ilan.ogrenimDuzeyi === "Karma") && ilan.nitelikKodlari.some((k) => genelKodlar.has(k))) {
+          return { ilan, etiket: "Genel Şart" as const };
+        }
+        return null;
+      })
+      .filter((x): x is { ilan: KamuIlani; etiket: "Tam Kod Eşleşmesi" | "Bölüm Eşleşmesi" | "Genel Şart" } => x !== null)
+      .slice(0, 6);
+  }, [params.graduationCode]);
 
   const ilanOzet = useMemo(() => {
     const aktifler = ilanlarRaw.filter((i) => i.durum === "aktif");
@@ -155,6 +182,38 @@ export function KamuHub() {
               >
                 Filtreleri Sıfırla
               </button>
+            </div>
+          )}
+
+          {akilliIlanEslesmeleri.length > 0 && (
+            <div className="mt-8 space-y-3">
+              <h3 className="text-base font-bold text-[#0B1F33]">
+                {params.graduationCode} Kodu İçin Akıllı İlan Eşleşmeleri ({akilliIlanEslesmeleri.length})
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {akilliIlanEslesmeleri.map(({ ilan, etiket }) => (
+                  <div key={ilan.id} className="bg-white border border-slate-200 rounded-xl p-4 space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-xs font-semibold text-[#1769E0]">{ilan.kurum}</span>
+                      <span
+                        className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
+                          etiket === "Tam Kod Eşleşmesi"
+                            ? "bg-emerald-50 text-emerald-700"
+                            : etiket === "Bölüm Eşleşmesi"
+                            ? "bg-blue-50 text-[#1769E0]"
+                            : "bg-slate-100 text-slate-700"
+                        }`}
+                      >
+                        {etiket}
+                      </span>
+                    </div>
+                    <p className="text-sm font-bold text-[#0B1F33]">{ilan.baslik}</p>
+                    <p className="text-xs text-slate-500">
+                      {ilan.kontenjan} Kontenjan • {ilan.kpssPuanTuru} • Son: {ilan.bitisTarihi}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
           )}
         </div>

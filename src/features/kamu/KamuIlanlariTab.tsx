@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { ExternalLink, MapPin, Search, Users } from "lucide-react";
 import ilanlarRaw from "@/data/kamu-ilanlari.json";
+import { IlanDetayModal } from "./IlanDetayModal";
 
 export interface KamuIlani {
   id: string;
@@ -22,6 +23,8 @@ export interface KamuIlani {
   durum: "aktif" | "kapandi";
   kaynakUrl: string;
   ozetSartlar: string[];
+  bolumler?: string[];
+  detayMetni?: string;
 }
 
 const ILANLAR = ilanlarRaw as KamuIlani[];
@@ -54,6 +57,7 @@ export function KamuIlanlariTab() {
   const [kurumTuru, setKurumTuru] = useState<string>("Tümü");
   const [puanTuru, setPuanTuru] = useState<string>("Tümü");
   const [arama, setArama] = useState<string>("");
+  const [seciliIlan, setSeciliIlan] = useState<KamuIlani | null>(null);
 
   const filtrelenmis = useMemo(() => {
     const q = arama.trim().toLowerCase();
@@ -194,7 +198,13 @@ export function KamuIlanlariTab() {
                 </div>
 
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-xs">
-                  <span className="text-slate-500">Son: {ilan.bitisTarihi}</span>
+                  <button
+                    type="button"
+                    onClick={() => setSeciliIlan(ilan)}
+                    className="font-semibold text-[#0B1F33] hover:text-[#1769E0] min-h-[36px]"
+                  >
+                    Detayları Gör
+                  </button>
                   <a
                     href={ilan.kaynakUrl}
                     target="_blank"
@@ -214,6 +224,8 @@ export function KamuIlanlariTab() {
           Seçilen filtrelere uygun güncel kamu ilanı bulunamadı.
         </div>
       )}
+
+      <IlanDetayModal ilan={seciliIlan} onClose={() => setSeciliIlan(null)} />
     </div>
   );
 }

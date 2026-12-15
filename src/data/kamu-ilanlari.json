@@ -1,1208 +1,272 @@
 [
   {
-    "id": "savunma-sanayii-baskanligi-26-proje-bazli-sozlesmeli-personel-alacak20-kasim-21-",
-    "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK20 Kasım",
+    "id": "savunma-sanayii-baskanligi-26-proje-bazli-sozlesmeli-personel-alacak",
+    "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK20 Kasım - 21 Aralık",
+    "baslik": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "baslangicTarihi": "2026-11-20",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=T0PlP40vyUH8ueWl5N%2bgZq8V%2fBtWhTHxRuCs5R2l%2bekgg6MxiXjIDxvhOTBWrgkuBXlfvGAwqB78RqfdQVyInykB%2f08aT1cSJhiTPEg9GWLl9U9V6143OIXPSVYlQChd",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-118-kisilik-lisans-mezunu-personel-alicak15-",
+    "id": "turkiye-petrolleri-anonim-ortakligi-118-kisilik-lisans-mezunu-personel-alicak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Lisans",
     "kpssPuanTuru": "KPSSP3",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 118,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=juQG2yppcRxWvQagOliu6iTTIpQFc9DwJy6FiirHevaPx5CnIPLtGS7ibRY84PlHB1ntSJjsD1LnVCw%2fGqN%2b%2fqMB%2bjpoCb5LfQwSysNFKfw4COARVngvqC18JLVFcbMu",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Lisans düzeyi, KPSSP3 puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-23-kisilik-onlisans-mezunu-personel-alacak15",
+    "id": "turkiye-petrolleri-anonim-ortakligi-23-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Önlisans",
     "kpssPuanTuru": "KPSSP93",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 23,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VpWcz0Umd1fNXU6Jt8sl1yJC8ZL%2bue9dnfpPgWoOL3jTgjaIqfSwxZZGtnzNgTcEc%2f%2brONkULuogB89IApbOseJBhy6B6cK8%2fI%2bexzvNVg3kieBtuHBmS4%2bDN7QFdhcI",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Önlisans düzeyi, KPSSP93 puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-3-kisilik-onlisans-mezunu-personel-alacak15-",
+    "id": "turkiye-petrolleri-anonim-ortakligi-3-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 3 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 3 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Önlisans",
     "kpssPuanTuru": "KPSSP93",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 3,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y34%2fp02LwxbjFNBLqfC9eSP%2fpk%2bBnrpucjnRQ5eQXLRcBPcPrVCJ7GB%2bYVjgfkb61njlppr76JiIGtbratxgd4X6oLA8Dk%2ffaZoCj4ofa51vkPYs5nSPYHoGfihw8d8w",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Önlisans düzeyi, KPSSP93 puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-5-kisilik-onlisans-mezunu-personel-alacak15-",
+    "id": "turkiye-petrolleri-anonim-ortakligi-5-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Önlisans",
     "kpssPuanTuru": "KPSSP93",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 5,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Zx5sLJKUdnHvavSOISm7wsLx5WEEnmjdtzKQECNfRcsrxyEX%2fz1X%2f0ZEZsH0OOXSXk%2fMZUcrAO%2f3xGcRb%2f%2fwKh4a2VfTTVGTk6kJmg%2bBrBeZ3Sz1I9Hpx4kTWeO3nrLD",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Önlisans düzeyi, KPSSP93 puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-14-kisilik-onlisans-mezunu-personel-alacak15",
+    "id": "turkiye-petrolleri-anonim-ortakligi-14-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 14 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 14 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Önlisans",
     "kpssPuanTuru": "KPSSP93",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 14,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9LYYdm5v4SK8cEP01JIS%2fCaafM0bKLuhbS2b5AKMP1dbKKcblEf%2bdxQ89beM%2f2acMGvLgMKn2SuKhEtC6I8hHEAulVpHzzLZaklBJnKGQcEFDeqGfIiQGo4%2b5A2gNm15",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Önlisans düzeyi, KPSSP93 puan türü."
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-9-kisilik-onlisans-mezunu-personel-alacak15-",
+    "id": "turkiye-petrolleri-anonim-ortakligi-9-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 9 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK15 Aralık - 21 Aralık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 9 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Önlisans",
     "kpssPuanTuru": "KPSSP93",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 9,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nxW5PBHmKrn1Lyf3i%2fWWHwr2YoegsvExD2SIqELSVlLeBPSTaHApyLqscXXdtr%2fPo2dERwF0TgWmiZhWvYSLMf3gVZBnO46n%2fIAuClDKpsLHazC7wfIABcRhr6LNd9vj",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Önlisans düzeyi, KPSSP93 puan türü."
     ]
   },
   {
     "id": "adalet-bakanligi18-sozlesmeli-muhendis-alinacaktir",
-    "kurum": "ADALET BAKANLIĞI18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR.15 Aralık",
+    "kurum": "ADALET BAKANLIĞI18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR.",
     "kurumTuru": "Bakanlık",
-    "baslik": "ADALET BAKANLIĞI18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR.15 Aralık - 29 Aralık",
+    "baslik": "ADALET BAKANLIĞI18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR.",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [
+      "Adalet"
+    ],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
     "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uE2Fb849Yw9oheE4Lc2iWriY36MeFPbUrrWhGDea%2bpJPCQ4i%2bfYQnpB%2fg2mZhKat9knurwNsm%2fQn0aQoXsU%2fG8JN8DNFU37ihgSi1Zm5f6ydSOJValDxs1tpUC8%2bvXgG",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
     "id": "adalet-bakanligi22-sozlesmeli-bilisim-personeli-alinacaktir",
-    "kurum": "ADALET BAKANLIĞI22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.15 Aralık",
+    "kurum": "ADALET BAKANLIĞI22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.",
     "kurumTuru": "Bakanlık",
-    "baslik": "ADALET BAKANLIĞI22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.15 Aralık - 29 Aralık",
+    "baslik": "ADALET BAKANLIĞI22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [
+      "Adalet"
+    ],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
     "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AOQTKfoHnVAT%2bUBveCT%2b%2bTnWQ8VTANlntfqy5ctq07aobyb9m7Y9sCcWq26YK8qklgc1EYXiHAAtVE%2b%2bbH1JRzx%2bVdXBJ%2bWXOSHdHsEork5Xq0JhVPRbcKCa5ZewQbf5",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alacak15-aralik-30-aralik",
+    "id": "hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alacak",
     "kurum": "HACETTEPE ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK15 Aralık - 30 Aralık",
+    "baslik": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 3,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "bitisTarihi": "2026-12-30",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zU0n2DJjcLdnR94IL%2f16nR5%2bsGsPWGFQBHbdJfw%2frSuZXUcG3K8QGIh3WGNqxx98YvqbXKLbKrVmyv8Q6jXPGeRgnqLU8OyEzDs4H1I8%2fYTlonSjAv4R%2fKiSmEFM1X50",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak15-aralik-29-aralik",
+    "id": "mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak",
     "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK15 Aralık - 29 Aralık",
+    "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 2,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
     "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tO4dUeOxOCsJGRnh2%2b4c5HW1botiXagma0Xnx9HZz641i9ZpUNqLYtfxs8dgD6KS64MsvTpOtBEcReoEzITLAmnp8lEMJVE%2bmBVq4YHJ7SkFzCHzw53DDukYXqS%2fKnBV",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
     "id": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-47-engelli-ve-20-eski-hukumlu-",
-    "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK14 Ar",
+    "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK14 Aralık - 18 Aralık",
+    "baslik": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK",
     "istihdamTuru": "Kamu İşçisi",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nNPpHz9rMwva0R9I8LwuO6RM1WVdgwHDBMB%2bpC9DDdymWWK%2fj23vVp1ME0PQx9uAQvKqu4rqMM6%2bxtM%2b0za%2byXpYudrtwOFrlGzYnlBu37BfGAlT8EaFWbzPT5s5shou",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "siber-guvenlik-baskanligisozlesmeli-personel-alimi-ilani14-aralik-25-aralik",
-    "kurum": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI14 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI14 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oMT9T9khpsxpqllsg4Wn7BWjbW5KOHquCPkWnaJOP9ilIgJiGeGTZbEjsPJQxx7g8bYUWls08hkE34UKpSPZqYgxctF%2fDYxGmdlpsj6YoC9sIMJh5WCflSMPYMlfYPZ2",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ataturk-universitesi-5-sozlesmeli-personel-alacak14-aralik-28-aralik",
-    "kurum": "ATATÜRK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 5,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=50xpQWNdOmrsycxmTdnfg6bWwm9ZeBoiNsR32ztXf%2f3deZcRonBHwYqIJpvmClOTq8RBdVnXcdmZoeAgRbZlsRf6EjJ4FppEzpJox%2bEp4ONFYB3t%2fa0B94Krfh%2fKxw1J",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "gazi-universitesi-20-sozlesmeli-personel-alacak14-aralik-29-aralik",
-    "kurum": "GAZİ ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 20,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9Q9h05PFti7FxMZ8Q8nBIeX7D7a5itKBnEQepbv4NSrqnAielLzm%2fwBnyUvZRtfgDgwzGx6dcE5RKgVdF8VRP4xbnLQkk6gGbIjcUWyBGp6tFvjusqJ79IiJu6QkVBwe",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "orman-genel-mudurlugu-76-sozlesmeli-personel-alacak14-aralik-28-aralik",
-    "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 76,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BGj%2fGa8%2fr0eRzb30dmfXDLIGFNjepAyFHL5ddJrWGKdVk7VJGOfXztayADm%2frkh2MXxIKDXdyq7U2xiLTolPQd3ebjNEf9uc2eQZYDKDo9jgkfMlTvtQvXEPybZD7qPp",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "milli-savunma-bakanligihava-kuvvetleri-komutanligina-en-az-dort-yil-sureli-fakul",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL M",
-    "kurumTuru": "Bakanlık",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ14 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [
-      "2026"
+    "bolumler": [
+      "İşletme"
     ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8ni9sA%2bYH9rIBAgibG%2bNV7ZL4ORrHh01nkQmMzZXM1zb5pVtxA%2b%2b4uSAbpNKbiKCSZ85DaONlUVjzDWPSKYnfIEMFdDUR%2bGSppDijVW03GYmxlu1JVfuUdLAOvyWwAb7",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alacak6-ocak-20-ocak",
-    "kurum": "İPEKYOLU KALKINMA AJANSI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK6 Ocak - 20 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wiTokjItr%2fOQbvqZba7YER9r%2f3OyGH1WX0ZlrqBMgKItYMx9z7ZaTNqbGBfYxoRD%2fi%2fuqPVRY9CQq%2bEGF7rx15As0ze2ssq1nc%2fybzK3OVaxG1pTAbLqCbJHq1b2iV58",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "icisleri-bakanligisure-uzatim-ilani14-aralik-24-aralik",
-    "kurum": "İÇİŞLERİ BAKANLIĞISÜRE UZATIM İLANI14 Aralık",
-    "kurumTuru": "Bakanlık",
-    "baslik": "İÇİŞLERİ BAKANLIĞISÜRE UZATIM İLANI14 Aralık - 24 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9ZyGaEs%2fpltDoEO3lO3AbnC%2fEFtFUsfKV%2bxXgsy8jldP9Q3y4gasN1roTIkxG%2fqNU1dzwKxRDoNwW1NX9dNU7DnUehPK45gGTi9BiICEsR%2f5BKnuepSG%2bGRMuZGa5lml",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak14-aralik-20-aralik",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "kurumTuru": "Bakanlık",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 20 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 128,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=deD9B3sySG6towX0sea0ltzOmQPFWPuki%2fqUq%2bQwJjPQEnDxUILDuHDiI8czqiQpo8e%2b8HH69GX8tscxV4BYzo%2bZq%2fBvesgmpMg12rlEFMzx4w1F6Zg%2fSgbvoAzAeVJj",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turk-isbirligi-ve-koordinasyon-ajansi-baskanligi20-alan-uzmani-alacak14-aralik-2",
-    "kurum": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI20 ALAN UZMANI ALACAK14 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI20 ALAN UZMANI ALACAK14 Aralık - 23 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UOCvt5vlYJxMfs2W7BBLZt39UC3seaYVy%2frPDXqbtSEeng9M2MHq44g122hhkd%2bscMcE6gvTGA9OcVMW3sIWPvJBcnOYgUYB7lGEZ8ishe%2fAY00dN13bvhGdlu2BVSYB",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "hazine-ve-maliye-bakanligi-10-stajyer-muhasebat-kontroloru-alacak28-aralik-8-oca",
-    "kurum": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK28 Aralık",
-    "kurumTuru": "Bakanlık",
-    "baslik": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK28 Aralık - 8 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MfImFmoYZ5ILFJczzMM2nUubcz%2fLFtToo%2bzg2zRtj9KlYsCPGpJolbseE7vS2itHmvBRT5lSyhj0XgJVUiL6GehhkwosUuxkkkjZsjcCOx3sMI7A6nTr5tTcxZGR%2bgvu",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "marmara-universitesi-3-sozlesmeli-personel-alacak11-aralik-25-aralik",
-    "kurum": "MARMARA ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK11 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 3,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jfyQ5Z590hb%2b3DNgf2unUBNvbn6NUgUSTbdyJMEAx%2bkCd9IM%2fHhpAeIB8XOOwck%2b9JUTXgYwIQgNNVmDawOsmTOaGd%2fuAzwrWOWnW9iEUCNAOKQoivr084fzoxB0g6gR",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak11-aralik-25-ara",
-    "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK11 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0t2EWawIMjVRqC%2f%2bzEBV03NVRFKGhVVutoO%2fFVVaoY9WPU3mwGXpDibNEPldhl%2fEQT4FF%2fV%2b3WhXCB5NLV1cEvkbjVdH7ju4SGVyxDcQyG0pLng3K71wwkvPvsUOq%2f74",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bursa-teknik-universitesi-2-sozlesmeli-destek-personeli-alacak10-aralik-28-arali",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK10 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2c%2bfL9%2fp8oF6%2fj%2f5WTWxMZe1DTltRwWAcSq7gbEMCsCEWIQnonlDYlnVHl8p%2b5YY1OMEi%2bVmmFpkBYS6rfNaKI7a73YomBShL%2fc93mW0PcCJU3zLy2Gt6ke6i%2bYoSxA6",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alacak21-aralik-3",
-    "kurum": "NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK21 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK21 Aralık - 31 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Gna5jpLz5Si55LNVw6Z8qApp0RSQzRewfj1mQuc%2fK%2flsmVCtIvRGJ1rs4zN34PZxn3qTX78VHZsObxrrhXy7VlVuJlhWW70ptGShuF0VGurI3pJqQrKthV9hQ%2fBdNFtJ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "munzur-universitesi-10-sozlesmeli-personel-alacak9-aralik-23-aralik",
-    "kurum": "MUNZUR ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK9 Aralık - 23 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 10,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zyQh%2bJ3w69Q9%2b8XAanWrC1w2jze7MjMhE%2brX02ShM94LOwr6BBCM65V%2fW4typrJ5poEGWDkP27jruCqZcjIS6jglYoT9TbzLC%2f5bYdO38%2f11ziMyv57y6qAxsfQjboBE",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-uzman-erbas-temini",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ9 Aral",
-    "kurumTuru": "Bakanlık",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ9 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [
-      "2026"
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=98Hc%2b9s6LJM82CEui7vD1vGXwF4TKdA35wcVD6Y%2fkGTHWrTlPafp9hFowmJeTm%2bx4jPTvGEMVFkbySgCP5kDiCr5WykeTL1iwDWmGkCZIxkFtyfJB6esiyN7%2fRFz9qdb",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-sozlesmeli-er-temin",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ9 Ar",
-    "kurumTuru": "Bakanlık",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ9 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [
-      "2026"
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lPtaZ%2fxmohofz420GeVGtfvKMy5aGyE3lA5ktnkdBmUwrziKCQIEEMmS%2fTLvyHTLGJnCgFtrKqwOK8xDOqQo8k1krQ%2fhXKW7ozakWFt9erMK%2f4xDGZmh9AEl2CbR9Eya",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak8-",
-    "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 3 MÜFETTİŞ YARDIMCISI ALACAK8 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 3 MÜFETTİŞ YARDIMCISI ALACAK8 Aralık - 8 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IJ1V8DITvjQKNOwAtkH2NyAt71XqrM5Tj%2b%2fq6s1VBgvEzdQgQFWYNQUrApsp8rEq57Cm1eLhkRW%2fQ0m4HJLrciPTwK0lbhstzY%2bVTxIb5vEl4B%2fto88RFSpjG01Phtp4",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak8-aralik-22-a",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK8 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 23,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=INffz2axz6NhJ8cTN%2frbKQlx24SplzuOtUo%2fVfghalbSQPqBurHnsdw%2fCmWuZRTfXeh8U7pnmqoRrCL336uAn1XRWRjpLjuGLQBzV%2bScd5gVxuHSi5AV825WZSBlqTdi",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "sivas-bilim-ve-teknoloji-universitesi-2-adet-sozlesmeli-personel-alacak8-aralik-",
-    "kurum": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK8 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eMg%2b84%2bPbEZ9ZKaJDL8%2bTy6R2MF36haPckMXeG3ttlN8kAL5jwooCzrUN0M9lrccmToVwfZLHaL0On%2blsPMzgA5JW9gV859HMmsU2jzGtoVRAKNeC8FekUEGvh6rRLBZ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak16-aralik-30-aralik",
-    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
-    "kurumTuru": "Bakanlık",
-    "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI 6 SÖZLEŞMELİ RESTORATÖR ALACAK16 Aralık - 30 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 6,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2PYg5rvLfkTHUjoBjtZrj0eZu2mSM0JEV8KkgAS7UoUJ7J6DJEA9PsVdpYQrR3T10eHivTESB8HIBbrwdu5nIM9wxKn8h3cg5aVT%2bojDVZEeX4dczDaCDMbK0hJkWita",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "tarim-ve-orman-bakanligi-24-tarim-ve-orman-uzman-yardimcisi-alacak14-aralik-31-a",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI 24 TARIM VE ORMAN UZMAN YARDIMCISI ALACAK14 Aralık",
-    "kurumTuru": "Bakanlık",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 24 TARIM VE ORMAN UZMAN YARDIMCISI ALACAK14 Aralık - 31 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GEUvEtl%2bjSrCJbgrk6jwtQdTJ1aZIz7y9Roas9yE89oPpsXZTQXSwpucY7SVqZjhoXekFJRgv9%2fIVNJPawNgi2hHwKIISDK%2bethFCOWh7R1jvBMAhCZzOYPntOerhaRY",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak7-aralik-18-aralik",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK7 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK7 Aralık - 18 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0dbhu8A5ERbl3hAMYXIOWqEU3%2fHVukGTrcxWXWAVemoZoWfIeeKHFGgEXFm9H5sFlITRIXCDVHQfrmJUD7wus7XlnHTFTFK5poVyp4Aod8R2ecIqWQFKJDwneEi6t3bu",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "istanbul-universitesi-cerrahpasa-59-adet-sozlesmeli-personel-alacak5-aralik-22-a",
-    "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
-    "kurumTuru": "Üniversite",
-    "baslik": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK5 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 59,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GXBDaxt5rHMhvWJCA%2fT8dYsv9NdR1eMQ08ew8h8XUo8rwsGMj3Gvh51EhF8BQT0c0SlKKfhiYKIAEP7GTcBTI5tIt6TyPpDNceZS5t39v9wv3g%2bQ53xcnasyW6AWomZ2",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ankara-kalkinma-ajansi-2-surekli-isci-alacak25-aralik-11-ocak",
-    "kurum": "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK25 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK25 Aralık - 11 Ocak",
-    "istihdamTuru": "Kamu İşçisi",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hT5XCOKdDvjZOqaghWVM%2fxeiCdUPh%2fBq%2bexJpU3ANaQY%2f18lzYGuWhiiEr74raWjEkLVf9q3LD9RIbFHNEGpc9oOB6C0P7oSEodoHYTV1miDN2focwQXEDOoDqzpm7O6",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "emniyet-genel-mudurlugu-1-sozlesmeli-pilot-alacak14-aralik-18-aralik",
-    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "EMNİYET GENEL MÜDÜRLÜĞÜ 1 SÖZLEŞMELİ PİLOT ALACAK14 Aralık - 18 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SO78LmdULyB0ude54t2O%2fbRPICMIfsJCYLCTTKYNeowd4l3Tn%2bE5RDALzqJCXWJD%2fHQRG0R%2f88TB%2f%2bg7mhP83rifxyCct%2fpSgfQrqiTM0wLwajiAww4t52nAlFPBiPVp",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "selcuk-universitesi-18-sozlesmeli-personel-alacak4-aralik-21-aralik",
-    "kurum": "SELÇUK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK4 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 18,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wBqqvgarmR9sf2WICgXTYdFp8JcG85JgLsQHGNcHWfw3Lf%2bVOWBaxnOP6a5A5Tt63qpWKQrNTlZmlD4ZoqVGZMMZdEfxiWEAE%2fXImiFwlYUZXVqw4Wj%2bwx%2fqDwpHCt%2fe",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kuzey-anadolu-kalkinma-ajansi-4-alacak24-aralik-14-ocak",
-    "kurum": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK24 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK24 Aralık - 14 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XNO%2bwmAVvgV8Qhcoud4qI%2fPvqZx%2fN3R6YSjWdj1PW5qS06o%2flpKVe7vpkNSvRD2PZhpQer4rOboQ8bN9TKeGul%2b4cpIHqc4GbISAk%2f42s2goyD1Im8QXblwe1O%2bosJG7",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak3-aralik-17-aralik",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK3 Aralık - 17 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 14,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=U7fRbBrAlGNiy4T18QH7eILg6rZ3nPO54PUQZ54zVrTmL8n6dviCGJlbKRP530oMrDFk%2frjEpKD9qqrcBKhx20pzr2AanBpnQXBaPhnJBXbyO8lxYFlTSQp3YMSmIGSQ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-sozlesmeli-alan-uzmani-alac",
-    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI 11 SÖZLEŞMELİ ALAN UZMANI ALACAK2 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 11,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EM21iHoGnog9w%2bQG3HUVlR5JzM9%2f2v1N2FjfF%2b3oHcHXDR0E5X%2fuUiYove63Cun%2fjn19ILI%2bTjf3Y5AeIuWK8%2bFEZAu75wjGNRR%2fVCn%2bMDBuYRI7O6XYwaDHq%2boUNwAM",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak13-ocak-20-ocak",
-    "kurum": "GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK13 Ocak",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK13 Ocak - 20 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tLpjjI1dlSPw6e9xy73Q%2fUA53klwdug9Bz3tlHl9mxEAKPB8EVynLRm39XSv4%2fMgETd0NWebugyho0zOtBg58xQ5kHONELgMtOwaQC4OMabY6t5JEC1umYUq5vhwvAWF",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak30-kasim-15-arali",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 7 SÖZLEŞMELİ PERSONEL ALACAK30 Kasım - 15 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 7,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J12TgH6HNWw1oXXagDuRjLnL8k15zCIW%2f52NhDteFWb9tM0HdMsdWxz2De598Bp2a0XIvETxK9uO2FqwuvfRj%2bxJYoKdA8LLrO66PW6q8IHnr3g0nSfrQhJgsXvm%2fv9B",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "saglik-bakanligi-35-mufettis-yardimcisi-alacak21-aralik-31-aralik",
-    "kurum": "SAĞLIK BAKANLIĞI 35 MÜFETTİŞ YARDIMCISI ALACAK21 Aralık",
-    "kurumTuru": "Bakanlık",
-    "baslik": "SAĞLIK BAKANLIĞI 35 MÜFETTİŞ YARDIMCISI ALACAK21 Aralık - 31 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2eMQv7SgpjXhPOaloOXBnJXGqL2Ne47%2ffZucZvA4JJ%2bz6HK77lPxjh%2f7L%2fsoMOKRi1X4n6gZOj%2fhNLhH9f%2f5ffNozsC%2bLGQB%2btfyhLJ770RolRdFVe2ESQf6QciSELwY",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "hakimler-ve-savcilar-kurulu-8-memur-alacak14-aralik-18-aralik",
-    "kurum": "HAKİMLER VE SAVCILAR KURULU",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK14 Aralık - 18 Aralık",
-    "istihdamTuru": "657 Kadrolu",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 8,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nbYPMsJvir6fvueX8JkVAHqRqxbqB70PokiKN0UPgUcLAU%2bGgCSp7xowcDT1f9Ag47mIcE4CPTUdvMjPa171VAvVLjm8CU4sVGC%2bVOmsUUvD8aJc1eOadiGM9CGWdpiD",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-su-enstitusu-1-alacak26-kasim-25-aralik",
-    "kurum": "TÜRKİYE SU ENSTİTÜSÜ 1 ALACAK26 Kasım",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE SU ENSTİTÜSÜ 1 ALACAK26 Kasım - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j4qGL9DaJn033gzUPI7xW7%2bywH1SDcvPIUJV9y1C2HFU%2byP91iGchmwhkn4Xw1mMCFKa5LqUrk5RwAxiUHPbNuqdr7Rt8AWN%2fASHY0H0Ea2XevSCwyFpZBb6mgQ8rN3b",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "rekabet-kurumu-baskanligi-55-rekabet-uzman-yardimcisi-alacak7-aralik-21-aralik",
-    "kurum": "REKABET KURUMU BAŞKANLIĞI 55 REKABET UZMAN YARDIMCISI ALACAK7 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "REKABET KURUMU BAŞKANLIĞI 55 REKABET UZMAN YARDIMCISI ALACAK7 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ebdeRLkrWGKusX2zFsSPuRNRjmgRwgHMqm5W0gl38YrK%2fugsXuhIYmDbSeVnK6o2lbn7slKsJawOfBlClilNSRl0CU48w5sImIBHkaxGiUBfwg%2bzTbzU%2fFMoHF7BhmzN",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kultur-ve-turizm-bakanligi-20-uzman-yardimcisi-alacak9-aralik-23-aralik",
-    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI 20 UZMAN YARDIMCISI ALACAK9 Aralık",
-    "kurumTuru": "Bakanlık",
-    "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI 20 UZMAN YARDIMCISI ALACAK9 Aralık - 23 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RMd8W014%2bpvxZ45MCVequRN2NKL7IYkoR0F7x1PwT5SsH%2fW0oolvOI0tcnRPJb%2fqwUKChyrK69kUj72wCZzwGh1Js%2bukHaaQ71Z40ZM%2bd2SF4Xtn5mNglGBtVwmAdQJy",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alacak7-aralik-18-arali",
-    "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI 50 MÜFETTİŞ YARDIMCISI ALACAK7 Aralık",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI 50 MÜFETTİŞ YARDIMCISI ALACAK7 Aralık - 18 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YVy%2fINawXBMRT0sEz7CQ8j57AFrO6m3tSXuKG1XUKmYCIcZpY0G0EOEP0wxGSH5aX3WExlp3LJJdl9G9XrOCMNJgJuPcdomJk4KNAXGEzYw3xpoQBOZKIaHZvokpOKRv",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "dicle-kalkinma-ajansi-4-sozlesmeli-uzman-personel-alacak4-aralik-18-aralik",
-    "kurum": "DİCLE KALKINMA AJANSI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK4 Aralık - 18 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 4,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zTbq1CrLBrSr0N7npoEFGo%2bCPR1ZFZbgW1BDz2PJ21OPz6wMAX1iBF7caN8Kg5YNUMG31IicJSfFhPaxdRBF1w6YBDxaJb%2fIj6wx3gZnjZ0l0RIo0yOKr15QPSD1Xpol",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "giresun-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ffL8FBkqiFvurTHoJJ20YE6ZdKKlHWA0AbhqyR%2bgCKKSYDLEyTibtNYHhrZPb%2bqRLNdujnP1dXgBU8Q81nVXOWCj9cb7uy8nUm6ytNtzKPZed%2foPMGVIq0lf238pUXa%2b",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "orta-dogu-teknik-universitesi-30-arastirma-gorevlisi-alacak",
-    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 30 ARAŞTIRMA GÖREVLİSİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 30 ARAŞTIRMA GÖREVLİSİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=t1a7E9eG9Mbdl8OPzdGDgFQzExVqz2nYGnGrPTofI%2fUeYas8vDQjSjok57%2f%2b2w2b7t9IOmy7f7izd5SdEfWC8yuNmYAWZU86hrFgEEsfH0u1lCWvTYoVok7vbJbqveYf",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "orta-dogu-teknik-universitesi-5-uygulamali-birim-ogretim-elemani-alacak",
-    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SA1fYzdjHND%2f26juUSZw%2fnppC0qbjO7gBL4st6oKeRiMVCdqZ0awWWiWhICGjI8S7wnxZxVNHhuGnZJVH7orFhc6FxA3OB2tyNHgfbjydQcxnJP7ur1Z2f7dDZMD17yo",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "orta-dogu-teknik-universitesi-4-ogretim-uyesi-alacak",
-    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9DtyNMBkYxnf0DWh%2bQdqfLAMBz2BLXGRD6ynOpsPm76wB3ts1%2f1%2bzJW1lc9lw8RRi5mx9F1OPr0FMcXfec1NNgPjgaLbqJ%2bL1SctMicSzoqEW2rdnT26C1S06hytF0ks",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "suleyman-demirel-universitesi-6-ogretim-uyesi-alacak",
-    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
+    "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ApHp6Td17DH7WuL%2bIC3YlQHaJvngxjJIve9STWu%2bNqEZOKVAjOQNFNYiVsXrBoqehDlOra1gzpL6P0NYIsOO9VbNRHcGwRsdfenCaYbHqxNmKCuDUGUId3yImJ0avoL7",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "suleyman-demirel-universitesi-7-ogretim-elemani-alacak",
-    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i7bUhU2C7Y72cslAQF2zNGeiCBxKx3SfBmvoWN8LfvX%2b7YVcoohQ7vUZKW7D%2fMPxxpitNKjNe5oCVFhSgUzcVwxJ0rRo89H5UvGKs3hQjnpXkGMLuIP%2f7N55%2bWv22MgQ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "sirnak-universitesi-6-ogretim-uyesi-alacak",
-    "kurum": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f7AMl8Nv6DBNbkv9paMydrzVcrVKG0PTBz2oLYGIX9jmVvxuoA75PtAxNbljV%2bsPJFiShi8zK3i9wH5EG9AhKiHPnQ3m0ZeSReSmMOlsN1e1uSJzTJokXHVR3rNihMRX",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kafkas-universitesi-kafkas-universitesi-24-ogretim-elemani-alacak",
-    "kurum": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6VmyDIyQvGVtd5JHKOE4XMstSWr6go%2ffPCgZYTh3ESIlLeQypHrbA6YGk%2bMtla%2biZePeeampdlrsWChafihT%2fPtwIGHzulACu8ITsTAdCTxUYFl4tBNEjY4cR%2biNFsXE",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "balikesir-universitesi-5-ogretim-uyesi-alacak",
-    "kurum": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bc0grOlcT03ayCLR%2bFCls5f5ESWde0%2bhIprVs%2friXs4h1yCcgztxKrrVwJMrxrK4NAtStK%2f%2bTY6sbBgNLgThA1YRdjGit7Xffx1hPYitKDS4UgBXRXJe89jx%2bbbbwu%2fN",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1215,34 +279,128 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JtzCi5pPGkqBl7tI7yw%2bf16I%2bcyn%2bQKRrY7uOTNrcZ1NR3zNnTYdeuQ0ZLpaO7VQvSto7aaOG35qzZBh0x17lrFS28iB6F7mKTc6qHuAP1b79dAXIlZUI5edsFlxgmVi",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-edildi",
-    "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "id": "ataturk-universitesi-5-sozlesmeli-personel-alacak",
+    "kurum": "ATATÜRK ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 5,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "gazi-universitesi-20-sozlesmeli-personel-alacak",
+    "kurum": "GAZİ ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 20,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "orman-genel-mudurlugu-76-sozlesmeli-personel-alacak",
+    "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 76,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "milli-savunma-bakanligihava-kuvvetleri-komutanligina-en-az-dort-yil-sureli-fakul",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL M",
+    "kurumTuru": "Bakanlık",
+    "baslik": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [
+      "2026"
+    ],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-12",
-    "bitisTarihi": "2026-12-26",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=39fDdTvnpVjIXPEQ8m43VLMa0BwE52Qj91kDCsKxqZw7MIG%2bMo%2bCVZHX01mbfJVxc27Le2DtPQNOHdsY07bDHOKGgIK%2bax%2fI%2fUyyU1xyK%2f5wPcrxmuGCOhduL7hMRwo1",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alacak",
+    "kurum": "İPEKYOLU KALKINMA AJANSI",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 2,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-01-06",
+    "bitisTarihi": "2027-01-20",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1255,74 +413,38 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-24",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yc3455PC%2b9bmKkMbpZjRDVVnqY4ENhCv9cni%2fE8dsLFJaffwGKLjO%2fuV671QX9SV5h2lXXCDBjR01S0vOI8sZQv%2fEnTv7tXb85ns0KiLdbmztoNsxdO2rHnVhEMgG%2fxv",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "kirklareli-universitesi-25-ogretim-elemani-alacak",
-    "kurum": "KIRKLARELİ ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "KIRKLARELİ ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-12",
-    "bitisTarihi": "2026-12-26",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4umLHS%2bBYKer%2fCEH%2fMfIlC5AdlWhvs2IATA8ySQlBReQgGqfEq3VNgDyEjj8UwktWLoooj5UMCjzR2xVQscGae0%2fow4pqy%2fM%2bo3Zhx8hX7xw%2bxoC%2b%2fCoC7PtBX2XAWdv",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bogazici-universitesi-5-ogretim-uyesi-alacak",
-    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-11",
-    "bitisTarihi": "2026-12-25",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2biLYj2YcRmwg59dQ9STJoNnyXwZuQI2TigKKHV3W%2bKXxz51IvB8v8gX2f9hd4nXgnVpQdEATA9q%2beBID5bYd1LWIyp0Y97ZopHrZnepkpXW3%2brY5%2bPnEuVTd9poEREVR",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "hazine-ve-maliye-bakanligi-10-stajyer-muhasebat-kontroloru-alacak",
-    "kurum": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
+    "id": "tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak",
+    "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "kurumTuru": "Bakanlık",
-    "baslik": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
+    "baslik": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 128,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-28",
-    "bitisTarihi": "2027-01-08",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-20",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pbVVeLkFhqlW%2bCBypT0dsbwbPsQrPO3VwuVXDxwNZfnkwtTRedcEABHoj9Dt6LcIX9uEm0XdgeJnW9XC4zDAvlv2zsHovUZRXgTrmsvSaZYZF8gqx2WuGGL2rkWQlQwZ",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1335,74 +457,106 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-23",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYnZ9Ye83QYtBDe3f%2bV%2fRKvEN7Jo5Zw6r%2fO4%2f3aw5gzmdyoYnQCmDznVDJWgIAyknEvcpj2s3xCoFbeDwMB6xyKhmNwafWQwFw1j3qzTvwbVFUTtee%2fny8Swy0iCqqPn",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "ankara-haci-bayram-veli-universitesiiptal-ilani",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
+    "id": "hazine-ve-maliye-bakanligi-10-stajyer-muhasebat-kontroloru-alacak",
+    "kurum": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
+    "kurumTuru": "Bakanlık",
+    "baslik": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [
+      "Maliye"
+    ],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
+    "baslangicTarihi": "2026-12-28",
+    "bitisTarihi": "2027-01-08",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=M9aVZLhOgyVAZx36pmzbQ6TeX3Tt%2fQY3zavnr93GjsIK1F9nDQsX4YkvFcTVNnD1SIdbKCDqh%2b3HGN98ATAa0kcYlrQ%2fZ2Ti%2b9Tt6ISt2RQzeVVRa5pOWE%2fdjIdOasrT",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "marmara-universitesi-3-sozlesmeli-personel-alacak",
+    "kurum": "MARMARA ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 3,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
+    "baslangicTarihi": "2026-12-11",
+    "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fo%2bg%2fwCXPq4k%2beKSysnmAl8SUJlKQyfivgp%2fTigXVUSlzjdzZRar2P7slQ4EU7obfQx60BRI6jMKidp8NnGSEhqXylnkoKbf8ABPbM28IToRvC2R1K8QvrdW5ZMtTDke",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "alanya-alaaddin-keykubat-universitesi-3-ogretim-elemani-alacak",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "id": "canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak",
+    "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 2,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-11",
+    "bitisTarihi": "2026-12-25",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bursa-teknik-universitesi-2-sozlesmeli-destek-personeli-alacak",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 2,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
+    "bitisTarihi": "2026-12-28",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0IgHVCA6Siuik5kt1FbvegkGYb1BYlKnZThNDlwS8hT9lCGLQoLSQkzoVlUk0ndwsikRQDA9gPtTKUljCwFQMkyIRl61FIqz7Vt5iobNXeDzFpvdyjSkpiMh3BbK2W%2fy",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1415,214 +569,88 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [
+      "İşletme"
+    ],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-21",
     "bitisTarihi": "2026-12-31",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=B8YVHqm4ygFMPk2xhpfP0FNG%2bCXwlkTyxxbl82KEORoVNFBvkbGS30lqZzqPu1gQAxEtK0vvdq7N6ZO6gj4aNPO8UeJKdApzsUxf6L2%2bQu%2fYqDYC7b%2b8jVQz1sMOTrZA",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "sinop-universitesi-7-ogretim-uyesi-alacak",
-    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "munzur-universitesi-10-sozlesmeli-personel-alacak",
+    "kurum": "MUNZUR ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "baslik": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SiyjLOZDCBrhg7%2fdl5kYXofQhcMaxgJMTMArkDKaDHPa%2bT9ifpyFr3f%2bSPTIYNnopAO8uYSY6uJuiocIjYjiwqC3spjo5s%2b3lUXCXRI%2fTulPyvHueo9EGn85aTEaCbc2",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "sinop-universitesi-7-ogretim-elemani-alacak",
-    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZR0D2m%2bJwT9JOWIEyLj0xEbEmTVl2ZJ7foRMUWEC3D3gz4DofAjLWwj42Oaw6GgMQdZt25wDcZWYMYdi2W6ikusgf9o%2fhHKbDTmBfkp%2fG%2bisjzeTrHxUdDYb9hNodGxv",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "mersin-universitesiiptal-ilani",
-    "kurum": "MERSİN ÜNİVERSİTESİİPTAL İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "MERSİN ÜNİVERSİTESİİPTAL İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SEEQUPkDsUkR7S%2bZ4kROrbIj5Rd3TO1KE%2bP%2bNvyor%2fwiQ3d7CQS%2fXr0vOiXRTZ0mNz9%2bkHFf9MMJeQMUnBBqH0lPVma0gH69fv3aVQq8Kx4ePeETKDlKDMb2WEnnzDV9",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "mersin-universitesi-duzeltme-ilani",
-    "kurum": "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FmXu2j07Pj9dHuodJeUCSDyXU%2f7yKnLrAi4Ip57ZAj05Asv8dMy1OjxZetQxoV11GoOCDaGzCsD8mfigU30u%2bVNwM%2fhkL3yBnI4YSyjJeIqGplnj0xcG1A3uBgXmlRC%2f",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "inonu-universitesi-4-ogretim-elemani-alacak",
-    "kurum": "İNÖNÜ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "İNÖNÜ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 10,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-09",
     "bitisTarihi": "2026-12-23",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L%2bxALcu0TSsvl3QOPLOyrYJSK0jE08ztoFFIuQT4OEWWKqe%2fDFayszJWR00fhKNMeTTlxlzqA6aGs1cUl2g2FMO1zY03gKSIRPkCVA40iIrEU0ryWNLfGIiCdbdxpJS4",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "inonu-universitesi-23-ogretim-uyesi-alacak",
-    "kurum": "İNÖNÜ ÜNİVERSİTESİ 23 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "İNÖNÜ ÜNİVERSİTESİ 23 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-09",
-    "bitisTarihi": "2026-12-23",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jgSelkUd1wL%2fmWQ3%2fZnMD2%2f6oxFbU0Ku5VGC9vfX2RYJFdz4M0XqGuIOz74hzJa%2bZkrpNRrpeRR7fR3ddOAIaxYIeubpaMmziCDYSn4gLiVSFY06ekVcItNlMWEz5w%2fy",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-09",
-    "bitisTarihi": "2026-12-23",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=H5QOpxSI%2b09u2gcDXYCZNbIFOPDjZl97ncZ%2bJnYEI9D36pdkaDOU0z5khzf8uaBRK87CSAzp6XwvdIZBrPGNh1kGlf7X%2bLkhK77brSNDSvtzY1qegrbjZ%2b7P9WjVO2kR",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak",
-    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
+    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-uzman-erbas-temini",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
     "kurumTuru": "Bakanlık",
-    "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI 6 SÖZLEŞMELİ RESTORATÖR ALACAK",
+    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 6,
+    "nitelikKodlari": [
+      "2026"
+    ],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-16",
-    "bitisTarihi": "2026-12-30",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ixPcuXTOf23KEjPL%2f3dXEk5%2boUpDxE3PUYL%2fx9eq32C5lzoEqc%2b60%2f4JrJv%2bRshX6PRZJafV3IQwCLc2Y1hyT%2b5qbWVY8NZIEBodkIN8z39jqYEVhiO1fDHjFmGVMSAF",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "giresun-universitesi-iptal-ilani",
-    "kurum": "GİRESUN ÜNİVERSİTESİ İPTAL İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "GİRESUN ÜNİVERSİTESİ İPTAL İLANI",
+    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-sozlesmeli-er-temin",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+    "kurumTuru": "Bakanlık",
+    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
-    "nitelikKodlari": [],
+    "nitelikKodlari": [
+      "2026"
+    ],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-08",
-    "bitisTarihi": "2026-12-18",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0dcXqG5dMQOp%2fnhf0793DbSnhtTLYrjlVQDcbsPgj9GKwqm3gQnP6LWSp9DmS2BEd2s1SVJhR1RH4hzN3Lmux1PmEXww9xn5%2fI%2fRcO%2btl0LTVLFVjQV0jGlQrLUt3q6E",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "mersin-universitesiduzeltme-ilani",
-    "kurum": "MERSİN ÜNİVERSİTESİDÜZELTME İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "MERSİN ÜNİVERSİTESİDÜZELTME İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-08",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K7%2f5h%2fqjG0NEayo%2bTAcF0%2f4KVMAV0LSyIa0zw5jQb10o10gBH5wI1zG3YFLs%2bx9n8rr7qyQ53ieyUEod34oOvxngRu6nHHeYayqqD02Rcp5hS8QXlXH1ls%2bFg3sLbUoD",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1635,134 +663,84 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [
+      "İşletme"
+    ],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-08",
     "bitisTarihi": "2027-01-08",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fEKARKKb6YVko4Le9NM5jdUt3bgXq%2fx5%2btMM182Z5ZCvlYFv%2fUnQCaCFEUktb0rT2%2bZaF8UVYdV9%2bvAbMexYtGeoLkqf5am2icDBAYTxOBXtGeo4swR8a7MdKx98VRC%2b",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "bursa-teknik-universitesi-11-ogretim-uyesi-alacak",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ 11 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak",
+    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 11 ÖĞRETİM ÜYESİ ALACAK",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 23,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-08",
     "bitisTarihi": "2026-12-22",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fW97KP0QMd5Bo4oN54C2QUv1ECX3vgSYVntM26MJWRyTczcyoF9WEZDAPGrQCrKYi7vf8KAKOg5rL6gR5kUNmaJ1tiVD4LrQ36oZXz6YcGsAMtfT5n67P3j4rVopXzjp",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "bursa-teknik-universitesi-3-alacak",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ 3 ALACAK",
+    "id": "sivas-bilim-ve-teknoloji-universitesi-2-adet-sozlesmeli-personel-alacak",
+    "kurum": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 3 ALACAK",
+    "baslik": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 2,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-08",
     "bitisTarihi": "2026-12-22",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BPkFpzo6uJK%2fDlSVY7Y%2f7iEEM5qkALLHSTEAFKd67zuwh%2fCzhk2lIGl6tm94esHqw3BAdCpOOJuRMNo%2bXmhXFH4Y%2feRGdryRkFOiGEtVWnZ0rUI%2fhNb9wQcvDtb9eAZt",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "gebze-teknik-universitesi-5-adet-ogretim-uyesi-alacak",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "id": "kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak",
+    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
+    "kurumTuru": "Bakanlık",
+    "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI 6 SÖZLEŞMELİ RESTORATÖR ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 5,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 6,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-07",
-    "bitisTarihi": "2026-12-21",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-30",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1g5Rna1UWOOaw7Hzq2mdoEaF9EMlngtSiuyEdfU7pdVuRzEMOc3MAySaz3lhZHBnDUDZsOy1ZIHGEyRjCKrTAQNwspD%2bayeDv2JkSUqxJ7%2fPf135LjI2p%2bhb6XlVUZgL",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "gebze-teknik-universitesi-4-adet-ogretim-elemani-alacak",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 4 ADET ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 4,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-07",
-    "bitisTarihi": "2026-12-21",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NN%2fosmH%2fH5HGOeqrh81SJV6Rn6yjYDI0flAv%2bjOD66UehY%2b4a9%2bDEHWerPQ6QK5O7JqFjHHaKKPP00V6oN9c1eMrcG50%2ftiHyOjUAA%2ftJ92Ruj%2fmEuRlfxo6XLpNjPn7",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "akdeniz-universitesi-20-ogretim-uyesi-alacak",
-    "kurum": "AKDENİZ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "AKDENİZ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-07",
-    "bitisTarihi": "2026-12-21",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bSPCg3PTPu7knFkC1QlTx4YVLaFSt1KUTXmdMqTLEHQOOK%2feV6sEQ5yGv6759TW%2bnom%2boofjDssfUMDFtlCs72nCJGMlIjn3yS%2btCY8dJWBTYImnBP%2bJP153Dq%2bA9z%2fH",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-07",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ptih5NZbeEqhniPGLKBMCImN1npvN1KJViRA9wT4F0WPluVLL8G22cQwH33BYkZvAkoh7%2fIVHoWrJom2ycxhEQ10FrTx8u3e%2fbTf8evkXi%2fXvHkZ780n44xw4%2bLTlEQj",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1775,34 +753,60 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-31",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DUvwqJeHFXbE0%2bzWQfQMwO606mtx8zldpG04rwS6YC7zZo%2fzi1FyoZXHEDF2vXGZUtm%2bX21RONCj2a1as5sPdXzvBPwh6KC9s8L8uQ8wqH03QuS4YTtRqzsrW323hje%2b",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
+    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-06",
-    "bitisTarihi": "2026-12-20",
+    "baslangicTarihi": "2026-12-07",
+    "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sGCsVfBUV1DhWVhpaVOQSZWppxuCkynlSs2KQy%2fxO5LmhAIkJebMQuppntwoDN%2fZ9OcziDPzCfjWjx57UbB%2bAeIfPxoXJJQsLg%2fAzJmGRGwv04oqUIE4qRfhNS%2fS6Z0m",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "istanbul-universitesi-cerrahpasa-59-adet-sozlesmeli-personel-alacak",
+    "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
+    "kurumTuru": "Üniversite",
+    "baslik": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 59,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-05",
+    "bitisTarihi": "2026-12-22",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1815,94 +819,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-25",
     "bitisTarihi": "2027-01-11",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ABISSc7o2xW2mP4Shn%2fBzl2kTAgHH0sw%2bdgK%2fH%2fPDrpmps4v6R7KjGDZItJ7lf8fQrsIINyg4BzUn2h2gvY665ou2FlRnKka1%2flxJqd7EqCbBzQy5mQ1nge2MIuYnD%2fJ",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "kuzey-anadolu-kalkinma-ajansi-4-alacak",
-    "kurum": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-24",
-    "bitisTarihi": "2027-01-14",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mmFmdupyBtQ79gKk2inrVCe9PllkIQuh1hhtkuwZmX7Ml0jFf1rqn%2flN4PVlL3kl88Q%2biGq6rjYunUKBmzLKt%2bxFfddEbWONF5YwVRU2UQpZMNjo3dcTPRj7weHhp0Xr",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karadeniz-teknik-universitesi-54-ogretim-uyesi-alacak",
-    "kurum": "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-04",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z%2bK3boyMqe%2fBagL8y0iP2WqQYcsNMVV5LpCzeBhivjTVrsWnaagGIAIVBMNXhGU6LhiBj4gbC5QibP6ecGfIUbWGiTfSpRJBoZlzL9WACCjRcD3nFm4VTpRG6uCvh3Yi",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karamanoglu-mehmetbey-universitesi-3-ogretim-uyesi-alacak",
-    "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-04",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xJh4ezZM6gALNiRD3qvp72WMq0zd2wAoIX%2fv0GVtlplCmIj%2fMzn7EQV7XGcAVAO6n%2fkoQWhONdvmDL5loYou5ccpBBeb6TJK3h5TlYthP4fRT4EVuQ%2fz7n1Jr2Tktzrs",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "batman-universitesi-9-ogretim-uyesi-alacak",
-    "kurum": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-04",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=C4XYMTg4Mt7O%2bfJtCeYMzhUpcumXmuGvBDlWjKLzFVZEvMOoqbDcuyqfVP%2bbnsP1P28Vp9dEgDHXIhoOy%2bqPrPbQIo%2fs3KkZpQZz9FaaYczi0UhmWHVGq%2fClElVOmaNa",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1915,254 +841,104 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FtSARhZ7HuhxC%2bYxbkV7%2bfx6uiJ6p%2f%2bA5s%2fn1pSYm8ZugoK17yi2zlI97GBze0EtQhUql1dfJe0Id6vsBTchdoK4FCeZuj0ThNy1ektjNog7WMcqf9ae9Vrgm6EoRx0y",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "bartin-universitesi-iptal-ilani",
-    "kurum": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
+    "id": "selcuk-universitesi-18-sozlesmeli-personel-alacak",
+    "kurum": "SELÇUK ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
-    "baslik": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
+    "baslik": "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 18,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "kuzey-anadolu-kalkinma-ajansi-4-alacak",
+    "kurum": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-24",
+    "bitisTarihi": "2027-01-14",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak",
+    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 14,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-03",
     "bitisTarihi": "2026-12-17",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Mcv6yJX6K2IT1ev8i1qMDUY0JxrEzqpnabMApmHqCO9hbhWECG%2bOVUzdRiHEdbqMc9yIKifPELZo0qafOY0dlXgFo4qDr6UgONeajjGK9%2fU1g%2fJGZfSNVaQsCJ%2b3Vatr",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "mersin-universitesi-79-ogretim-uyesi-alacak",
-    "kurum": "MERSİN ÜNİVERSİTESİ 79 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "MERSİN ÜNİVERSİTESİ 79 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-sozlesmeli-alan-uzmani-alac",
+    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI 11 SÖZLEŞMELİ ALAN UZMANI ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eeHrEnyVBcCZvrndtxakjWsp52zlnn58XWQKAWgASW0R944yyPJvtq1klwk9I3NivR71YfXPE5BuvPS1xC9kqVbtazWbHyqZ09TdGgtbxIG9VWJZWyuowN6xXxRtofdP",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "mersin-universitesi-24-ogretim-elemani-alacak",
-    "kurum": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Qql4kPqouvdzf9iK27MhDxrDqCuH5uo4Il0kNe7lv%2b03aK7iTXIk7wD%2frFs8uEPbROghj%2bJRgFBBO0m5emmqXMQOmJVMAbpnJ5KGdC0HWoO0kPDpeTRODbkG00sOVHPj",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "usak-universitesiduzeltme-ilani",
-    "kurum": "UŞAK ÜNİVERSİTESİDÜZELTME İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "UŞAK ÜNİVERSİTESİDÜZELTME İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LtPyzgOS7m5Sco%2brGXHlRT6q6caP%2btfhXidkcAsrzwxckHSFmDNA505bSBe6iSRDeTC5CDo3D8c72yo6UTpbssPRxkTOr%2ftfNrIzMg0a9J5RgHQwj83bK%2bxrAzGnCEz1",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "istanbul-medeniyet-universitesi-6-ogretim-uyesi-alacak",
-    "kurum": "İSTANBUL MEDENİYET ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "İSTANBUL MEDENİYET ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bLLI%2bV2hAlnybRmPLzgluhAw811XO4cKQipFivmHQ6frEx%2btlLnlhpewx90jKA22HqxNJv%2bR19jCryOrssMYU%2fFBkZ4FixgX22TM7gs1ffCtpLC9DeeS6XjM1PsFVz96",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bandirma-onyedi-eylul-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=B8ioSvlR85RtY7uA5MUEIsuuByi76Yb6YqA2oojdg0FMWDS6h3UdRcGa%2bEKU8oBQoKPi7C5%2b0sWsO0WP1%2fohKG3nRlExdbqWXtC%2fp8NircC%2baIwX55cinAFr0m342ygn",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bandirma-onyedi-eylul-universitesi-3-ogretim-elemani-alacak",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Jobkxq0vhCSzFkhBZBlVBng3%2bm4jj3LK8%2bn0DaccnAfBnOXRCIBHoXeADWLUbTMms8aqSyx%2f6X4r102FUOyRCzMgpPPz73f9H1Boa87JtSMpU38uSU0Xj%2ftqS8XdgmXO",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ankara-haci-bayram-veli-universitesi-7-ogretim-elemani-alacak",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RNzTr8gAzVewH2CIv%2fq9rK4oaHefUzkuHVudUGfli0TlAO46aMNjlQy0Sw1%2bxzWMMLlNB2GtQJ9XZeNQx6yhK6t3SWgp6BIWN9mGXSCtbql3t0BW5dYkDtBsrRKq6Ing",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "necmettin-erbakan-universitesi-necmettin-erbakan-universitesi-7-adet-ogretim-ele",
-    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ NECMETTİN ERBAKAN ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ NECMETTİN ERBAKAN ÜNİVERSİTESİ 7 ADET ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 7,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 11,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-02",
-    "bitisTarihi": "2026-12-17",
+    "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UwRE0XwCQdFiBqL0rmvmvWHmFiPuwSspaqM5N5on%2f3FssqyWnyvblHY%2fYDnqeO04zyn62bilJKzV4TGyJM26L9uF2QdMBQYh762hcjQUp%2b4bI7Z0Yu8%2fy5fN76zEUmyX",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "necmettin-erbakan-universitesi-1-adet-arastirma-gorevlisi-ilan-iptali",
-    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 1 ADET ARAŞTIRMA GÖREVLİSİ İLAN İPTALİ",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-02",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=25o3u8L4kluNkHOPH%2bAzhC3Hl2uEcjH36kTdDdqBEAHt9cDrxPOhG5ghn94fw86uv384%2flBCrhjSRXJeQ%2bgNLVl4cCqUdZIGNU80V%2bUwmiEn5NdaJZy5aZaCQKgLA%2f8x",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "yalova-universitesi-10-ogretim-elemani-alacak",
-    "kurum": "YALOVA ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "YALOVA ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-02",
-    "bitisTarihi": "2026-12-16",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pUUyyz%2bfCwoaYUxFH9357m11zbxD6Atss8uu5uLXaC7xmhD4OTURGYWSO62OqlOThWcRJZZc7M5Slm96zEVaYRmR3A50Nmb3u5cag2h7gpqUDPL%2fjJHH2XlwWcUkLURF",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "cukurova-universitesi-45-ogretim-elemani-alacak",
-    "kurum": "ÇUKUROVA ÜNİVERSİTESİ 45 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "ÇUKUROVA ÜNİVERSİTESİ 45 ÖĞRETİM ELEMANI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-02",
-    "bitisTarihi": "2026-12-16",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JOnUfnq3tB2gxetI9y1HFBi4RYWA3U3Bgl8zAoIbHUgzohijwvMJbAx3Tk47BKqlwCPLgA7b9K96f9S91cI%2bwktl9Iw%2fOWuSDt3lgl%2bH1IHcP7fT1fTkWYhiqeFg5zJl",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2175,14 +951,38 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-13",
     "bitisTarihi": "2027-01-20",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Aky%2bgZcduvub6o9oheUMwd7DyA3%2bNeGgQfZCs30L2Zl6jL4dzhRMZWquyGnxpFI17N3OlCu%2bkC5G85O%2bJksFEpESOi5dcEQLPuArPjPL%2fitWqZQlXCCyiAFLrf2Zq92t",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 7 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 7,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-11-30",
+    "bitisTarihi": "2026-12-15",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2195,34 +995,38 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-21",
     "bitisTarihi": "2026-12-31",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AuoMuOVLAhRiUZ8oOL2lM7zkUDJsFqKoKs8p3cZXwnHorB9tI9eCh5vkBxHHmEIcWGNEQ9R05wKWuHShBCStqpa%2bDlS0kJOSWhFNWP8M1jop6mj0IZP0Asj2YzjC84YX",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "istanbul-su-ve-kanalizasyon-idaresi-genel-mudurlugu-5-mufettis-yardimcisi-alacak",
-    "kurum": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK",
+    "id": "hakimler-ve-savcilar-kurulu-8-memur-alacak",
+    "kurum": "HAKİMLER VE SAVCILAR KURULU",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
+    "baslik": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK",
+    "istihdamTuru": "657 Kadrolu",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
-    "kontenjan": 1,
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 8,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-21",
-    "bitisTarihi": "2026-12-28",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=u9fYgb0DhrBMf6buF2iq50a3kx8Ju62zCDSpBEv4fjqCbkDb0VtnmL9Eu8YbHfVShSFpJcQUd3DlXzfRIKy%2f7yebPGoElibL1grHAwj9su7oHTp4HvB25qZtkbIFkKXN",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2235,14 +1039,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-11-26",
     "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K0XyNQLIsDqwwE%2fHirrmIQ1F%2fuBlPBHSdsdZhMTjX9kKi2eFvU9D7BNBqGNgpz6ylT3di7ztBdsRZlqlcGYBV6l7TBUxprkuuBoZZD2zizeF2elOAzJcXgLLkD8LjCAm",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2255,14 +1061,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-07",
     "bitisTarihi": "2026-12-21",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lPeqGZKy0BUxalTBTUf4iEmoMe%2fCTB7uTQN8SaBqbTh%2fZbsphLKYhjo6HJz9H2cgAMwB2r2YP%2fybBIprd1ghIgas5bTj%2bWApVlplCr0H8AG6vUJvSrwl%2f2ccYP4jn%2fTP",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2275,14 +1083,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-09",
     "bitisTarihi": "2026-12-23",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zVBqOQpEsUilXiJT29CjJsCAQAQ31T4cyIgAeaZk3rCVeFsaUfLYVQ5x8gB311UGpEvPXmZ6qbF%2fX%2fBcy1w4p%2bBa9zXK9ZspgWz59vXV%2bCkCKsc5msnBfA0Bfi2uLHbH",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2295,594 +1105,522 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-07",
     "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DA56rMnR3gE2%2bcZKt3osfK7ijO2spqh03oFKwIZjXapNq%2fycGtKJTj574DeJ3F0lIc%2bT9RxnL8wCdcqXj%2fR0bZalPDNl3mAuBo44XTxfy0BeU0W%2bkJZfseFF65VsYnie",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bozkoy-belediye-baskanligi-1-itfaiye-eri-alacak",
-    "kurum": "BOZKÖY BELEDİYE BAŞKANLIĞI 1 İTFAİYE ERİ ALACAK",
-    "kurumTuru": "Belediye",
-    "baslik": "BOZKÖY BELEDİYE BAŞKANLIĞI 1 İTFAİYE ERİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-21",
-    "bitisTarihi": "2026-12-23",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tyCt8gEMH1mdmh7itSR70yPrwbfrW4cA%2fTOP1Fra%2f7b7%2bohwXY5rBk2%2f9xAgts1NN5jXmKbRfA4esYOw3%2bK%2bIkFGsrK8ranWibHc1r8KhrjWrfGdZi3N2tTns2h7hBX8",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-118-kisilik-lisans-mezunu-personel-alicak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Lisans",
-    "kpssPuanTuru": "KPSSP3",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 118,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uNzpcP3KMr2Zn6VxFjO68ME5qyVTah6oy6JKnk49qn0U8K7WPcPVkxnTA89XOSZDbW9o2jiL3WM3NdtLk6L6whbYSo7S8olF2sHecWotfz4DG3%2fIYol1NOQkbMrWTMUJ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-23-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 23,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YmcMWK1hou1ky%2bHSuGfydtUDa71buKTtiHk8qTAeoH%2fJp3WZmGyRgzZmcJ4AubSnSWVS3heA95QuyL8FuzrneXWYdADOKXTyKlOfRKCJrqd6gVTFWglSNmBJFxrSSHfO",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-3-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 3 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 3,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=n12S4PtbMR0QNo1V51353HAzI8ryw31GyJo9EnhSJ2cxS3fIHuzSkqUOf5HGorVVIvr4T8hZzM2cBOw4AO3Svi61dNOMi%2fJpwx4ScuT%2bGYUPv4L5LP0rzFTEp0k2%2fgGz",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-5-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 5,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4K%2blCCjxopVt6pO4YN76%2fuI8OEutkU9xz2eqyhpGSckb0qzcrNcafVDm91c6XMuvfZQgB1T04JNfyK%2fU2bHsIb8KJOTVrHqAv5wNrpBg%2bl40XSsp50Y9s2VmDQGVEe7V",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-14-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 14 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 14,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UmDtrxJyxkBiBUd4afqWuNQSz45P7Nx%2f7fdtpPA4F1bv0ZUH7Uawe83eeQzWtQEkgelmR6zRnROzdKlVFBkQm67%2bKSb6QdP%2bl%2bfdKWpZ0u4rJf%2f3uGIYnxtoWQzGH%2fMp",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "turkiye-petrolleri-anonim-ortakligi-9-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 9 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 9,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4JlToDMVzYE138IyG3hwzp4tb8NcgbBRMxQkuG%2fq4jLrg5Paa3YMVNQdJC6%2fs5lICvWOWW33OhFzGmgYvbumI6fWGX0xoyfZPRdrdsjT8lu%2bONGHMe9UxXPhSluUzfin",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "adalet-bakanligi-22-sozlesmeli-bilisim-personeli-alinacaktir",
-    "kurum": "ADALET BAKANLIĞI",
-    "kurumTuru": "Bakanlık",
-    "baslik": "ADALET BAKANLIĞI 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR. 15 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 22,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UHmm83LrBNc6xsKeU0Oq%2bc5FA0dAAXwA9MeuqxNk0%2bhayImLbONl1jZrjOVLPKImEkV7mm3i1arYzU9jd3bmcfOm0lCjbLqFgQVs1EsT2ydl8DGWBcuDHU%2flNd132B3Q",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alacak",
-    "kurum": "HACETTEPE ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 15 Aralık - 30 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 3,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dotpxPDViDXfKC0dAR%2fxMudUggPPTTmKTeUCOD8H248m60Y3t87Fs4gJ3OJsH8mDKwxeIADOWbSt6KimJVEKz6VOh%2bgepn%2f0EA7JOUL%2fdi6r8iPbk11xdv0CgUQ7sXz6",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak",
-    "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK 15 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uiP9g7zmwlQMbET85xNoclOxEGMwpvo2m7FAhlLDBQ6t7IjW3mk4sVUjs1DM%2fegaJvjSX2rhpfGUMYqiCBn0oe2H6op%2bT0iqHZlkIvDpcU6jB6Vs3mpwO2Str1VQW6Ao",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "siber-guvenlik-baskanligi-sozlesmeli-personel-alimi-ilani",
-    "kurum": "SİBER GÜVENLİK BAŞKANLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SİBER GÜVENLİK BAŞKANLIĞI SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI 14 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RC71h2UI8W9IVaq9lBsBNR9J%2fy32TdVb92Fb6oFxC3%2fEALvZ2AyEzSDcT82rtBhrVsojKXRp6zaOmJ9WkTV5tcYi8qZJRM4sPfv6mzc2Vrq%2bfu1BTi%2b3IL%2fPdQZQe5Gb",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ataturk-universitesi-5-sozlesmeli-personel-alacak",
-    "kurum": "ATATÜRK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 5,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xexVKQ1PH4X5QCEBHLW8%2bSTax7rxSrajhyeTGgfIZ%2fcW7VuuQu3cvvJYusicPk2fPMZtIcz6Dit8gafu1Ethu7EanrjoJNVUIpyU5SlWJ5lPKF%2fpbsAMJfWKDuKancJF",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "gazi-universitesi-20-sozlesmeli-personel-alacak",
-    "kurum": "GAZİ ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 29 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 20,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I%2fFNDFWNyR5pttLZQCC38qAY%2fKDyEdlve%2bMqOmzU68dWRfLzu1iI7U4hP%2f35FkNRxAtpQgJBW47mwBdfuk7ODkELRFHnLKckzgzrrE3AvxNZW12k7rHVp1BcTKCUvxZy",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "orman-genel-mudurlugu-76-sozlesmeli-personel-alacak",
-    "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 76,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lUMkwPQHu1CRJq23ebT3eTAmbo5KjCE%2f%2blGC7707h3k23nr3eSCMrXbJFn%2ficd%2fJ%2f9FqQl0pPnPsd7LichylKROFwBBBMyCbrCYcmkXgoD5gwbpogAh0TmCaWkA5rmSu",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alacak",
-    "kurum": "İPEKYOLU KALKINMA AJANSI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK 6 Ocak - 20 Ocak",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gHzl75yrZfGWRiLSb4dZau5INrfF3LkqwNOzRv0Dc7XVcJ5Dh0DTRY3oePq5bI2JtkGll8ImigI8B0u0tobnswk77SC1P5M%2bWqgXQZILksW4kXUpcVay7YY5zvZRJAMS",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "kurumTuru": "Bakanlık",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 20 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 128,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9DU7rJsGLnhxdR3Fj2R6UFYiMrP98KsWQizKktcdeEYB0S36VZfIbx%2bAUdnNqIQaOMlBp4g6RsRLAwZEEGS9m7dHsRQrP7%2fxfvI49LnZFivOeFGjvvR%2fPzqPBlhLcTei",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "marmara-universitesi-3-sozlesmeli-personel-alacak",
-    "kurum": "MARMARA ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK 11 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 3,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XjPr%2fYdcxHfLxQ5NiC%2fERe5eHeun81bY%2bwJXvUDGKhZeTnE0VJbmBI9vm8epNraEDDMi6xPtp4AE9EpTuqBSzDruRbngL1mzRixCruFiy31A0Q9HrcyNujUyxmgcg8Wh",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak",
-    "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK 11 Aralık - 25 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nV7ntiuIk90lSBdiP92UWJVuRzKX%2bPuEavXTTKiJ3ks1uyhQwpMsobq2m95i0Ny8bTu%2fOyS9ccgBUmb465scomDAxsGOjTieQ%2f89NQovr2EW1%2fsi1fxB9WkzK%2bRWI4FE",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bursa-teknik-universitesi-2-sozlesmeli-destek-personeli-alacak",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK 10 Aralık - 28 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mdPsEa6Qb0Shw4z6Dn8ragXLHccIohSDCAMQW6gEbYhXpmRtR1aHacJ3XoV85clakcSGUKnFK1rQCgjEXKMWyqro9J%2bZfdSWlv5jgewoI5ntG4MP4LFUK5J2kJewuK9M",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "munzur-universitesi-10-sozlesmeli-personel-alacak",
-    "kurum": "MUNZUR ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK 9 Aralık - 23 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 10,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cu%2fBbxhwxXDEjst40Qw1sSnIhd0fe%2fFA%2fF5z69rYYf3JzWtRrsxC1Hv2rLUStXztbMU8Fz8PnPCDqVn8gLBGhMKSe15xlmH0Sgh0MvZBpGOHjsA1iQNlqp7e6dbpCmld",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK 8 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 23,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fZlcZIpBYW%2fD4s2UulsFTqJOUaiANI03%2fT2fY4p5VUNm4aaDMjgk1tnqZizex6CDaFLF8bULTD%2fA1UP0ZJ6q2pP1jyJgkab1rJYtPpqN4e4CzEmIsERmsIvmkNl3Rik8",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "sivas-bilim-ve-teknoloji-universitesi-2-adet-sozlesmeli-personel-alacak",
-    "kurum": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK 8 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 2,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nzyph1DdtZbinFkv2bOpwjkc1OI5UECuU24Lh06XqapNx2n8hFDSWJ5mfkZEkaSuoFmiCM3jkERBEDzVtlBTyIzVlCMXK1XtocLHghx%2bjUWoYeEo168qmdUIlkUStuaW",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "istanbul-universitesi-cerrahpasa-59-adet-sozlesmeli-personel-alacak",
-    "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
-    "kurumTuru": "Üniversite",
-    "baslik": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 59,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0TMnz6RCrXtfVvF7i6keUirNbGdQ%2brGHPQVL4GLZY72PbKHsQJYufNr5mKb1%2bJdlKIWeyHRpAStzRNJDKVdLI%2bJLHKWgl5p%2fcv9MYjx2%2fnzymHAYR%2fhHvRfykwTXRYwF",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "selcuk-universitesi-18-sozlesmeli-personel-alacak",
-    "kurum": "SELÇUK ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 21 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 18,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2iYguHLa89RSZbnFhgfsGAR1Fl3CLsEFrVkiFFQzpKk5FQSLhfz%2bqgo67BA30I1gvLqN9qi5z%2fxFf3OWQ1uJij9yRbWWWGWj90F9mCXI%2b8R6bZmXC7ILV9JdKkwhHddh",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK 3 Aralık - 17 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 14,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9%2fOR1rIA7RRJPa28Z4TKa0iXK%2bx4%2bJA5XrVjLU%2bmRtSIw92iKuvmFSWwKjz0NxA2K65eTtAo5sv2sBDNzu1WozBCtFbFcH%2fMK%2bQCkDWLeuMvNdjH44zSfsmvOulGEDX4",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 7 SÖZLEŞMELİ PERSONEL ALACAK 30 Kasım - 15 Aralık",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 7,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QBV62A60D0ROTpItuKOx8JYBp18FJYbl6eVrUcdJpuHuZtSsPB0xLU26uhfqbSTo8IZwzH2GyRO9KgofcHr9gZ7oWUhfEJUv8a7ToQoFtpWoHrYhT4WnBybulGVXZhzw",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
-    ]
-  },
-  {
-    "id": "hakimler-ve-savcilar-kurulu-8-memur-alacak",
-    "kurum": "HAKİMLER VE SAVCILAR KURULU",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK 14 Aralık - 18 Aralık",
-    "istihdamTuru": "657 Kadrolu",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "kontenjan": 8,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
-    "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XbSeJWxf5BIljzIsrp0PBCWMrf%2fvWzkApBBdtPJHgQ7MB4Nm19S04OzdjXZTlp5m34WOh4df%2fSOJxibm%2bJe53F1uH5b2GGSl0xgVJnMlr6poNaTrf%2fKByeh8F5vmCByQ",
-    "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
     "id": "dicle-kalkinma-ajansi-4-sozlesmeli-uzman-personel-alacak",
     "kurum": "DİCLE KALKINMA AJANSI",
     "kurumTuru": "KİT / Başkanlık",
-    "baslik": "DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK 4 Aralık - 18 Aralık",
+    "baslik": "DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 4,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yiMczr1yUGKW%2f7zYICFnNw7ee0IPoaD2guv%2bd4FRCHswpmddomM9MmW%2bAxcSzu5fq%2frJi2ZmqqxdWZ6LBBt2mroTzXkZIskXxFUs%2bbMq3WXOvkJOTHWp%2bboMzvcpxFZY",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "savunma-sanayii-baskanligi-26-proje-bazli-sozlesmeli-personel-alacak",
-    "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK 20 Kasım",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK 20 Kasım - 21 Aralık",
+    "id": "giresun-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
     "bitisTarihi": "2026-12-29",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lcM72%2bZLCKVg%2fYD9boiTiBACsxIhtVi7I48LMO0ZNaPXneBj%2bqdjVMze%2f1BZbS%2bH8MFzO77t%2f7l57io2OoNHErSFI7FeZ6RuWVkQaUyUE7LN1KiootNfsymM0G2C5fRQ",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "orta-dogu-teknik-universitesi-30-arastirma-gorevlisi-alacak",
+    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 30 ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 30 ARAŞTIRMA GÖREVLİSİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-15",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "orta-dogu-teknik-universitesi-5-uygulamali-birim-ogretim-elemani-alacak",
+    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-15",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "orta-dogu-teknik-universitesi-4-ogretim-uyesi-alacak",
+    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-15",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "suleyman-demirel-universitesi-6-ogretim-uyesi-alacak",
+    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "suleyman-demirel-universitesi-7-ogretim-elemani-alacak",
+    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "sirnak-universitesi-6-ogretim-uyesi-alacak",
+    "kurum": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "kafkas-universitesi-kafkas-universitesi-24-ogretim-elemani-alacak",
+    "kurum": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "balikesir-universitesi-5-ogretim-uyesi-alacak",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-edildi",
+    "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-12",
+    "bitisTarihi": "2026-12-26",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "kirklareli-universitesi-25-ogretim-elemani-alacak",
+    "kurum": "KIRKLARELİ ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "KIRKLARELİ ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-12",
+    "bitisTarihi": "2026-12-26",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bogazici-universitesi-5-ogretim-uyesi-alacak",
+    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-11",
+    "bitisTarihi": "2026-12-25",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "ankara-haci-bayram-veli-universitesiiptal-ilani",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "alanya-alaaddin-keykubat-universitesi-3-ogretim-elemani-alacak",
+    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "sinop-universitesi-7-ogretim-uyesi-alacak",
+    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "sinop-universitesi-7-ogretim-elemani-alacak",
+    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-universitesiiptal-ilani",
+    "kurum": "MERSİN ÜNİVERSİTESİİPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "MERSİN ÜNİVERSİTESİİPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-universitesi-duzeltme-ilani",
+    "kurum": "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "inonu-universitesi-4-ogretim-elemani-alacak",
+    "kurum": "İNÖNÜ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "İNÖNÜ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-23",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "inonu-universitesi-23-ogretim-uyesi-alacak",
+    "kurum": "İNÖNÜ ÜNİVERSİTESİ 23 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "İNÖNÜ ÜNİVERSİTESİ 23 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-23",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-23",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2895,14 +1633,192 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-18",
     "bitisTarihi": "2027-01-20",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=c06r4ZPubj7Z2IQrCLQqtSVRTRnRJxFVogCLcbXPrmSuc9rsMUwklLTar5UUFsWFYAlY%2fNUl9AVFnjGDab7CLQl8z%2bUotO9iPQJ%2bJs2AAxOK3fXtXBg5SBmRBWkalx1S",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "giresun-universitesi-iptal-ilani",
+    "kurum": "GİRESUN ÜNİVERSİTESİ İPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "GİRESUN ÜNİVERSİTESİ İPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-08",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-universitesiduzeltme-ilani",
+    "kurum": "MERSİN ÜNİVERSİTESİDÜZELTME İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "MERSİN ÜNİVERSİTESİDÜZELTME İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-08",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bursa-teknik-universitesi-11-ogretim-uyesi-alacak",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ 11 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 11 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-08",
+    "bitisTarihi": "2026-12-22",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bursa-teknik-universitesi-3-alacak",
+    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ 3 ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 3 ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-08",
+    "bitisTarihi": "2026-12-22",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "gebze-teknik-universitesi-5-adet-ogretim-uyesi-alacak",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 5,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-07",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "gebze-teknik-universitesi-4-adet-ogretim-elemani-alacak",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 4 ADET ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 4,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-07",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "akdeniz-universitesi-20-ogretim-uyesi-alacak",
+    "kurum": "AKDENİZ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "AKDENİZ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-07",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-06",
+    "bitisTarihi": "2026-12-20",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2915,14 +1831,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 30,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-11",
     "bitisTarihi": "2027-01-13",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nHiUAZbei0cITg5bAW30iXqIKF9ySPbnnwpvMZ8heslEkX%2fDxCAq3HPuBlJvgtYhZIjF4%2bNH6sNlw41SZexWwfwBNV5vzphsmWeG9Yrvf1qLxnRXqDr1D3yjDu3xde%2b%2b",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2935,14 +1853,192 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-25",
     "bitisTarihi": "2027-01-27",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rEUB2Giu0%2f4N%2fB118CX%2bL4b5kodVBPdNeR9yAH8fIw%2f6eeo%2bPzSyc6cHcdolVVRZ3Vb8tLUBBdywpHPlNzwmScjNYK0S3xIirDvmp%2bS7aO98oHKiv2ZXmdqS8zLHTcPU",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "karadeniz-teknik-universitesi-54-ogretim-uyesi-alacak",
+    "kurum": "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "karamanoglu-mehmetbey-universitesi-3-ogretim-uyesi-alacak",
+    "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "batman-universitesi-9-ogretim-uyesi-alacak",
+    "kurum": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bartin-universitesi-iptal-ilani",
+    "kurum": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-universitesi-79-ogretim-uyesi-alacak",
+    "kurum": "MERSİN ÜNİVERSİTESİ 79 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "MERSİN ÜNİVERSİTESİ 79 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-universitesi-24-ogretim-elemani-alacak",
+    "kurum": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "usak-universitesiduzeltme-ilani",
+    "kurum": "UŞAK ÜNİVERSİTESİDÜZELTME İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "UŞAK ÜNİVERSİTESİDÜZELTME İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "istanbul-medeniyet-universitesi-6-ogretim-uyesi-alacak",
+    "kurum": "İSTANBUL MEDENİYET ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "İSTANBUL MEDENİYET ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2955,14 +2051,82 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-06",
     "bitisTarihi": "2027-01-08",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X44U2Ryp0WCEgd1ZZ%2b9jWkj7P0c4SJGc5qSGRMrZa1t0dDnLzoxFLCVdzpTPqHtRxd40nFu576dJDO4w52WNMd0KEmXN45mb8jSCJWRyofYCLfCMqn3voJn2niK1yNCG",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bandirma-onyedi-eylul-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bandirma-onyedi-eylul-universitesi-3-ogretim-elemani-alacak",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "ankara-haci-bayram-veli-universitesi-7-ogretim-elemani-alacak",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2975,14 +2139,104 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-18",
     "bitisTarihi": "2027-01-20",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JfGW0vYe3Qxzo26bBMjhnpIzTZKwpEKgvs%2bN5oc%2f8MA2DYPeV7UJddUslJU8Yf7T%2f%2firGTIlnE3JBDWsPigrkEdfF4Ukzu1qxmDlmpuhSMMdFEEGQXS3h9aqGXd7hJEj",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "necmettin-erbakan-universitesi-necmettin-erbakan-universitesi-7-adet-ogretim-ele",
+    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ NECMETTİN ERBAKAN ÜNİVERSİTESİ 7 ADET ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 7,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-02",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "necmettin-erbakan-universitesi-1-adet-arastirma-gorevlisi-ilan-iptali",
+    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 1 ADET ARAŞTIRMA GÖREVLİSİ İLAN İPTALİ",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-02",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "yalova-universitesi-10-ogretim-elemani-alacak",
+    "kurum": "YALOVA ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "YALOVA ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-02",
+    "bitisTarihi": "2026-12-16",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "cukurova-universitesi-45-ogretim-elemani-alacak",
+    "kurum": "ÇUKUROVA ÜNİVERSİTESİ 45 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "ÇUKUROVA ÜNİVERSİTESİ 45 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-02",
+    "bitisTarihi": "2026-12-16",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -2995,14 +2249,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-06",
     "bitisTarihi": "2027-01-08",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IX94uBlUTXoQ5bFoqo7en7ZBYgJ7sB5%2badD3%2f1iOKOORakutXwx%2baWCqCIVII43iXy3NBT8m2mxQ%2frwSdTxhtnR6o7MtxqgZ6mc5YF1eBy2eSBjON%2b0CxzL8kS0spP%2fY",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3015,14 +2271,38 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 90,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2027-01-04",
     "bitisTarihi": "2027-01-08",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=az69FQIMp3dfO1IVJB4Mj34JV2iPOZ9a6ZS0UO%2bVrChrpEWgz%2fZC5s8AKCIuILQnOakdt0M2SVhQn0iTm8wV6qeuT2PVsPT%2bANdr%2fPuFLx%2bIFsZA3otGShUh4fzhMh6W",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "istanbul-su-ve-kanalizasyon-idaresi-genel-mudurlugu-5-mufettis-yardimcisi-alacak",
+    "kurum": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-21",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3035,14 +2315,38 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=l3AR3rlZXStP0I2ZnY9I5vPuZjw8DXh3b0hcY%2fynnjyQHUGYzMMlKhtaWrg7kzpQq4rVT2f5OaW%2bw89Vs9EvRCWqftkuw9a31jbanG4BdtkLcre11mpBeB4dvLTOKsBO",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bozkoy-belediye-baskanligi-1-itfaiye-eri-alacak",
+    "kurum": "BOZKÖY BELEDİYE BAŞKANLIĞI 1 İTFAİYE ERİ ALACAK",
+    "kurumTuru": "Belediye",
+    "baslik": "BOZKÖY BELEDİYE BAŞKANLIĞI 1 İTFAİYE ERİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-21",
+    "bitisTarihi": "2026-12-23",
+    "durum": "aktif",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3055,14 +2359,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-21",
     "bitisTarihi": "2026-12-25",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=INNUgrvLDktjEbE%2flyZqIlP2TUiDQjcvYWEIBpgoG53QawybxDFIo3jZ8cvlnINdiTI1qTDovct1ypyn7qhQN20pnHWCEV1HKIUWaUPvz%2fmb7plSkB48yu032VPz1FTU",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3075,14 +2381,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 4,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-21",
     "bitisTarihi": "2027-01-05",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9lZbamNISKCAmY%2fzlEZGorSOmwOCCONeB3XfqwKjW7K5oz7SYRlVTpa04dpecdMS7N10fNGL7FxU%2fwf6xK%2fSzSMREDkZQpprobbOIY5FeR%2fmZ5u%2bRWKuZfJILa8C1ljC",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3095,14 +2403,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 4,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-21",
     "bitisTarihi": "2026-12-23",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iKGmBipIG2%2fvrGeM7OOhV%2fmLcqKByMJMW0TFZxmez%2fUciEG4B%2fHOT9uih5fPwUsO22cc4MH%2fFd7C3oXsUvpIp0qymkjgz1ZcYgA2U8nJB6uJ43yXwm07pj23XmGHuMxV",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3115,14 +2425,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-16",
     "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=delwwoklRw1Lq7Y2isOJ2qH%2becn1aRN02CfDJgBnKOJrtpeCJA%2b%2b1P0Vr5MUKSyCM52QvDqn8Ju%2f4Q%2bnQT7uJEaP%2bsauNs77LtZGgmd6I6TjWPFebFNLhvgWHCMgOnqU",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -3135,14 +2447,16 @@
     "kpssPuanTuru": "KPSS Şartsız",
     "tabanPuan": null,
     "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "",
     "kontenjan": 9,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-14",
     "bitisTarihi": "2026-12-18",
     "durum": "aktif",
-    "kaynakUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6PXwHngUwZl79gMEG8qKGkdx79lX82I7lUR61mznyZPB3nWveFpdz0sBHErsjgpxJIN8JGLWCHMqN002rAzyVn%2bKGryWOPhC5Zz9psL%2bb1bOJHXWoynFx4CyZhX3uRaq",
+    "kaynakUrl": "https://kamuilan.sbb.gov.tr/",
     "ozetSartlar": [
-      "Resmî ilan metnindeki başvuru şartlarını inceleyiniz."
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   }
 ]
