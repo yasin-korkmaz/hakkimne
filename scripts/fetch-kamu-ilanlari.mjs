@@ -100,57 +100,67 @@ async function safeFetchText(url, options = {}) {
   }
 }
 
+function buildAnnouncement(rawTitle, kaynakUrl) {
+  const id = canonicalId(rawTitle);
+  if (!id) return null;
+  const { kurum, baslik } = parseKurumAndTitle(rawTitle);
+  const { baslangicTarihi, bitisTarihi } = parseTurkishDateRange(rawTitle);
+  const { ogrenimDuzeyi, kpssPuanTuru } = detectOgrenimAndPuan(rawTitle);
+  return {
+    id, kurum, kurumTuru: detectKurumTuru(kurum), baslik,
+    istihdamTuru: detectIstihdamTuru(baslik), ogrenimDuzeyi, kpssPuanTuru,
+    tabanPuan: null, nitelikKodlari: [...new Set(rawTitle.match(/\b[23467]\d{3}\b/g) || [])],
+    kontenjan: detectKontenjan(baslik), sehir: "Türkiye Geneli",
+    baslangicTarihi, bitisTarihi, durum: "aktif", kaynakUrl,
+    ozetSartlar: ["Resmî ilan metnindeki başvuru şartlarını inceleyiniz."],
+  };
+}
+
 function parseAnnouncements(html, baseUrl) {
   if (!html) return [];
   const results = [];
   const linkRegex = /<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  const keywords = /(personel\s+alım|memur\s+alım|sözleşmeli\s+personel|zabıta\s+memuru|itfaiye\s+eri|sürekli\s+işçi|personel|memur|zabıta|sözleşmeli|alım|işçi|itfaiye|tekniker)/i;
+  const keywords = /(personel|memur|zabıta|sözleşmeli|alım|işçi|itfaiye|tekniker)/i;
   let match;
   while ((match = linkRegex.exec(html)) !== null) {
     const href = match[1].trim();
     const rawTitle = match[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     if (rawTitle.length < 15 || !keywords.test(rawTitle)) continue;
-    const id = canonicalId(rawTitle);
-    if (!id) continue;
-    const { kurum, baslik } = parseKurumAndTitle(rawTitle);
-    const { baslangicTarihi, bitisTarihi } = parseTurkishDateRange(rawTitle);
-    const { ogrenimDuzeyi, kpssPuanTuru } = detectOgrenimAndPuan(rawTitle);
-    const kaynakUrl = href.startsWith("http") ? href : new URL(href, baseUrl).toString();
-    results.push({
-      id, kurum, kurumTuru: detectKurumTuru(kurum), baslik,
-      istihdamTuru: detectIstihdamTuru(baslik), ogrenimDuzeyi, kpssPuanTuru,
-      tabanPuan: null, nitelikKodlari: [...new Set(rawTitle.match(/\b[23467]\d{3}\b/g) || [])],
-      kontenjan: detectKontenjan(baslik), sehir: "Türkiye Geneli",
-      baslangicTarihi, bitisTarihi, durum: "aktif", kaynakUrl,
-      ozetSartlar: ["Resmî ilan metnindeki başvuru şartlarını inceleyiniz."],
-    });
+    const item = buildAnnouncement(rawTitle, href.startsWith("http") ? href : new URL(href, baseUrl).toString());
+    if (item) results.push(item);
   }
   return results;
 }
 
 async function fetchSbbAllPages() {
   const baseUrl = "https://kamuilan.sbb.gov.tr/";
-  const firstHtml = await safeFetchText(baseUrl);
-  if (!firstHtml) return [];
-  const all = [...parseAnnouncements(firstHtml, baseUrl)];
-  const postBacks = [...new Set([...firstHtml.matchAll(/__doPostBack\(['"]([^'"]+)['"],\s*['"]([^'"]*)['"]\)/g)].map((m) => `${m[1]}|${m[2]}`))].slice(0, 8);
-  const vs = firstHtml.match(/id="__VIEWSTATE"\s+value="([^"]+)"/)?.[1];
-  const ev = firstHtml.match(/id="__EVENTVALIDATION"\s+value="([^"]+)"/)?.[1];
-  if (vs && ev && postBacks.length > 0) {
-    for (const pb of postBacks) {
-      const [target, arg] = pb.split("|");
-      const body = new URLSearchParams({ __EVENTTARGET: target, __EVENTARGUMENT: arg, __VIEWSTATE: vs, __EVENTVALIDATION: ev });
-      const pageHtml = await safeFetchText(baseUrl, { method: "POST", body, headers: { "Content-Type": "application/x-www-form-urlencoded" } });
-      if (pageHtml) all.push(...parseAnnouncements(pageHtml, baseUrl));
-      await sleep(250);
-    }
+  let html = await safeFetchText(baseUrl);
+  if (!html) return [];
+  const all = [...parseAnnouncements(html, baseUrl)];
+  const postBacks = [...new Set([...html.matchAll(/__doPostBack\(['"]([^'"]+)['"],\s*['"]([^'"]*)['"]\)/g)].map((m) => `${m[1]}|${m[2]}`))].slice(0, 12);
+  for (const pb of postBacks) {
+    const vs = html.match(/id="__VIEWSTATE"\s+value="([^"]+)"/)?.[1];
+    const vsg = html.match(/id="__VIEWSTATEGENERATOR"\s+value="([^"]+)"/)?.[1] || "";
+    const ev = html.match(/id="__EVENTVALIDATION"\s+value="([^"]+)"/)?.[1];
+    if (!vs || !ev) break;
+    const [target, arg] = pb.split("|");
+    const body = new URLSearchParams({ __EVENTTARGET: target, __EVENTARGUMENT: arg, __VIEWSTATE: vs, __VIEWSTATEGENERATOR: vsg, __EVENTVALIDATION: ev });
+    const nextHtml = await safeFetchText(baseUrl, { method: "POST", body, headers: { "Content-Type": "application/x-www-form-urlencoded" } });
+    if (nextHtml) { html = nextHtml; all.push(...parseAnnouncements(nextHtml, baseUrl)); }
+    await sleep(250);
   }
   return all;
 }
 
-async function fetchResmiGazeteLast7Days() {
+async function fetchKariyerKapisi() {
+  const url = "https://kariyerkapisi.gov.tr/isealim";
+  const html = await safeFetchText(url);
+  return html ? parseAnnouncements(html, url) : [];
+}
+
+async function fetchResmiGazeteLast14Days() {
   const all = [];
-  for (let i = 0; i < 7; i++) {
+  for (let i = 0; i < 14; i++) {
     const d = new Date(Date.now() - i * 86400000);
     const yyyy = d.getFullYear();
     const mm = String(d.getMonth() + 1).padStart(2, "0");
@@ -176,8 +186,8 @@ async function enrichFromDetail(item) {
 async function main() {
   const existing = JSON.parse(await readFile(DATA_PATH, "utf8"));
   const today = new Date().toISOString().slice(0, 10);
-  const [sbbItems, rgItems] = await Promise.all([fetchSbbAllPages(), fetchResmiGazeteLast7Days()]);
-  const fetchedRaw = [...sbbItems, ...rgItems];
+  const [sbbItems, kkItems, rgItems] = await Promise.all([fetchSbbAllPages(), fetchKariyerKapisi(), fetchResmiGazeteLast14Days()]);
+  const fetchedRaw = [...sbbItems, ...kkItems, ...rgItems];
   const updatedExisting = existing.map((i) => ({ ...i, durum: i.bitisTarihi && i.bitisTarihi < today ? "kapandi" : i.durum }));
   if (fetchedRaw.length === 0) {
     console.warn("[uyari] Kaynaklardan yeni ilan ayrıştırılamadı; mevcut veri korunuyor.");
