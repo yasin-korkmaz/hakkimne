@@ -14,6 +14,7 @@ const trLower = (s) => (s || "").toLocaleLowerCase("tr-TR");
 
 function cleanTitle(raw) {
   return raw
+    .replace(/([A-Za-zÇĞİÖŞÜçğıöşü])(\d)/g, "$1 $2")
     .replace(/\(?\s*\d{1,2}\s+[a-zçğıöşü]+\s*[-–]\s*\d{1,2}\s+[a-zçğıöşü]+\s*\)?\s*$/i, "")
     .replace(/\s+/g, " ")
     .trim();
@@ -45,16 +46,16 @@ function parseTurkishDateRange(title) {
 }
 
 function extractBolumler(text) {
-  const candidates = [
+  const list = [
     "Bilgisayar Programcılığı", "Adalet", "Büro Yönetimi", "Muhasebe", "Maliye", "İktisat",
     "İşletme", "Hukuk", "Hemşirelik", "Mühendislik", "İnşaat", "Elektrik", "Makine",
     "Sivil Savunma ve İtfaiyecilik", "Özel Güvenlik", "Tıbbi Sekreterlik", "Çocuk Gelişimi",
   ];
   const l = trLower(text);
-  return candidates.filter((b) => l.includes(trLower(b)));
+  return list.filter((b) => l.includes(trLower(b)));
 }
 
-function buildItem(rawTitle, kaynakUrl, extra = {}) {
+function buildItem(rawTitle, basvuruUrl, extra = {}) {
   const id = canonicalId(rawTitle);
   if (!id) return null;
   const baslik = cleanTitle(rawTitle);
@@ -79,15 +80,17 @@ function buildItem(rawTitle, kaynakUrl, extra = {}) {
     : ogrenimDuzeyi === "Lisans" ? "KPSSP3" : "KPSS Şartsız";
   const codes = [...new Set(fullText.match(/\b[23467]\d{3}\b/g) || [])].slice(0, 10);
   const bolumler = extractBolumler(fullText);
-  const safeUrl = kaynakUrl.includes("kamuilan.sbb.gov.tr/ilanDetay") ? "https://kamuilan.sbb.gov.tr/" : kaynakUrl;
+  const [y, m, d] = baslangicTarihi.split("-");
+  const rgFallback = `https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/${y}/${m}/${y}${m}${d}-4.htm`;
+  const finalUrl = basvuruUrl && !basvuruUrl.includes("kamuilan.sbb.gov.tr/ilanDetay") ? basvuruUrl : rgFallback;
   const detayMetni = (extra.detayMetni || "").slice(0, 600);
-  const ozetSartlar = extra.ozetSartlar?.length ? extra.ozetSartlar : (detayMetni ? [detayMetni.slice(0, 180)] : [`${ogrenimDuzeyi} düzeyi, ${kpssPuanTuru} puan türü.`]);
+  const sartMaddeleri = extra.sartMaddeleri?.length ? extra.sartMaddeleri : [`${ogrenimDuzeyi} düzeyi, ${kpssPuanTuru} puan türü.`];
 
   return {
     id, kurum, kurumTuru, baslik, istihdamTuru, ogrenimDuzeyi, kpssPuanTuru,
-    tabanPuan: null, nitelikKodlari: codes, bolumler, detayMetni,
+    tabanPuan: null, nitelikKodlari: codes, bolumler, detayMetni, sartMaddeleri,
     kontenjan, sehir: extra.sehir || "Türkiye Geneli", baslangicTarihi, bitisTarihi,
-    durum: "aktif", kaynakUrl: safeUrl, ozetSartlar,
+    durum: "aktif", basvuruUrl: finalUrl, kaynakUrl: finalUrl, ozetSartlar: sartMaddeleri,
   };
 }
 
@@ -103,10 +106,8 @@ async function scrapeKariyerKapisi(browser) {
       for (const row of list) {
         const title = row.baslik || row.ilanAdi || row.title || row.pozisyon;
         if (!title) continue;
-        const item = buildItem(String(title), "https://kariyerkapisi.gov.tr/isealim", {
-          kurum: row.kurumAdi || row.kurum || "",
-          detayMetni: row.aciklama || row.ozet || JSON.stringify(row).slice(0, 400),
-        });
+        const url = row.url || (row.id ? `https://kariyerkapisi.gov.tr/isealim/ilan/${row.id}` : "https://kariyerkapisi.gov.tr/isealim");
+        const item = buildItem(String(title), url, { kurum: row.kurumAdi || row.kurum || "", detayMetni: row.aciklama || row.ozet || "" });
         if (item) collected.push(item);
       }
     } catch {}
@@ -122,49 +123,70 @@ async function scrapeKariyerKapisi(browser) {
   return collected;
 }
 
-async function scrapeSbbAllPages(browser) {
+async function scrapeSbbWithPool(browser) {
   const page = await browser.newPage();
-  const collected = [];
+  const rawLinks = [];
   try {
     await page.goto("https://kamuilan.sbb.gov.tr/", { waitUntil: "networkidle2", timeout: 30000 });
-    for (let p = 1; p <= 6; p++) {
+    for (let p = 1; p <= 5; p++) {
       const links = await page.evaluate(() =>
         Array.from(document.querySelectorAll("a[href*='ilanDetay']")).map((a) => ({
           text: (a.textContent || "").replace(/\s+/g, " ").trim(),
           href: a.href,
         }))
       );
-      for (const l of links) {
-        const item = buildItem(l.text, "https://kamuilan.sbb.gov.tr/");
-        if (item) collected.push(item);
-      }
+      rawLinks.push(...links);
       const nextBtn = await page.$(`a[href*="__doPostBack"][href*="Page$${p + 1}"]`);
       if (!nextBtn) break;
       await Promise.all([page.waitForNavigation({ waitUntil: "networkidle2", timeout: 20000 }).catch(() => {}), nextBtn.click()]);
-      await sleep(400);
+      await sleep(300);
     }
-  } catch (e) {
-    console.warn(`[uyari] SBB: ${e.message}`);
   } finally {
     await page.close();
   }
-  return collected;
+
+  const results = [];
+  const pool = await Promise.all([browser.newPage(), browser.newPage(), browser.newPage()]);
+  let idx = 0;
+  async function worker(tab) {
+    while (idx < rawLinks.length) {
+      const link = rawLinks[idx++];
+      try {
+        await tab.goto(link.href, { waitUntil: "domcontentloaded", timeout: 15000 });
+        const detail = await tab.evaluate(() => {
+          const text = (document.body.innerText || "").replace(/\s+/g, " ").trim();
+          const ext = Array.from(document.querySelectorAll("a[href]"))
+            .map((a) => a.href)
+            .find((h) => /^https?:\/\//i.test(h) && !h.includes("kamuilan.sbb.gov.tr") && (h.includes("kariyerkapisi") || h.includes("resmigazete") || h.includes(".gov.tr")));
+          const bullets = text.split(/(?<=[.!?])\s+/).filter((s) => s.length > 25 && /(şart|puan|mezun|başvuru|kpss|belge)/i.test(s)).slice(0, 4);
+          return { text: text.slice(0, 600), ext: ext || "", bullets };
+        });
+        const item = buildItem(link.text, detail.ext, { detayMetni: detail.text, sartMaddeleri: detail.bullets });
+        if (item) results.push(item);
+      } catch {
+        const item = buildItem(link.text, "");
+        if (item) results.push(item);
+      }
+    }
+  }
+  await Promise.all(pool.map(worker));
+  await Promise.all(pool.map((t) => t.close()));
+  return results;
 }
 
 async function main() {
   const today = new Date().toISOString().slice(0, 10);
   const browser = await puppeteer.launch({ executablePath: EDGE_PATH, headless: "new", args: ["--no-sandbox"] });
   try {
-    const [kkItems, sbbItems] = await Promise.all([scrapeKariyerKapisi(browser), scrapeSbbAllPages(browser)]);
-    const fetched = [...kkItems, ...sbbItems];
+    const [kkItems, sbbItems] = await Promise.all([scrapeKariyerKapisi(browser), scrapeSbbWithPool(browser)]);
     const seenIds = new Set();
-    const seenKurumKontenjan = new Set();
+    const seenKK = new Set();
     const unique = [];
-    for (const item of fetched) {
+    for (const item of [...kkItems, ...sbbItems]) {
       const kkKey = `${trLower(item.kurum)}::${item.kontenjan}`;
-      if (seenIds.has(item.id) || seenKurumKontenjan.has(kkKey) || (item.bitisTarihi && item.bitisTarihi < today)) continue;
+      if (seenIds.has(item.id) || seenKK.has(kkKey) || (item.bitisTarihi && item.bitisTarihi < today)) continue;
       seenIds.add(item.id);
-      seenKurumKontenjan.add(kkKey);
+      seenKK.add(kkKey);
       unique.push(item);
     }
     await writeFile(DATA_PATH, JSON.stringify(unique, null, 2) + "\n", "utf8");

@@ -109,17 +109,17 @@ export function IlanDetayModal({ ilan, onClose }: IlanDetayModalProps) {
           <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
             İlan Şartları Özeti
           </h3>
-          {ilan.detayMetni ? (
-            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line">
-              {ilan.detayMetni}
-            </p>
-          ) : (
+          {(ilan.sartMaddeleri?.length || ilan.ozetSartlar.length) > 0 ? (
             <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc pl-4">
-              {ilan.ozetSartlar.map((sart, idx) => (
+              {(ilan.sartMaddeleri?.length ? ilan.sartMaddeleri : ilan.ozetSartlar).map((sart, idx) => (
                 <li key={idx}>{sart}</li>
               ))}
             </ul>
-          )}
+          ) : ilan.detayMetni ? (
+            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line">
+              {ilan.detayMetni}
+            </p>
+          ) : null}
         </div>
 
         <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-end gap-3">
@@ -131,7 +131,7 @@ export function IlanDetayModal({ ilan, onClose }: IlanDetayModalProps) {
             Kapat
           </button>
           <a
-            href={ilan.kaynakUrl}
+            href={ilan.basvuruUrl || ilan.kaynakUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1769E0] hover:bg-[#123C68] text-white text-xs sm:text-sm font-bold transition-colors min-h-[44px]"

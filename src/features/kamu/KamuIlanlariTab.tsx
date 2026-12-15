@@ -21,8 +21,10 @@ export interface KamuIlani {
   baslangicTarihi: string;
   bitisTarihi: string;
   durum: "aktif" | "kapandi";
+  basvuruUrl?: string;
   kaynakUrl: string;
   ozetSartlar: string[];
+  sartMaddeleri?: string[];
   bolumler?: string[];
   detayMetni?: string;
 }
