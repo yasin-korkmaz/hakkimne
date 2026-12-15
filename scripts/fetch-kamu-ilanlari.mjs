@@ -99,16 +99,26 @@ async function scrapeKariyerKapisi(browser) {
   const collected = [];
   page.on("response", async (res) => {
     try {
+      if (res.request().method() === "OPTIONS") return;
       if (!(res.headers()["content-type"] || "").includes("application/json")) return;
       const data = await res.json();
-      const list = Array.isArray(data) ? data : data?.data || data?.items || data?.result || [];
+      const list = Array.isArray(data) ? data : data?.searchIlan || data?.data || data?.items || data?.result || [];
       if (!Array.isArray(list)) return;
       for (const row of list) {
-        const title = row.baslik || row.ilanAdi || row.title || row.pozisyon;
+        const title = row.ilanBaslik || row.baslik || row.ilanAdi || row.title || row.pozisyon;
         if (!title) continue;
-        const url = row.url || (row.id ? `https://kariyerkapisi.gov.tr/isealim/ilan/${row.id}` : "https://kariyerkapisi.gov.tr/isealim");
-        const item = buildItem(String(title), url, { kurum: row.kurumAdi || row.kurum || "", detayMetni: row.aciklama || row.ozet || "" });
-        if (item) collected.push(item);
+        const url = row.guid
+          ? `https://kariyerkapisi.gov.tr/isealim/ilan/${row.guid}`
+          : row.url || "https://kariyerkapisi.gov.tr/isealim";
+        const item = buildItem(String(title), url, {
+          kurum: row.kurumAdi || row.kurum || "",
+          detayMetni: row.aciklama || row.ozet || `${row.ilanTuru || ""} ${row.birimAdi || ""}`.trim(),
+        });
+        if (item) {
+          if (row.basTarih) item.baslangicTarihi = String(row.basTarih).slice(0, 10);
+          if (row.bitTarih) item.bitisTarihi = String(row.bitTarih).slice(0, 10);
+          collected.push(item);
+        }
       }
     } catch {}
   });
