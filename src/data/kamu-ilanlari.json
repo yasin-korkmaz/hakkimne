@@ -184,32 +184,6 @@
     ]
   },
   {
-    "id": "dicle-kalkinma-ajansi-4-uzman-personel-alim-ilani",
-    "kurum": "DİCLE KALKINMA AJANSI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "Sözleşmeli Personel İlanları — GENEL SEKRETERLİK",
-    "sartMaddeleri": [
-      "Sözleşmeli Personel İlanları — GENEL SEKRETERLİK"
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-04",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "kaynakUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ozetSartlar": [
-      "Sözleşmeli Personel İlanları — GENEL SEKRETERLİK"
-    ]
-  },
-  {
     "id": "tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alim-ilani",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "kurumTuru": "Bakanlık",
@@ -1024,6 +998,32 @@
     ]
   },
   {
+    "id": "kuzey-anadolu-kalkinma-ajansi-kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-ali",
+    "kurum": "KUZEY ANADOLU KALKINMA AJANSI",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "Sözleşmeli Personel İlanları — KURUMSAL YÖNETİM BİRİMİ",
+    "sartMaddeleri": [
+      "Sözleşmeli Personel İlanları — KURUMSAL YÖNETİM BİRİMİ"
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-24",
+    "bitisTarihi": "2027-01-14",
+    "durum": "aktif",
+    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
+    "kaynakUrl": "https://kariyerkapisi.gov.tr/isealim",
+    "ozetSartlar": [
+      "Sözleşmeli Personel İlanları — KURUMSAL YÖNETİM BİRİMİ"
+    ]
+  },
+  {
     "id": "sermaye-piyasasi-kurulu-baskanligi-yetistirilmek-amaciyla-2027-yilinda-yurt-disi",
     "kurum": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
     "kurumTuru": "KİT / Başkanlık",
@@ -1050,32 +1050,6 @@
     ]
   },
   {
-    "id": "savunma-sanayii-baskanligi-26-proje-bazli-sozlesmeli-personel-alacak",
-    "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "Aradığınız sayfa bulunamadı. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-11-20",
-    "bitisTarihi": "2026-12-21",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
     "id": "turkiye-petrolleri-anonim-ortakligi-23-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
@@ -1099,6 +1073,32 @@
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
     "ozetSartlar": [
       "Önlisans düzeyi, KPSSP93 puan türü."
+    ]
+  },
+  {
+    "id": "savunma-sanayii-baskanligi-26-proje-bazli-sozlesmeli-personel-alacak",
+    "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-11-20",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
@@ -1154,32 +1154,6 @@
     ]
   },
   {
-    "id": "turkiye-petrolleri-anonim-ortakligi-5-kisilik-onlisans-mezunu-personel-alacak",
-    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Önlisans",
-    "kpssPuanTuru": "KPSSP93",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Önlisans düzeyi, KPSSP93 puan türü."
-    ],
-    "kontenjan": 5,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-21",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
-    "ozetSartlar": [
-      "Önlisans düzeyi, KPSSP93 puan türü."
-    ]
-  },
-  {
     "id": "turkiye-petrolleri-anonim-ortakligi-14-kisilik-onlisans-mezunu-personel-alacak",
     "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
     "kurumTuru": "KİT / Başkanlık",
@@ -1195,6 +1169,32 @@
       "Önlisans düzeyi, KPSSP93 puan türü."
     ],
     "kontenjan": 14,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-15",
+    "bitisTarihi": "2026-12-21",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+    "ozetSartlar": [
+      "Önlisans düzeyi, KPSSP93 puan türü."
+    ]
+  },
+  {
+    "id": "turkiye-petrolleri-anonim-ortakligi-5-kisilik-onlisans-mezunu-personel-alacak",
+    "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Önlisans",
+    "kpssPuanTuru": "KPSSP93",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Önlisans düzeyi, KPSSP93 puan türü."
+    ],
+    "kontenjan": 5,
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-15",
     "bitisTarihi": "2026-12-21",
@@ -1628,6 +1628,58 @@
     ]
   },
   {
+    "id": "munzur-universitesi-10-sozlesmeli-personel-alacak",
+    "kurum": "MUNZUR ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 10,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-23",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-uzman-erbas-temini",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+    "kurumTuru": "Bakanlık",
+    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-09",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
     "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-sozlesmeli-er-temin",
     "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
     "kurumTuru": "Bakanlık",
@@ -1674,32 +1726,6 @@
     "sehir": "Türkiye Geneli",
     "baslangicTarihi": "2026-12-08",
     "bitisTarihi": "2027-01-08",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 23,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-08",
-    "bitisTarihi": "2026-12-22",
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
@@ -1760,32 +1786,6 @@
     ]
   },
   {
-    "id": "karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
-    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-07",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
     "id": "istanbul-universitesi-cerrahpasa-59-adet-sozlesmeli-personel-alacak",
     "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
     "kurumTuru": "Üniversite",
@@ -1838,32 +1838,6 @@
     ]
   },
   {
-    "id": "munzur-universitesi-10-sozlesmeli-personel-alacak",
-    "kurum": "MUNZUR ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 10,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-09",
-    "bitisTarihi": "2026-12-23",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
     "id": "selcuk-universitesi-18-sozlesmeli-personel-alacak",
     "kurum": "SELÇUK ÜNİVERSİTESİ",
     "kurumTuru": "Üniversite",
@@ -1885,6 +1859,32 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "kuzey-anadolu-kalkinma-ajansi-4-alacak",
+    "kurum": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-24",
+    "bitisTarihi": "2027-01-14",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -1937,32 +1937,6 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270113-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270113-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak",
-    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 7 SÖZLEŞMELİ PERSONEL ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 7,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-11-30",
-    "bitisTarihi": "2026-12-15",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -2072,10 +2046,10 @@
     ]
   },
   {
-    "id": "milli-savunma-bakanligikara-kuvvetleri-komutanligi-2026-yili-uzman-erbas-temini",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
-    "kurumTuru": "Bakanlık",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞIKARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+    "id": "alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak",
+    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2086,13 +2060,13 @@
     "sartMaddeleri": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ],
-    "kontenjan": 1,
+    "kontenjan": 23,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-09",
-    "bitisTarihi": "2026-12-29",
+    "baslangicTarihi": "2026-12-08",
+    "bitisTarihi": "2026-12-22",
     "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -2119,6 +2093,32 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
+    "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
+    "kurumTuru": "KİT / Başkanlık",
+    "baslik": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-07",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -2176,10 +2176,10 @@
     ]
   },
   {
-    "id": "kuzey-anadolu-kalkinma-ajansi-4-alacak",
-    "kurum": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
-    "kurumTuru": "KİT / Başkanlık",
-    "baslik": "KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK",
+    "id": "bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alacak",
+    "kurum": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ 64 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ 64 ÖĞRETİM ÜYESİ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2192,20 +2192,20 @@
     ],
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-24",
-    "bitisTarihi": "2027-01-14",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-30",
     "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
   },
   {
-    "id": "giresun-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "bogazici-universitesi-2-ogretim-elemani-alacak",
+    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK",
     "kurumTuru": "Üniversite",
-    "baslik": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2218,11 +2218,219 @@
     ],
     "kontenjan": 1,
     "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-15",
-    "bitisTarihi": "2026-12-29",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-30",
     "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "nigde-omer-halisdemir-universitesiiptal-ilani",
+    "kurum": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİİPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİİPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "adiyaman-belediye-baskanligi-3-mimar-alacak",
+    "kurum": "ADIYAMAN BELEDİYE BAŞKANLIĞI 3 MİMAR ALACAK",
+    "kurumTuru": "Belediye",
+    "baslik": "ADIYAMAN BELEDİYE BAŞKANLIĞI 3 MİMAR ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-01-25",
+    "bitisTarihi": "2027-01-27",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "konya-buyuksehir-belediye-baskanligi-100-itfaiye-eri-alacak",
+    "kurum": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 100 İTFAİYE ERİ ALACAK",
+    "kurumTuru": "Belediye",
+    "baslik": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 100 İTFAİYE ERİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-01-25",
+    "bitisTarihi": "2027-01-29",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "konya-buyuksehir-belediye-baskanligi-146-memur-alacak",
+    "kurum": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+    "kurumTuru": "Belediye",
+    "baslik": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 146 MEMUR ALACAK",
+    "istihdamTuru": "657 Kadrolu",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 146,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-02-09",
+    "bitisTarihi": "2027-02-11",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/02/20270209-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/02/20270209-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "mersin-buyuksehir-belediye-baskanligi-40-itfaiye-eri-alacak",
+    "kurum": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 40 İTFAİYE ERİ ALACAK",
+    "kurumTuru": "Belediye",
+    "baslik": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 40 İTFAİYE ERİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-02-15",
+    "bitisTarihi": "2027-02-19",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/02/20270215-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/02/20270215-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-1-ogretim-elemani-ala",
+    "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-30",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bandirma-onyedi-eylul-universitesiiptal-ilani",
+    "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİİPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİİPTAL İLANI",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-16",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "emirdag-belediye-baskanligi-2-sozlesmeli-personel-alacak",
+    "kurum": "EMİRDAĞ BELEDİYE BAŞKANLIĞI",
+    "kurumTuru": "Belediye",
+    "baslik": "EMİRDAĞ BELEDİYE BAŞKANLIĞI 2 SÖZLEŞMELİ PERSONEL ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 2,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-01-20",
+    "bitisTarihi": "2027-01-22",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270120-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270120-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -2306,6 +2514,84 @@
     ]
   },
   {
+    "id": "giresun-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-15",
+    "bitisTarihi": "2026-12-29",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "kafkas-universitesi-kafkas-universitesi-24-ogretim-elemani-alacak",
+    "kurum": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "balikesir-universitesi-5-ogretim-uyesi-alacak",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-14",
+    "bitisTarihi": "2026-12-28",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
     "id": "suleyman-demirel-universitesi-6-ogretim-uyesi-alacak",
     "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
     "kurumTuru": "Üniversite",
@@ -2358,10 +2644,10 @@
     ]
   },
   {
-    "id": "kafkas-universitesi-kafkas-universitesi-24-ogretim-elemani-alacak",
-    "kurum": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "id": "sirnak-universitesi-6-ogretim-uyesi-alacak",
+    "kurum": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
     "kurumTuru": "Üniversite",
-    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "baslik": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2379,32 +2665,6 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-edildi",
-    "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
-    "kurumTuru": "Üniversite",
-    "baslik": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-12",
-    "bitisTarihi": "2026-12-26",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -2462,36 +2722,10 @@
     ]
   },
   {
-    "id": "sirnak-universitesi-6-ogretim-uyesi-alacak",
-    "kurum": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
+    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
     "kurumTuru": "Üniversite",
-    "baslik": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "ankara-haci-bayram-veli-universitesiiptal-ilani",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2540,62 +2774,10 @@
     ]
   },
   {
-    "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
-    "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
+    "id": "ankara-haci-bayram-veli-universitesiiptal-ilani",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
     "kurumTuru": "Üniversite",
-    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "sinop-universitesi-7-ogretim-uyesi-alacak",
-    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-10",
-    "bitisTarihi": "2026-12-24",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "sinop-universitesi-7-ogretim-elemani-alacak",
-    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİİPTAL İLANI",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -2670,6 +2852,58 @@
     ]
   },
   {
+    "id": "sinop-universitesi-7-ogretim-uyesi-alacak",
+    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "sinop-universitesi-7-ogretim-elemani-alacak",
+    "kurum": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "SİNOP ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-10",
+    "bitisTarihi": "2026-12-24",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
     "id": "inonu-universitesi-4-ogretim-elemani-alacak",
     "kurum": "İNÖNÜ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK",
     "kurumTuru": "Üniversite",
@@ -2722,6 +2956,32 @@
     ]
   },
   {
+    "id": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-edildi",
+    "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "kurumTuru": "Üniversite",
+    "baslik": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ 1 ARAŞTIRMA GÖREVLİSİ İLANI İPTAL EDİLDİ",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-12",
+    "bitisTarihi": "2026-12-26",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
     "id": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak",
     "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK",
     "kurumTuru": "Üniversite",
@@ -2769,32 +3029,6 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270118-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270118-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "balikesir-universitesi-5-ogretim-uyesi-alacak",
-    "kurum": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-14",
-    "bitisTarihi": "2026-12-28",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -3008,6 +3242,32 @@
     ]
   },
   {
+    "id": "zeytinburnu-belediye-baskanligi-30-zabita-memuru-alacak",
+    "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+    "kurumTuru": "Belediye",
+    "baslik": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK",
+    "istihdamTuru": "657 Kadrolu",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 30,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2027-01-11",
+    "bitisTarihi": "2027-01-13",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270111-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270111-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
     "id": "safranbolu-belediye-baskanligi-1-sozlesmeli-personel-alacak",
     "kurum": "SAFRANBOLU BELEDİYE BAŞKANLIĞI",
     "kurumTuru": "Belediye",
@@ -3029,6 +3289,32 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "batman-universitesi-9-ogretim-uyesi-alacak",
+    "kurum": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
+    "kurumTuru": "Üniversite",
+    "baslik": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-04",
+    "bitisTarihi": "2026-12-18",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
@@ -3086,58 +3372,6 @@
     ]
   },
   {
-    "id": "batman-universitesi-9-ogretim-uyesi-alacak",
-    "kurum": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
-    "kurumTuru": "Üniversite",
-    "baslik": "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-04",
-    "bitisTarihi": "2026-12-18",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "bartin-universitesi-iptal-ilani",
-    "kurum": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
-    "kurumTuru": "Üniversite",
-    "baslik": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
-    "istihdamTuru": "4/B Sözleşmeli",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 1,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2026-12-03",
-    "bitisTarihi": "2026-12-17",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
     "id": "mersin-universitesi-79-ogretim-uyesi-alacak",
     "kurum": "MERSİN ÜNİVERSİTESİ 79 ÖĞRETİM ÜYESİ ALACAK",
     "kurumTuru": "Üniversite",
@@ -3168,6 +3402,32 @@
     "kurum": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
     "kurumTuru": "Üniversite",
     "baslik": "MERSİN ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "istihdamTuru": "4/B Sözleşmeli",
+    "ogrenimDuzeyi": "Karma",
+    "kpssPuanTuru": "KPSS Şartsız",
+    "tabanPuan": null,
+    "nitelikKodlari": [],
+    "bolumler": [],
+    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "sartMaddeleri": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ],
+    "kontenjan": 1,
+    "sehir": "Türkiye Geneli",
+    "baslangicTarihi": "2026-12-03",
+    "bitisTarihi": "2026-12-17",
+    "durum": "aktif",
+    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4.htm",
+    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4.htm",
+    "ozetSartlar": [
+      "Karma düzeyi, KPSS Şartsız puan türü."
+    ]
+  },
+  {
+    "id": "bartin-universitesi-iptal-ilani",
+    "kurum": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
+    "kurumTuru": "Üniversite",
+    "baslik": "BARTIN ÜNİVERSİTESİ İPTAL İLANI",
     "istihdamTuru": "4/B Sözleşmeli",
     "ogrenimDuzeyi": "Karma",
     "kpssPuanTuru": "KPSS Şartsız",
@@ -3393,32 +3653,6 @@
     "durum": "aktif",
     "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4.htm",
     "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4.htm",
-    "ozetSartlar": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ]
-  },
-  {
-    "id": "zeytinburnu-belediye-baskanligi-30-zabita-memuru-alacak",
-    "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
-    "kurumTuru": "Belediye",
-    "baslik": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK",
-    "istihdamTuru": "657 Kadrolu",
-    "ogrenimDuzeyi": "Karma",
-    "kpssPuanTuru": "KPSS Şartsız",
-    "tabanPuan": null,
-    "nitelikKodlari": [],
-    "bolumler": [],
-    "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-    "sartMaddeleri": [
-      "Karma düzeyi, KPSS Şartsız puan türü."
-    ],
-    "kontenjan": 30,
-    "sehir": "Türkiye Geneli",
-    "baslangicTarihi": "2027-01-11",
-    "bitisTarihi": "2027-01-13",
-    "durum": "aktif",
-    "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270111-4.htm",
-    "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270111-4.htm",
     "ozetSartlar": [
       "Karma düzeyi, KPSS Şartsız puan türü."
     ]
