@@ -52,7 +52,7 @@ export interface KamuProfil {
 
 export interface UygunlukSonucu {
   puan: number;
-  etiket: "Güçlü Uyum" | "Kısmi Uyum" | "Uyumlu Görünmüyor";
+  etiket: "Güçlü Uyum" | "Kısmi Uyum" | "Kısmi Bilgi · İlanı Doğrulayın" | "Uyumlu Görünmüyor";
   gerekceler: string[];
 }
 
@@ -208,8 +208,22 @@ export function hesaplaUygunluk(ilan: KamuIlani, profil: KamuProfil): UygunlukSo
     gerekceler.push("Şehir tercihi uyumlu (+5).");
   }
 
+  const hasNotr =
+    ilan.kpssPuanTuru === "Belirtilmedi / İlan metninde" || ilan.tabanPuan === null;
+  const hasConflict =
+    (Boolean(profil.ogrenim) &&
+      ilan.ogrenimDuzeyi !== "Karma" &&
+      ilan.ogrenimDuzeyi !== profil.ogrenim) ||
+    (ilan.tabanPuan !== null && !Number.isNaN(userScore) && userScore < ilan.tabanPuan);
+
   const etiket: UygunlukSonucu["etiket"] =
-    puan >= 75 ? "Güçlü Uyum" : puan >= 45 ? "Kısmi Uyum" : "Uyumlu Görünmüyor";
+    puan >= 75
+      ? "Güçlü Uyum"
+      : puan >= 45
+      ? "Kısmi Uyum"
+      : hasNotr && !hasConflict
+      ? "Kısmi Bilgi · İlanı Doğrulayın"
+      : "Uyumlu Görünmüyor";
 
   return { puan, etiket, gerekceler };
 }

@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PrivacyAnalytics from "@/components/PrivacyAnalytics";
 import CookieBanner from "@/components/CookieBanner";
+import { MainContainer } from "@/components/MainContainer";
 import "./globals.css";
 
 /**
@@ -95,9 +96,7 @@ export default function RootLayout({
         <Header />
 
         {/* Ana İçerik */}
-        <main id="main-content" tabIndex={-1} className="flex-1 max-w-4xl w-full mx-auto px-4 py-8 sm:py-10 focus:outline-none overflow-x-hidden">
-          {children}
-        </main>
+        <MainContainer>{children}</MainContainer>
 
         {/* Alt Bilgi (Footer) */}
         <Footer />

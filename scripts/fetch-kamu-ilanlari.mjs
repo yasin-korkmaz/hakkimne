@@ -183,6 +183,12 @@ function parseKontenjan(baslik) {
       return { kontenjan: n || 1, kontenjanDagilimi: null };
     }
   }
+  const nums = [...baslik.matchAll(/\b(\d{1,4})\b/g)]
+    .map((m) => parseInt(m[1], 10))
+    .filter((n) => n > 1 && !(n >= 2020 && n <= 2030) && n !== 4 && !VALID_KODLAR.has(String(n)));
+  if (nums.length > 0) {
+    return { kontenjan: nums[0], kontenjanDagilimi: null };
+  }
   return { kontenjan: 1, kontenjanDagilimi: null };
 }
 

@@ -190,9 +190,9 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
       </div>
 
       {/* 3 Sütunlu Ana İçerik */}
-      <div className="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)_310px] gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)] xl:grid-cols-[260px_minmax(0,1fr)_320px] gap-6 items-start">
         {/* Sol Sütun */}
-        <aside className="bg-white border border-slate-200 rounded-2xl p-5 space-y-5">
+        <aside className="min-w-0 overflow-hidden bg-white border border-slate-200 rounded-2xl p-5 space-y-5">
           <div className="flex flex-col items-center text-center gap-3">
             <KurumLogo kurum={ilan.kurum} size="detail" />
             <p className="text-xs font-bold text-[#0B1F33] leading-snug">{ilan.kurum}</p>
@@ -253,14 +253,14 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
         </aside>
 
         {/* Orta Sütun: Özet Tablosu */}
-        <main className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 space-y-5">
+        <main className="min-w-0 overflow-hidden bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 space-y-5">
           <h2 className="text-base font-bold text-[#0B1F33]">İlan Özet Bilgileri</h2>
           <dl className="divide-y divide-slate-100 text-sm">
             {ozetSatirlari.map(([label, value]) => (
-              <div key={label} className="py-2.5 grid grid-cols-[140px_minmax(0,1fr)] sm:grid-cols-[170px_minmax(0,1fr)] gap-4 items-start">
+              <div key={label} className="py-3 grid grid-cols-1 sm:grid-cols-[160px_minmax(0,1fr)] gap-x-4 gap-y-1 items-start">
                 <dt className="text-xs font-semibold text-slate-500">{label}</dt>
-                <dd className="text-xs sm:text-sm font-medium text-[#0B1F33] text-left">
-                  <span className={value.length <= 28 ? "whitespace-nowrap" : ""}>{value}</span>
+                <dd className="text-xs sm:text-sm font-medium text-[#0B1F33] min-w-0 break-words text-left">
+                  {value}
                 </dd>
               </div>
             ))}
@@ -299,7 +299,7 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
         </main>
 
         {/* Sağ Sütun: 3 Kart */}
-        <aside className="space-y-4">
+        <aside className="min-w-0 space-y-4 lg:col-span-2 xl:col-span-1">
           <div className="bg-white border border-slate-200 rounded-2xl p-4 space-y-3">
             <h2 className="text-sm font-bold text-[#0B1F33]">Size Göre Değerlendirme (Girişsiz)</h2>
             {uygunluk ? (
