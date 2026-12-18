@@ -163,8 +163,11 @@ function parseTurkishDateRange(title) {
  * Parçalı kontenjanları ("47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY") toplar ve dağılım metnini döner.
  */
 function parseKontenjan(baslik) {
-  const partRegex = /(\d{1,5})\s*(?:\([^)]*\)\s*)?(engelli|eski\s+hükümlü(?:\/tmy)?|tmy|kişilik|kişi|memur|zabıta|adet|personel|işçi|sözleşmeli|tekniker|mühendis|uzman|hemşire|büro|destek|şoför|itfaiye)/gi;
-  const matches = [...baslik.matchAll(partRegex)];
+  const partRegex = /(\d{1,5})\s*(?:\([^)]*\)\s*)?(?:adet\s+)?(engelli|eski\s+hükümlü(?:\/tmy)?|tmy|kişilik|kişi|memur|zabıta|adet|personel|işçi|sözleşmeli(?:\s+personel)?|tekniker|mühendis|uzman(?:\s+yardımcısı)?|hemşire|büro|destek|şoför|itfaiye|kadro)/gi;
+  const matches = [...baslik.matchAll(partRegex)].filter((m) => {
+    const n = parseInt(m[1], 10);
+    return !(n >= 2020 && n <= 2030) && n !== 4;
+  });
   if (matches.length >= 2) {
     const total = matches.reduce((sum, m) => sum + parseInt(m[1], 10), 0);
     const dagilim = matches.map((m) => `${m[1]} ${toTurkishTitleCase(m[2])}`).join(" + ");
@@ -175,7 +178,10 @@ function parseKontenjan(baslik) {
   }
   const simple = baslik.match(/\b(\d{1,5})\s*(?:kişilik|kişi|adet|kadro)\b/i);
   if (simple) {
-    return { kontenjan: parseInt(simple[1], 10) || 1, kontenjanDagilimi: null };
+    const n = parseInt(simple[1], 10);
+    if (!(n >= 2020 && n <= 2030)) {
+      return { kontenjan: n || 1, kontenjanDagilimi: null };
+    }
   }
   return { kontenjan: 1, kontenjanDagilimi: null };
 }
@@ -233,15 +239,18 @@ function buildItem(rawTitle, basvuruUrl, extra = {}) {
     ? "Lisans"
     : "Karma";
 
+  const kpssExplicitNone = /kpss\s*(?:şartı\s*aranma|şartsız|'siz|siz)/i.test(lText);
   const kpssPuanTuru = ogrenimDuzeyi === "Ortaöğretim"
     ? "KPSSP94"
     : ogrenimDuzeyi === "Önlisans"
     ? "KPSSP93"
     : ogrenimDuzeyi === "Lisans"
     ? "KPSSP3"
+    : kpssExplicitNone
+    ? "KPSS Şartsız"
     : lText.includes("kpss")
     ? "KPSSP3"
-    : "KPSS Şartsız";
+    : "Belirtilmedi / İlan metninde";
 
   const codes = [...new Set((fullText.match(/\b\d{4}\b/g) || []).filter((c) => VALID_KODLAR.has(c)))].slice(0, 10);
   const bolumler = extractBolumler(fullText);

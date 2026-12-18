@@ -9,7 +9,7 @@ export interface KamuIlani {
   baslik: string;
   istihdamTuru: "657 Kadrolu" | "4/B Sözleşmeli" | "Kamu İşçisi" | "Sözleşmeli Personel";
   ogrenimDuzeyi: "Ortaöğretim" | "Önlisans" | "Lisans" | "Karma";
-  kpssPuanTuru: "KPSSP3" | "KPSSP93" | "KPSSP94" | "KPSS Şartsız";
+  kpssPuanTuru: "KPSSP3" | "KPSSP93" | "KPSSP94" | "KPSS Şartsız" | "Belirtilmedi / İlan metninde";
   tabanPuan: number | null;
   nitelikKodlari: string[];
   bolumler?: string[];
@@ -156,6 +156,8 @@ export function hesaplaUygunluk(ilan: KamuIlani, profil: KamuProfil): UygunlukSo
   if (ilan.kpssPuanTuru === "KPSS Şartsız") {
     puan += 30;
     gerekceler.push("KPSS şartı aranmıyor (+30).");
+  } else if (ilan.kpssPuanTuru === "Belirtilmedi / İlan metninde") {
+    gerekceler.push("KPSS puan türü ilanda ayrıştırılamadı (nötr); resmi ilandan doğrulayın.");
   } else if (profil.puanTuru && profil.puanTuru === ilan.kpssPuanTuru) {
     puan += 30;
     gerekceler.push(`KPSS puan türü uyumlu (+30): ${ilan.kpssPuanTuru}`);
@@ -166,8 +168,7 @@ export function hesaplaUygunluk(ilan: KamuIlani, profil: KamuProfil): UygunlukSo
   // 3. Taban Puan (+15)
   const userScore = parseFloat(profil.puan.replace(",", "."));
   if (ilan.tabanPuan === null) {
-    puan += 15;
-    gerekceler.push("İlanda sabit taban puan sınırı belirtilmemiş (+15).");
+    gerekceler.push("İlanda sabit taban puan sınırı belirtilmedi (nötr).");
   } else if (!Number.isNaN(userScore) && userScore >= ilan.tabanPuan) {
     puan += 15;
     gerekceler.push(`KPSS puanınız taban puanı karşılıyor (+15): ${userScore} ≥ ${ilan.tabanPuan}`);

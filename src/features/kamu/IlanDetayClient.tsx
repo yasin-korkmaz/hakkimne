@@ -124,7 +124,7 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
   const shareUrlEnc = encodeURIComponent(shareUrl);
 
   return (
-    <div className="w-full max-w-6xl mx-auto space-y-6">
+    <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 space-y-6">
       {/* Üst Breadcrumb ve Başlık */}
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
         <Link href="/" className="hover:text-[#1769E0]">Ana Sayfa</Link>
@@ -144,9 +144,12 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
       )}
 
       <div className="flex flex-col md:flex-row md:items-start justify-between gap-4">
-        <div className="space-y-1.5">
+        <div className="space-y-1.5 min-w-0">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-[#0B1F33] tracking-tight">
-            {ilan.baslik} <span className="text-[#1769E0] font-bold">({ilan.kontenjan} kadro)</span>
+            {ilan.baslik}{" "}
+            <span className="text-[#1769E0] font-bold whitespace-nowrap">
+              ({ilan.kontenjan} kadro)
+            </span>
           </h1>
           <p className="text-sm font-medium text-slate-600">{ilan.kurum}</p>
         </div>
@@ -187,7 +190,7 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
       </div>
 
       {/* 3 Sütunlu Ana İçerik */}
-      <div className="grid grid-cols-1 lg:grid-cols-[240px_1fr_300px] gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)_310px] gap-6 items-start">
         {/* Sol Sütun */}
         <aside className="bg-white border border-slate-200 rounded-2xl p-5 space-y-5">
           <div className="flex flex-col items-center text-center gap-3">
@@ -236,14 +239,14 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
               <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
               Paylaş
             </p>
-            <div className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
-              <a href={`https://wa.me/?text=${shareText}%20${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100">WhatsApp</a>
-              <a href={`https://t.me/share/url?url=${shareUrlEnc}&text=${shareText}`} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-700 hover:bg-sky-100">Telegram</a>
-              <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">X</a>
-              <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 rounded-lg bg-blue-50 text-[#123C68] hover:bg-blue-100">LinkedIn</a>
-              <button type="button" onClick={copyLink} className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">
+            <div className="grid grid-cols-2 gap-1.5 text-[11px] font-semibold">
+              <a href={`https://wa.me/?text=${shareText}%20${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="text-center px-2.5 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100">WhatsApp</a>
+              <a href={`https://t.me/share/url?url=${shareUrlEnc}&text=${shareText}`} target="_blank" rel="noopener noreferrer" className="text-center px-2.5 py-1.5 rounded-lg bg-sky-50 text-sky-700 hover:bg-sky-100">Telegram</a>
+              <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="text-center px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">X</a>
+              <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrlEnc}`} target="_blank" rel="noopener noreferrer" className="text-center px-2.5 py-1.5 rounded-lg bg-blue-50 text-[#123C68] hover:bg-blue-100">LinkedIn</a>
+              <button type="button" onClick={copyLink} className="col-span-2 inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">
                 {copied ? <Check className="w-3 h-3 text-emerald-600" aria-hidden="true" /> : <Copy className="w-3 h-3" aria-hidden="true" />}
-                {copied ? "Kopyalandı" : "Link"}
+                {copied ? "Kopyalandı" : "Linki Kopyala"}
               </button>
             </div>
           </div>
@@ -254,9 +257,11 @@ export function IlanDetayClient({ ilan, benzerIlanlar }: IlanDetayClientProps) {
           <h2 className="text-base font-bold text-[#0B1F33]">İlan Özet Bilgileri</h2>
           <dl className="divide-y divide-slate-100 text-sm">
             {ozetSatirlari.map(([label, value]) => (
-              <div key={label} className="py-2.5 grid grid-cols-1 sm:grid-cols-[170px_1fr] gap-1">
+              <div key={label} className="py-2.5 grid grid-cols-[140px_minmax(0,1fr)] sm:grid-cols-[170px_minmax(0,1fr)] gap-4 items-start">
                 <dt className="text-xs font-semibold text-slate-500">{label}</dt>
-                <dd className="text-xs sm:text-sm font-medium text-[#0B1F33]">{value}</dd>
+                <dd className="text-xs sm:text-sm font-medium text-[#0B1F33] text-left">
+                  <span className={value.length <= 28 ? "whitespace-nowrap" : ""}>{value}</span>
+                </dd>
               </div>
             ))}
           </dl>

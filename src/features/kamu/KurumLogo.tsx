@@ -14,12 +14,14 @@ const PALETTES = [
   "bg-slate-700 text-white",
 ];
 
+const STOP_WORDS = new Set(["ve", "ile", "de", "da", "için"]);
+
 function getInitials(kurum: string): string {
   const words = (kurum || "KP")
     .replace(/T\.C\.|GENEL|MÜDÜRLÜĞÜ|BAŞKANLIĞI|REKTÖRLÜĞÜ|BAKANLIĞI/gi, "")
     .trim()
     .split(/\s+/)
-    .filter((w) => w.length > 1);
+    .filter((w) => w.length > 1 && !STOP_WORDS.has(w.toLocaleLowerCase("tr-TR")));
   if (words.length >= 2) {
     return `${words[0][0]}${words[1][0]}`.toLocaleUpperCase("tr-TR");
   }
