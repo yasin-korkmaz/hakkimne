@@ -7,7 +7,7 @@
  * Dayanak: ÖSYM KPSS Kılavuzu ve WCAG 2.1 AA kuralları.
  */
 
-import React, { useState, useMemo } from "react";
+import React, { Suspense, useState, useMemo } from "react";
 import { KamuFilterParams } from "./types";
 import { matchPublicPositions } from "./kamuEngine";
 import { KamuFilterForm } from "./KamuFilterForm";
@@ -15,8 +15,10 @@ import { KamuPositionCard } from "./KamuPositionCard";
 import { KamuIlanlariTab, type KamuIlani } from "./KamuIlanlariTab";
 import { NitelikSozlukTab, type NitelikKoduItem } from "./NitelikSozlukTab";
 import { IlanDetayModal } from "./IlanDetayModal";
-import ilanlarRaw from "@/data/kamu-ilanlari.json";
+import { formatTurkceTarih, getKamuData } from "./kamuIlanUtils";
 import kodlarRaw from "@/data/nitelik-kodlari.json";
+
+const KAMU_DATA = getKamuData();
 
 const DEFAULT_PARAMS: KamuFilterParams = {
   p93Score: undefined,
@@ -45,7 +47,8 @@ export function KamuHub() {
       .filter((b) => b.length > 3 && !b.includes("tüm "));
     const genelKodlar = new Set(["2001", "3001", "4001"]);
 
-    return (ilanlarRaw as KamuIlani[])
+    return KAMU_DATA.ilanlar
+      .filter((i) => i.aktif !== false && i.durum !== "kapandi")
       .map((ilan) => {
         const text = `${ilan.baslik} ${ilan.detayMetni || ""} ${(ilan.bolumler || []).join(" ")}`.toLocaleLowerCase("tr-TR");
         if (ilan.nitelikKodlari.includes(kod)) {
@@ -64,12 +67,14 @@ export function KamuHub() {
   }, [params.graduationCode]);
 
   const ilanOzet = useMemo(() => {
-    const aktifler = ilanlarRaw.filter((i) => i.durum === "aktif");
+    const aktifler = KAMU_DATA.ilanlar.filter((i) => i.aktif !== false && i.durum !== "kapandi");
     const toplamKontenjan = aktifler.reduce((acc, i) => acc + (i.kontenjan || 0), 0);
     return {
       aktifSayi: aktifler.length,
       toplamKontenjan,
-      sonGuncelleme: "15 Aralık 2026",
+      sonGuncelleme: KAMU_DATA.sonGuncelleme
+        ? formatTurkceTarih(KAMU_DATA.sonGuncelleme)
+        : "—",
     };
   }, []);
 
@@ -136,7 +141,17 @@ export function KamuHub() {
         </button>
       </div>
 
-      {activeTab === "ilanlar" && <KamuIlanlariTab />}
+      {activeTab === "ilanlar" && (
+        <Suspense
+          fallback={
+            <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center text-sm text-slate-500">
+              Güncel kamu ilanları yükleniyor...
+            </div>
+          }
+        >
+          <KamuIlanlariTab />
+        </Suspense>
+      )}
 
       {activeTab === "matcher" && (
         <div>

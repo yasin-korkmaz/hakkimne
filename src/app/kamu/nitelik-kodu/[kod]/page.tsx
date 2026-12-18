@@ -4,15 +4,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, ExternalLink, Info } from "lucide-react";
 import kodlarRaw from "@/data/nitelik-kodlari.json";
-import ilanlarRaw from "@/data/kamu-ilanlari.json";
 import { siteConfig } from "@/config/site";
 import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema } from "@/lib/seo/jsonLd";
 import type { NitelikKoduItem } from "@/features/kamu/NitelikSozlukTab";
-import type { KamuIlani } from "@/features/kamu/KamuIlanlariTab";
+import { getKamuData } from "@/features/kamu/kamuIlanUtils";
 
 const KODLAR = kodlarRaw as NitelikKoduItem[];
-const ILANLAR = ilanlarRaw as KamuIlani[];
+const ILANLAR = getKamuData().ilanlar;
 
 export function generateStaticParams() {
   return KODLAR.map((item) => ({ kod: item.kod }));
