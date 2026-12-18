@@ -253,6 +253,7 @@ async function main() {
   });
   try {
     const [kkItems, sbbItems] = await Promise.all([scrapeKariyerKapisi(browser), scrapeSbbWithPool(browser)]);
+    console.log(`[bilgi] Kaynak özet — Kariyer Kapısı: ${kkItems.length}, SBB: ${sbbItems.length}`);
     const seenIds = new Set();
     const seenKK = new Set();
     const unique = [];
@@ -262,6 +263,11 @@ async function main() {
       seenIds.add(item.id);
       seenKK.add(kkKey);
       unique.push(item);
+    }
+    if (unique.length === 0) {
+      console.error("[hata] Güvenlik kilidi: Hiç aktif ilan bulunamadı (0 ilan). Mevcut kamu-ilanlari.json korunuyor.");
+      process.exitCode = 1;
+      return;
     }
     await writeFile(DATA_PATH, JSON.stringify(unique, null, 2) + "\n", "utf8");
     console.log(`[bilgi] Toplam aktif ilan: ${unique.length}`);

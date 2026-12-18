@@ -1,9 +1,6 @@
 name: Kamu İlanlarını Güncelle
 
 on:
-  schedule:
-    # Türkiye saatiyle 09:30 ve 16:30 (UTC 06:30 ve 13:30)
-    - cron: "30 6,13 * * *"
   workflow_dispatch:
 
 permissions:
