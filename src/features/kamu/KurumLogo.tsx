@@ -61,12 +61,13 @@ export function KurumLogo({ kurum, size = "list" }: KurumLogoProps) {
     size === "detail"
       ? "w-24 h-24 shrink-0"
       : "w-11 h-11 sm:w-14 sm:h-14 shrink-0";
+  const padClass = size === "detail" ? "p-1" : "p-0.5";
   const textClass = size === "detail" ? "text-2xl" : "text-sm sm:text-base";
 
   if (logoUrl && !imgError) {
     return (
       <div
-        className={`${boxClass} bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center overflow-hidden`}
+        className={`${boxClass} ${padClass} bg-white border border-slate-200 rounded-xl flex items-center justify-center overflow-hidden`}
       >
         <img
           src={logoUrl}
