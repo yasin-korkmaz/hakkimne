@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import puppeteer from "puppeteer-core";
@@ -5,6 +6,44 @@ import puppeteer from "puppeteer-core";
 const DATA_PATH = path.resolve(process.cwd(), "src/data/kamu-ilanlari.json");
 const KODLAR_PATH = path.resolve(process.cwd(), "src/data/nitelik-kodlari.json");
 const EDGE_PATH = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+
+/**
+ * Ortama göre kullanılabilir tarayıcı çalıştırılabilir dosya yolunu çözer.
+ * CHROME_PATH / PUPPETEER_EXECUTABLE_PATH tanımlıysa öncelikli olarak kullanılır;
+ * aksi halde Windows'ta Microsoft Edge, Linux/macOS'ta Chrome/Chromium aranır.
+ */
+function resolveExecutablePath() {
+  const envPath = process.env.CHROME_PATH || process.env.PUPPETEER_EXECUTABLE_PATH;
+  if (envPath && existsSync(envPath)) {
+    return envPath;
+  }
+
+  const candidates =
+    process.platform === "win32"
+      ? [
+          EDGE_PATH,
+          "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
+          "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        ]
+      : [
+          "/usr/bin/google-chrome",
+          "/usr/bin/google-chrome-stable",
+          "/usr/bin/chromium",
+          "/usr/bin/chromium-browser",
+          "/snap/bin/chromium",
+          "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        ];
+
+  for (const candidate of candidates) {
+    if (existsSync(candidate)) {
+      return candidate;
+    }
+  }
+
+  throw new Error(
+    "Uygun Chrome/Chromium veya Edge tarayıcısı bulunamadı. CHROME_PATH ortam değişkenini ayarlayın."
+  );
+}
 const TR_MONTHS = {
   ocak: 1, şubat: 2, mart: 3, nisan: 4, mayıs: 5, haziran: 6,
   temmuz: 7, ağustos: 8, eylül: 9, ekim: 10, kasım: 11, aralık: 12,
@@ -205,7 +244,13 @@ async function main() {
   const kodlar = JSON.parse(await readFile(KODLAR_PATH, "utf8"));
   VALID_KODLAR = new Set(kodlar.map((k) => k.kod));
   const today = new Date().toISOString().slice(0, 10);
-  const browser = await puppeteer.launch({ executablePath: EDGE_PATH, headless: "new", args: ["--no-sandbox"] });
+  const executablePath = resolveExecutablePath();
+  console.log(`[bilgi] Kullanılan tarayıcı: ${executablePath}`);
+  const browser = await puppeteer.launch({
+    executablePath,
+    headless: "new",
+    args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"],
+  });
   try {
     const [kkItems, sbbItems] = await Promise.all([scrapeKariyerKapisi(browser), scrapeSbbWithPool(browser)]);
     const seenIds = new Set();
