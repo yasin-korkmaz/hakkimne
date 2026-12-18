@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import PrivacyAnalytics from "@/components/PrivacyAnalytics";
 import CookieBanner from "@/components/CookieBanner";
 import { MainContainer } from "@/components/MainContainer";
+import VisitTracker from "@/components/VisitTracker";
 import "./globals.css";
 
 /**
@@ -91,6 +92,9 @@ export default function RootLayout({
         >
           İçeriğe Atla
         </a>
+
+        {/* Ziyaret Sayacı Takibi */}
+        <VisitTracker />
 
         {/* Üst Menü (Responsive Header) */}
         <Header />

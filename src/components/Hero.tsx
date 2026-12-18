@@ -8,6 +8,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import HesaplamaSayaci from "./HesaplamaSayaci";
+import VisitCounterCard from "./VisitCounterCard";
 
 /**
  * Hero.tsx — Ana Sayfa Karşılama ve Güven Metrikleri Bölümü
@@ -81,14 +82,15 @@ export default function Hero() {
       </div>
 
       {/* Güven İstatistiği Kartları */}
-      <div className="grid grid-cols-2 md:grid-cols-3 has-[[data-sayac-kart]]:md:grid-cols-4 gap-3 w-full mt-6 text-left">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 has-[[data-visit-kart]]:lg:grid-cols-4 gap-3 sm:gap-4 w-full mt-6 text-left">
         <HesaplamaSayaci />
+        <VisitCounterCard />
         {STATS.map((item, idx) => {
           const Icon = item.icon;
           return (
             <div
               key={idx}
-              className="bg-white border border-slate-200/90 rounded-xl p-4 shadow-xs flex flex-col gap-1 transition-all hover:border-slate-300"
+              className="min-w-0 bg-white border border-slate-200/90 rounded-xl p-4 sm:p-5 shadow-xs flex flex-col gap-1 transition-all hover:border-slate-300"
             >
               <div className="flex items-center justify-between mb-1">
                 <span className="text-xl sm:text-2xl font-black text-[#0B1F33] tracking-tight">
