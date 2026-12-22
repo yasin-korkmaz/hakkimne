@@ -21,18 +21,12 @@ export default function robots(): MetadataRoute.Robots {
     };
   }
 
-  // allowIndexing true iken tüm botlara (User-Agent: *) izin ver, sitemap'i işaret et
+  // allowIndexing true iken tüm botlara (User-Agent: *) izin ver, yalnızca teknik /api/ yolunu engelle
   return {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: [
-        "/gizlilik",
-        "/kvkk",
-        "/cerez-politikasi",
-        "/kullanim-kosullari",
-        "/iletisim",
-      ],
+      disallow: ["/api/"],
     },
     sitemap: sitemapUrl,
   };
