@@ -27,33 +27,35 @@ function getAktifIlanlar(kod: string) {
 }
 
 /**
- * Kelime bölmeden 125–155 karakter aralığına oturan doğal Türkçe meta açıklama üretir.
+ * Cümleyi sonradan kırpmadan, önce doğal bitiş cümlesini hesaplayıp
+ * 120–155 karakter bandına oturan tam Türkçe meta açıklama üretir.
  */
 function buildMetaDescription(item: NitelikKoduItem, ilanSayisi: number): string {
-  const shortBaslik =
-    item.baslik.length > 52
-      ? item.baslik.slice(0, 52).replace(/\s+\S*$/, "").replace(/[.,;:\s]+$/, "")
-      : item.baslik;
-
+  const prefix = `${item.kod} nitelik kodu: `;
   const cta =
     ilanSayisi > 0
-      ? `${item.duzey} için başvuru şartları, gerekli belgeler ve ${ilanSayisi} güncel kamu ilanını inceleyin.`
-      : `${item.duzey} için kimler başvurabilir, hangi belgeler gerekir? Detayları ve ilgili kodları görün.`;
+      ? ` ${item.duzey} şartları, belgeler ve ${ilanSayisi} aktif kamu ilanını inceleyin.`
+      : ` ${item.duzey} için şartlar, belgeler ve ilgili kodları inceleyin.`;
 
-  const candidate = `${item.kod} nitelik kodu: ${shortBaslik}. ${cta}`;
-  if (candidate.length >= 125 && candidate.length <= 155) return candidate;
+  const maxMeaningLen = 155 - prefix.length - cta.length - 1; // 1 for period
+  let meaning = item.baslik.replace(/[.,;:\s]+$/, "");
 
-  if (candidate.length < 125) {
-    const padded = `${candidate} ÖSYM kadro örnekleri ve muafiyet notları tek sayfada.`;
-    if (padded.length <= 155) return padded;
-    const t = padded.slice(0, 154);
-    const s = t.lastIndexOf(" ");
-    return (s > 120 ? t.slice(0, s) : t).replace(/[.,;:\s]+$/, "") + ".";
+  if (meaning.length > maxMeaningLen) {
+    const sliced = meaning.slice(0, maxMeaningLen);
+    const lastSpace = sliced.lastIndexOf(" ");
+    meaning = (lastSpace > 10 ? sliced.slice(0, lastSpace) : sliced)
+      .replace(/[.,;:\s/\-]+$/, "")
+      .replace(/\s+(ve|veya|ile|için|ya|da|de)$/i, "");
   }
 
-  const trimmed = candidate.slice(0, 154);
-  const lastSpace = trimmed.lastIndexOf(" ");
-  return (lastSpace > 120 ? trimmed.slice(0, lastSpace) : trimmed).replace(/[.,;:\s]+$/, "") + ".";
+  let result = `${prefix}${meaning}.${cta}`;
+  if (result.length < 120) {
+    const extended = `${prefix}${meaning}. ${item.duzey} düzeyinde kimler başvurabilir, hangi belgeler gerekir? Şartları ve ilgili kodları görün.`;
+    if (extended.length <= 155) {
+      result = extended;
+    }
+  }
+  return result;
 }
 
 export function generateStaticParams() {
