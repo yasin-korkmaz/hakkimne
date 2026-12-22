@@ -27,24 +27,33 @@ function getAktifIlanlar(kod: string) {
 }
 
 /**
- * Kelime bölmeden 125–155 karakter aralığına oturan meta açıklama üretir.
+ * Kelime bölmeden 125–155 karakter aralığına oturan doğal Türkçe meta açıklama üretir.
  */
 function buildMetaDescription(item: NitelikKoduItem, ilanSayisi: number): string {
-  const ilanNotu =
+  const shortBaslik =
+    item.baslik.length > 52
+      ? item.baslik.slice(0, 52).replace(/\s+\S*$/, "").replace(/[.,;:\s]+$/, "")
+      : item.baslik;
+
+  const cta =
     ilanSayisi > 0
-      ? `Şu an ${ilanSayisi} aktif kamu ilanı var.`
-      : "Başvuru şartları, belge detayları ve güncel alımları inceleyin.";
+      ? `${item.duzey} için başvuru şartları, gerekli belgeler ve ${ilanSayisi} güncel kamu ilanını inceleyin.`
+      : `${item.duzey} için kimler başvurabilir, hangi belgeler gerekir? Detayları ve ilgili kodları görün.`;
 
-  const base = `${item.kod} nitelik kodu: ${item.baslik}. ${item.duzey} düzeyi için kimler başvurabilir? ${ilanNotu}`;
-  if (base.length >= 125 && base.length <= 155) return base;
+  const candidate = `${item.kod} nitelik kodu: ${shortBaslik}. ${cta}`;
+  if (candidate.length >= 125 && candidate.length <= 155) return candidate;
 
-  const extra = `${base} Tüm bölümler, muafiyetler ve ÖSYM kadro örnekleri tek sayfada.`;
-  if (extra.length <= 155) return extra;
+  if (candidate.length < 125) {
+    const padded = `${candidate} ÖSYM kadro örnekleri ve muafiyet notları tek sayfada.`;
+    if (padded.length <= 155) return padded;
+    const t = padded.slice(0, 154);
+    const s = t.lastIndexOf(" ");
+    return (s > 120 ? t.slice(0, s) : t).replace(/[.,;:\s]+$/, "") + ".";
+  }
 
-  const trimmed = extra.slice(0, 154);
+  const trimmed = candidate.slice(0, 154);
   const lastSpace = trimmed.lastIndexOf(" ");
-  const cut = lastSpace > 120 ? trimmed.slice(0, lastSpace) : trimmed;
-  return cut.replace(/[.,;:\s]+$/, "") + ".";
+  return (lastSpace > 120 ? trimmed.slice(0, lastSpace) : trimmed).replace(/[.,;:\s]+$/, "") + ".";
 }
 
 export function generateStaticParams() {

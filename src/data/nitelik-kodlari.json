@@ -4,12 +4,26 @@
     "baslik": "Herhangi Bir Ortaöğretim Kurumundan Mezun Olmak",
     "duzey": "Ortaöğretim",
     "aciklama": "Bölüm ayrımı olmaksızın tüm lise ve dengi okul mezunlarının başvurabileceği genel ortaöğretim nitelik kodudur.",
-    "bolumler": ["Tüm Lise ve Dengi Okullar (Düz Lise, Anadolu Lisesi, Meslek Lisesi, İmam Hatip Lisesi)"],
-    "ornekKadrolar": ["Hizmetli", "Destek Personeli", "Şoför", "Koruma ve Güvenlik Görevlisi", "Veri Hazırlama ve Kontrol İşletmeni"],
+    "bolumler": [
+      "Tüm Lise ve Dengi Okullar (Düz Lise, Anadolu Lisesi, Meslek Lisesi, İmam Hatip Lisesi)"
+    ],
+    "ornekKadrolar": [
+      "Hizmetli",
+      "Destek Personeli",
+      "Şoför",
+      "Koruma ve Güvenlik Görevlisi",
+      "Veri Hazırlama ve Kontrol İşletmeni"
+    ],
     "muafiyetNotu": "Bölüm şartı yoktur; ancak kadroya göre 6225 bilgisayar sertifikası veya 6506-6514 ehliyet şartı eklenebilir.",
     "sss": [
-      { "soru": "2001 nitelik koduna meslek lisesi mezunları başvurabilir mi?", "cevap": "Evet, tüm ortaöğretim (lise ve dengi) mezunları 2001 kodlu kadrolara başvurabilir." },
-      { "soru": "2001 için hangi KPSS puanı kullanılır?", "cevap": "Ortaöğretim düzeyi alımlarda KPSS P94 puan türü esas alınır." }
+      {
+        "soru": "2001 nitelik koduna meslek lisesi mezunları başvurabilir mi?",
+        "cevap": "Evet, tüm ortaöğretim (lise ve dengi) mezunları 2001 kodlu kadrolara başvurabilir."
+      },
+      {
+        "soru": "2001 için hangi KPSS puanı kullanılır?",
+        "cevap": "Ortaöğretim düzeyi alımlarda KPSS P94 puan türü esas alınır."
+      }
     ]
   },
   {
@@ -17,11 +31,70 @@
     "baslik": "Büro Yönetimi ve Sekreterlik Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Ortaöğretim kurumlarının Büro Yönetimi ve Sekreterlik alanından mezun olan adaylar için aranan nitelik kodudur.",
-    "bolumler": ["Büro Yönetimi", "Büro Yönetimi ve Sekreterlik", "Sekreterlik"],
-    "ornekKadrolar": ["Büro Personeli", "Zabıt Katibi", "Memur"],
+    "bolumler": [
+      "Büro Yönetimi",
+      "Büro Yönetimi ve Sekreterlik",
+      "Sekreterlik"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "Zabıt Katibi",
+      "Memur"
+    ],
     "muafiyetNotu": "Büro yönetimi alanından mezun olanlar, bilgisayar dersi gördüklerini belgelediklerinde 6225 şartından muaf sayılabilir.",
     "sss": [
-      { "soru": "2003 kodu hangi kadrolarda istenir?", "cevap": "Genellikle belediye, bakanlık ve üniversitelerin ortaöğretim düzeyindeki büro personeli alımlarında istenir." }
+      {
+        "soru": "2003 kodu hangi kadrolarda istenir?",
+        "cevap": "Genellikle belediye, bakanlık ve üniversitelerin ortaöğretim düzeyindeki büro personeli alımlarında istenir."
+      }
+    ]
+  },
+  {
+    "kod": "2005",
+    "baslik": "Ortaöğretim Adalet Alanı",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Meslek liselerinin Adalet alanından mezun olanları kapsar.",
+    "bolumler": [
+      "Adalet (Ortaöğretim)"
+    ],
+    "ornekKadrolar": [
+      "Zabıt Katibi",
+      "Mübaşir"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2005 nitelik kodu ne anlama gelir?",
+        "cevap": "Meslek liselerinin Adalet alanından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 2005 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Adalet (Ortaöğretim) şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "2023",
+    "baslik": "Ortaöğretim Çocuk Gelişimi ve Eğitimi",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Ortaöğretim Çocuk Gelişimi ve Eğitimi alanından mezun olanları kapsar.",
+    "bolumler": [
+      "Çocuk Gelişimi ve Eğitimi"
+    ],
+    "ornekKadrolar": [
+      "Çocuk Bakıcısı",
+      "Destek Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2023 nitelik kodu ne anlama gelir?",
+        "cevap": "Ortaöğretim Çocuk Gelişimi ve Eğitimi alanından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 2023 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Çocuk Gelişimi ve Eğitimi şartını taşıyan adaylar başvurabilir."
+      }
     ]
   },
   {
@@ -29,11 +102,45 @@
     "baslik": "Yiyecek İçecek Hizmetleri / Aşçılık Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Meslek liselerinin Yiyecek İçecek Hizmetleri, Aşçılık veya Mutfak dallarından mezun olanları kapsar.",
-    "bolumler": ["Yiyecek İçecek Hizmetleri", "Aşçılık", "Mutfak Hizmetleri"],
-    "ornekKadrolar": ["Aşçı", "Aşçı Yardımcısı", "Destek Personeli (Aşçı)"],
+    "bolumler": [
+      "Yiyecek İçecek Hizmetleri",
+      "Aşçılık",
+      "Mutfak Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Aşçı",
+      "Aşçı Yardımcısı",
+      "Destek Personeli (Aşçı)"
+    ],
     "muafiyetNotu": "İlgili alandan mezun olan adaylardan ayrıca 6297 aşçılık sertifikası istenmez.",
     "sss": [
-      { "soru": "2029 kodlu kadroya düz lise mezunu başvurabilir mi?", "cevap": "Hayır, ancak ilanda 2001 + 6297 sertifika alternatif olarak verilmişse başvurabilir." }
+      {
+        "soru": "2029 kodlu kadroya düz lise mezunu başvurabilir mi?",
+        "cevap": "Hayır, ancak ilanda 2001 + 6297 sertifika alternatif olarak verilmişse başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "2033",
+    "baslik": "Ortaöğretim Harita-Tapu-Kadastro",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Harita-Tapu-Kadastro alanı ortaöğretim mezunlarını kapsar.",
+    "bolumler": [
+      "Harita-Tapu-Kadastro"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2033 nitelik kodu ne anlama gelir?",
+        "cevap": "Harita-Tapu-Kadastro alanı ortaöğretim mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 2033 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Harita-Tapu-Kadastro şartını taşıyan adaylar başvurabilir."
+      }
     ]
   },
   {
@@ -41,11 +148,23 @@
     "baslik": "Bilişim Teknolojileri Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Mesleki ve teknik ortaöğretim kurumlarının Bilişim Teknolojileri alanından mezun olanları kapsar.",
-    "bolumler": ["Bilişim Teknolojileri", "Bilgisayar", "Web Programcılığı", "Veri Tabanı Programcılığı"],
-    "ornekKadrolar": ["Bilgisayar İşletmeni", "Teknisyen", "VHKİ"],
+    "bolumler": [
+      "Bilişim Teknolojileri",
+      "Bilgisayar",
+      "Web Programcılığı",
+      "Veri Tabanı Programcılığı"
+    ],
+    "ornekKadrolar": [
+      "Bilgisayar İşletmeni",
+      "Teknisyen",
+      "VHKİ"
+    ],
     "muafiyetNotu": "Bilişim Teknolojileri mezunu adaylar 6225 bilgisayar işletmenliği sertifikasından muaftır.",
     "sss": [
-      { "soru": "2035 mezunları 6225 sertifikası almak zorunda mı?", "cevap": "Hayır, mezuniyet alanı bilişim olduğu için 6225 şartından otomatik muaf tutulurlar." }
+      {
+        "soru": "2035 mezunları 6225 sertifikası almak zorunda mı?",
+        "cevap": "Hayır, mezuniyet alanı bilişim olduğu için 6225 şartından otomatik muaf tutulurlar."
+      }
     ]
   },
   {
@@ -53,667 +172,21 @@
     "baslik": "Elektrik-Elektronik Teknolojisi Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Ortaöğretim kurumlarının Elektrik, Elektronik veya Elektrik-Elektronik Teknolojisi alanlarından mezun olanları kapsar.",
-    "bolumler": ["Elektrik", "Elektronik", "Elektrik-Elektronik Teknolojisi"],
-    "ornekKadrolar": ["Teknisyen (Elektrik)", "Destek Personeli (Teknik)"],
+    "bolumler": [
+      "Elektrik",
+      "Elektronik",
+      "Elektrik-Elektronik Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Elektrik)",
+      "Destek Personeli (Teknik)"
+    ],
     "muafiyetNotu": "Teknisyen unvanı için mesleki ve teknik lise mezuniyeti şarttır.",
     "sss": [
-      { "soru": "2041 ile tekniker kadrosuna başvurulabilir mi?", "cevap": "Hayır, tekniker kadroları önlisans (3000 serisi) mezuniyeti gerektirir; 2041 ile teknisyen kadrolarına başvurulur." }
-    ]
-  },
-  {
-    "kod": "2061",
-    "baslik": "Makine Teknolojisi Alanı Mezunları",
-    "duzey": "Ortaöğretim",
-    "aciklama": "Meslek liselerinin Makine, Tesviye, CNC veya Torna-Tesviye dallarından mezun olanları kapsar.",
-    "bolumler": ["Makine Teknolojisi", "Tesviye", "Bilgisayarlı Makine İmalatı"],
-    "ornekKadrolar": ["Teknisyen (Makine)", "Bakım Onarım Personeli"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "2061 kodu hangi kurumlarda sık görülür?", "cevap": "TCDD, MKE, belediyeler ve üniversitelerin teknik hizmetler sınıfı alımlarında görülür." }
-    ]
-  },
-  {
-    "kod": "2083",
-    "baslik": "İnşaat Teknolojisi Alanı Mezunları",
-    "duzey": "Ortaöğretim",
-    "aciklama": "Meslek liselerinin İnşaat Teknolojisi, Yapı veya Harita-Kadastro alanlarından mezun olanları kapsar.",
-    "bolumler": ["İnşaat Teknolojisi", "Yapı Ressamlığı", "Yapıcılık"],
-    "ornekKadrolar": ["Teknisyen (İnşaat)", "Teknik Destek Personeli"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "2083 ile hangi puan türü geçerlidir?", "cevap": "Ortaöğretim KPSS P94 puanı ile başvuru yapılır." }
-    ]
-  },
-  {
-    "kod": "2111",
-    "baslik": "Motorlu Araçlar Teknolojisi Alanı Mezunları",
-    "duzey": "Ortaöğretim",
-    "aciklama": "Ortaöğretim kurumlarının Motor, Otomotiv veya İş Makineleri alanlarından mezun olanları kapsar.",
-    "bolumler": ["Motorlu Araçlar Teknolojisi", "Otomotiv Elektromekaniği", "İş Makineleri"],
-    "ornekKadrolar": ["Teknisyen (Motor)", "Şoför / Bakım Personeli"],
-    "muafiyetNotu": "Şoförlük kadrolarında ayrıca sürücü belgesi (6506-6514) istenebilir.",
-    "sss": [
-      { "soru": "2111 mezunları şoför kadrosuna başvurabilir mi?", "cevap": "İlanda sürücü belgesi ve 2111 şartı birlikte yer alıyorsa başvurabilirler." }
-    ]
-  },
-  {
-    "kod": "2125",
-    "baslik": "Muhasebe ve Finansman Alanı Mezunları",
-    "duzey": "Ortaöğretim",
-    "aciklama": "Ticaret meslek liseleri ve ilgili okulların Muhasebe ve Finansman alanından mezun olanları kapsar.",
-    "bolumler": ["Muhasebe ve Finansman", "Bilgisayarlı Muhasebe", "Dış Ticaret"],
-    "ornekKadrolar": ["Memur", "VHKİ", "Veznedar", "Büro Personeli"],
-    "muafiyetNotu": "Bilgisayarlı muhasebe dersi alanlar transkript ile 6225 muafiyeti talep edebilir.",
-    "sss": [
-      { "soru": "2125 ile önlisans kadrolarına başvurulur mu?", "cevap": "Hayır, önlisans kadroları için 3173 veya 3001 kodları gerekir." }
-    ]
-  },
-  {
-    "kod": "2135",
-    "baslik": "Sağlık Hizmetleri / Hemşire Yardımcılığı Mezunları",
-    "duzey": "Ortaöğretim",
-    "aciklama": "Sağlık meslek liselerinin Hemşirelik, Hemşire Yardımcılığı veya Sağlık Hizmetleri alanlarından mezun olanları kapsar.",
-    "bolumler": ["Hemşire Yardımcılığı", "Sağlık Bakım Teknisyenliği", "Ebe Yardımcılığı"],
-    "ornekKadrolar": ["Sağlık Teknisyeni", "Hemşire Yardımcısı"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "2135 alımları hangi bakanlıkta yoğunlaşır?", "cevap": "Sağlık Bakanlığı ve üniversite hastanelerinin sözleşmeli personel alımlarında yoğunlaşır." }
-    ]
-  },
-  {
-    "kod": "3001",
-    "baslik": "Herhangi Bir Önlisans Programından Mezun Olmak",
-    "duzey": "Önlisans",
-    "aciklama": "2 yıllık herhangi bir önlisans programından mezun olan tüm adayların başvurabildiği en yaygın genel önlisans nitelik kodudur.",
-    "bolumler": ["Tüm 2 Yıllık Önlisans Programları (AÖF, MYO dahil)"],
-    "ornekKadrolar": ["Büro Personeli", "Memur", "Veri Hazırlama ve Kontrol İşletmeni (VHKİ)", "Bilgisayar İşletmeni", "Zabıta Memuru", "İnfaz Koruma Memuru"],
-    "muafiyetNotu": "Bölüm şartı yoktur; ancak 3001 kadrolarının büyük çoğunluğunda ek olarak 6225 (Bilgisayar İşletmenliği Sertifikası) veya sürücü belgesi istenir.",
-    "sss": [
-      { "soru": "3001 nitelik koduna kimler başvurabilir?", "cevap": "Açıköğretim veya örgün fark etmeksizin herhangi bir 2 yıllık önlisans programından mezun olan herkes başvurabilir." },
-      { "soru": "3001 ile atanmak için kaç KPSS P93 puanı gerekir?", "cevap": "Kuruma ve şehre göre değişmekle birlikte merkezi atamalarda genellikle 82-90 arası, sözleşmeli alımlarda 70-82 bandında puanlar görülür." }
-    ]
-  },
-  {
-    "kod": "3003",
-    "baslik": "Adalet / Hukuk Büro Yönetimi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Adalet Meslek Yüksekokulları veya Açıköğretim Adalet önlisans programından mezun olan adaylar için aranan nitelik kodudur.",
-    "bolumler": ["Adalet", "Hukuk Büro Yönetimi ve Sekreterliği"],
-    "ornekKadrolar": ["Zabıt Katibi", "İcra Katibi", "Mübaşir", "Büro Personeli", "İnfaz Koruma Memuru"],
-    "muafiyetNotu": "Adalet mezunları genellikle Adalet Bakanlığı alımlarında öncelikli değerlendirilir ve bilgisayar dersi transkriptiyle 6225'ten muaf sayılabilir.",
-    "sss": [
-      { "soru": "3003 kodu sadece Adalet Bakanlığı'nda mı geçerlidir?", "cevap": "Ağırlıklı olarak Adalet Bakanlığı'nda istenir; ancak belediyeler ve üniversitelerin hukuk müşavirlikleri de 3003 koduyla alım yapmaktadır." },
-      { "soru": "AÖF Adalet mezunları 3003'e başvurabilir mi?", "cevap": "Evet, YÖK denkliği olan AÖF Adalet mezunları 3003 kodlu tüm kadrolara başvurabilir." }
-    ]
-  },
-  {
-    "kod": "3005",
-    "baslik": "Acil Durum ve Afet Yönetimi / İlk ve Acil Yardım Önlisans",
-    "duzey": "Önlisans",
-    "aciklama": "İlk ve Acil Yardım (Paramedik) veya Acil Durum ve Afet Yönetimi önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["İlk ve Acil Yardım", "Acil Durum ve Afet Yönetimi", "Acil Yardım Teknikerliği"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Paramedik)", "AFAD Arama Kurtarma Teknikeri", "Ambulans ve Acil Bakım Teknikeri"],
-    "muafiyetNotu": "Paramedik kadrolarında ayrıca sürücü belgesi (B sınıfı) istenebilmektedir.",
-    "sss": [
-      { "soru": "3005 ile Sağlık Bakanlığı'na nasıl başvurulur?", "cevap": "ÖSYM tarafından yayımlanan KPSS-2026/5 veya 4/B sözleşmeli sağlık personeli tercih kılavuzu üzerinden başvuru yapılır." }
-    ]
-  },
-  {
-    "kod": "3011",
-    "baslik": "Ağız ve Diş Sağlığı Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Ağız ve Diş Sağlığı önlisans programından mezun olan sağlık teknikerlerini kapsar.",
-    "bolumler": ["Ağız ve Diş Sağlığı"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Ağız ve Diş Sağlığı)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3011 kadroları nerede açılır?", "cevap": "Sağlık Bakanlığı Ağız ve Diş Sağlığı Merkezleri ile üniversite diş hekimliği fakültelerinde açılır." }
-    ]
-  },
-  {
-    "kod": "3017",
-    "baslik": "Anestezi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Anestezi veya Anestezi Teknikerliği önlisans programlarından mezun olan adayları kapsar.",
-    "bolumler": ["Anestezi", "Anestezi Teknikerliği"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Anestezi)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3017 için hangi KPSS puanı gerekir?", "cevap": "KPSS P93 önlisans puanı kullanılır." }
-    ]
-  },
-  {
-    "kod": "3047",
-    "baslik": "Tıbbi Dokümantasyon ve Sekreterlik Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Tıbbi Dokümantasyon ve Sekreterlik önlisans programından mezun olan adaylar için kullanılır.",
-    "bolumler": ["Tıbbi Dokümantasyon ve Sekreterlik"],
-    "ornekKadrolar": ["Tıbbi Sekreter", "Sağlık Teknikeri", "Büro Personeli"],
-    "muafiyetNotu": "Bilgisayar ve klavye dersleri transkriptte yer aldığından 6225 sertifikasından muaf tutulurlar.",
-    "sss": [
-      { "soru": "3047 kodlu alımlar en çok hangi kurumda olur?", "cevap": "Sağlık Bakanlığı devlet hastaneleri ve üniversite hastanelerinde çok sayıda alım yapılır." }
-    ]
-  },
-  {
-    "kod": "3051",
-    "baslik": "Tıbbi Görüntüleme Teknikleri (Radyoloji) Önlisans",
-    "duzey": "Önlisans",
-    "aciklama": "Tıbbi Görüntüleme Teknikleri veya Radyoloji önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Tıbbi Görüntüleme Teknikleri", "Radyoloji"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Röntgen / Radyoloji)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3051 kadrolarında taban puanlar nasıldır?", "cevap": "KPSS P93 puanıyla genellikle 78-84 bandında yerleşmeler görülmektedir." }
-    ]
-  },
-  {
-    "kod": "3053",
-    "baslik": "Tıbbi Laboratuvar Teknikleri Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Tıbbi Laboratuvar Teknikleri veya Sağlık Laboratuvarı önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Tıbbi Laboratuvar Teknikleri", "Tıbbi Laboratuvar", "Sağlık Laboratuvarı"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Laboratuvar)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3053 ile Tarım Bakanlığı laboratuvarlarına başvurulur mu?", "cevap": "Tarım Bakanlığı genellikle Gıda veya Ziraat laboratuvarı kodlarını ister; 3053 sağlık kurumları içindir." }
-    ]
-  },
-  {
-    "kod": "3063",
-    "baslik": "Eczane Hizmetleri Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Eczane Hizmetleri önlisans programından mezun olan adayları kapsar.",
-    "bolumler": ["Eczane Hizmetleri"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Eczane)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3063 mezunları kamu hastanelerinde çalışabilir mi?", "cevap": "Evet, kamu hastaneleri ve üniversite hastanelerinin eczane birimlerinde istihdam edilirler." }
-    ]
-  },
-  {
-    "kod": "3095",
-    "baslik": "Çocuk Gelişimi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Çocuk Gelişimi veya Çocuk Gelişimi ve Eğitimi önlisans programından mezun olanları kapsar.",
-    "bolumler": ["Çocuk Gelişimi", "Çocuk Gelişimi ve Eğitimi"],
-    "ornekKadrolar": ["Çocuk Gelişimcisi", "Yurt Yönetim Personeli", "Sosyal Hizmet Destek Personeli"],
-    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı ile belediye kreşlerinde sıkça istenir.",
-    "sss": [
-      { "soru": "3095 mezunları KPSS ile nerelere atanabilir?", "cevap": "Aile ve Sosyal Hizmetler Bakanlığı, Gençlik ve Spor Bakanlığı ve belediyelere atanabilirler." }
-    ]
-  },
-  {
-    "kod": "3163",
-    "baslik": "Halkla İlişkiler ve Tanıtım Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Halkla İlişkiler, Halkla İlişkiler ve Tanıtım veya İletişim önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Halkla İlişkiler", "Halkla İlişkiler ve Tanıtım", "Halkla İlişkiler ve Reklamcılık"],
-    "ornekKadrolar": ["Büro Personeli", "Memur", "VHKİ", "Basın ve Halkla İlişkiler Memuru"],
-    "muafiyetNotu": "Örgün/AÖF programlarında bilgisayar dersi alanlar transkript ile 6225 muafiyeti alabilir.",
-    "sss": [
-      { "soru": "3163 kodu belediyelerde sık açılıyor mu?", "cevap": "Evet, özellikle büyükşehir ve ilçe belediyelerinin basın-yayın ve memur alımlarında sıkça yer alır." }
-    ]
-  },
-  {
-    "kod": "3173",
-    "baslik": "Muhasebe ve Vergi Uygulamaları Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Muhasebe ve Vergi Uygulamaları", "Muhasebe", "Bilgisayar Destekli Muhasebe", "İşletme-Muhasebe"],
-    "ornekKadrolar": ["Muhasebeci", "Veznedar", "Memur", "VHKİ", "Büro Personeli"],
-    "muafiyetNotu": "Bilgisayarlı muhasebe veya temel bilgi teknolojileri dersi görenler 6225 sertifikasından muaftır.",
-    "sss": [
-      { "soru": "3173 mezunları 6225 sertifikası almak zorunda mı?", "cevap": "Transkriptinde bilgisayar veya bilgisayarlı muhasebe dersi bulunan 3173 mezunları 6225'ten muaftır." },
-      { "soru": "3173 için en çok alım yapan kurumlar hangileri?", "cevap": "SGK, Gelir İdaresi Başkanlığı, üniversiteler ve belediyeler sık alım yapar." }
-    ]
-  },
-  {
-    "kod": "3179",
-    "baslik": "Büro Yönetimi ve Yönetici Asistanlığı Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Büro Yönetimi, Büro Yönetimi ve Yönetici Asistanlığı veya Sekreterlik önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Büro Yönetimi ve Yönetici Asistanlığı", "Büro Yönetimi ve Sekreterlik", "Yönetici Asistanlığı"],
-    "ornekKadrolar": ["Büro Personeli", "VHKİ", "Memur", "Sekreter"],
-    "muafiyetNotu": "Büro Yönetimi mezunları müfredatta bilgisayar ve klavye dersleri olduğu için 6225 sertifikasından muaf tutulur.",
-    "sss": [
-      { "soru": "3179 kodu ile hangi kadrolara başvurulur?", "cevap": "Bakanlıklar, üniversiteler ve SGK/İŞKUR gibi kurumların büro personeli ve VHKİ kadrolarına başvurulur." }
-    ]
-  },
-  {
-    "kod": "3183",
-    "baslik": "İşletme Yönetimi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "İşletme, İşletme Yönetimi veya İşletmecilik önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["İşletme Yönetimi", "İşletmecilik", "Sevk ve İdare"],
-    "ornekKadrolar": ["Memur", "Büro Personeli", "VHKİ", "Ambar Memuru"],
-    "muafiyetNotu": "Transkriptte bilgisayar dersi varsa 6225 muafiyeti geçerlidir.",
-    "sss": [
-      { "soru": "AÖF İşletme Yönetimi mezunları 3183 koduna başvurabilir mi?", "cevap": "Evet, YÖK tarafından denk kabul edilen AÖF İşletme Yönetimi mezunları başvurabilir." }
-    ]
-  },
-  {
-    "kod": "3189",
-    "baslik": "Bankacılık ve Sigortacılık Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Bankacılık, Sigortacılık veya Bankacılık ve Sigortacılık önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Bankacılık ve Sigortacılık", "Bankacılık", "Sigortacılık", "Finans"],
-    "ornekKadrolar": ["Memur", "Veznedar", "Büro Personeli", "Mali Hizmetler Personeli"],
-    "muafiyetNotu": "Transkriptte bilgisayar dersi bulunması halinde 6225 muafiyeti uygulanabilir.",
-    "sss": [
-      { "soru": "3189 mezunları SGK alımlarına başvurabilir mi?", "cevap": "Evet, SGK ve Ziraat/Halkbank iştirakleri ile KİT'lerin memur alımlarında 3189 sıkça yer alır." }
-    ]
-  },
-  {
-    "kod": "3225",
-    "baslik": "Harita ve Kadastro Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Harita ve Kadastro, Harita Teknikerliği veya Tapu ve Kadastro önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Harita ve Kadastro", "Tapu ve Kadastro", "Harita Teknikerliği"],
-    "ornekKadrolar": ["Tekniker (Harita)", "Tapu Kadastro Teknikeri"],
-    "muafiyetNotu": "Tapu ve Kadastro Genel Müdürlüğü (TKGM) ve belediyelerin imar birimlerinde yoğun alım yapılır.",
-    "sss": [
-      { "soru": "3225 için taban puanlar nasıldır?", "cevap": "TKGM alımlarında genellikle 76-82 KPSS P93 puan aralığında yerleşme olur." }
-    ]
-  },
-  {
-    "kod": "3231",
-    "baslik": "İnşaat Teknolojisi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "İnşaat Teknolojisi veya İnşaat Teknikerliği önlisans programlarından mezun olan adayları kapsar.",
-    "bolumler": ["İnşaat Teknolojisi", "İnşaat", "Yapı Denetimi"],
-    "ornekKadrolar": ["Tekniker (İnşaat)", "Kontrol Teknikeri"],
-    "muafiyetNotu": "Karayolları, DSİ, Çevre Şehircilik ve belediyelerde sıkça istenir.",
-    "sss": [
-      { "soru": "3231 ile hangi kurumlara atanılabilir?", "cevap": "Belediyeler, DSİ, Karayolları Genel Müdürlüğü ve üniversitelerin yapı işleri dairelerine atanılabilir." }
-    ]
-  },
-  {
-    "kod": "3246",
-    "baslik": "Bilgisayar Programcılığı / Bilgisayar Teknolojisi Önlisans",
-    "duzey": "Önlisans",
-    "aciklama": "Bilgisayar Programcılığı, Bilgisayar Teknolojisi veya İnternet ve Ağ Teknolojileri önlisans mezunlarını kapsar.",
-    "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi", "Web Tasarımı ve Kodlama"],
-    "ornekKadrolar": ["Bilgisayar İşletmeni", "Tekniker (Bilgisayar)", "Programcı Yardımcısı", "VHKİ"],
-    "muafiyetNotu": "Bilgisayar bölümü mezunları 6225 bilgisayar sertifikasından tamamen muaftır.",
-    "sss": [
-      { "soru": "3246 ile 3249 arasındaki fark nedir?", "cevap": "3246 doğrudan Bilgisayar Programcılığı/Teknolojisi odaklıdır; 3249 ise daha geniş bir bilişim/programcılık grubunu veya eşdeğer kodları ifade eder. İlan metnindeki her iki kod da kontrol edilmelidir." },
-      { "soru": "3246 mezunları 6225 sertifikası ister mi?", "cevap": "Hayır, bilgisayar bölümü mezunu oldukları için 6225 şartından muaftırlar." }
-    ]
-  },
-  {
-    "kod": "3249",
-    "baslik": "Bilgisayar Programcılığı, İnternet ve Ağ Teknolojileri Önlisans",
-    "duzey": "Önlisans",
-    "aciklama": "Bilgisayar Programcılığı, Bilgisayar Operatörlüğü, Bilgi Yönetimi ve İnternet-Ağ Teknolojileri önlisans mezunlarının en sık başvurduğu kodlardandır.",
-    "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Operatörlüğü", "Bilgi Yönetimi", "İnternet ve Ağ Teknolojileri"],
-    "ornekKadrolar": ["Bilgisayar İşletmeni", "Veri Hazırlama ve Kontrol İşletmeni (VHKİ)", "Tekniker", "Büro Personeli"],
-    "muafiyetNotu": "3249 kapsamındaki bölüm mezunları 6225 Bilgisayar İşletmenliği sertifikasından otomatik muaf sayılır.",
-    "sss": [
-      { "soru": "3249 nitelik kodu hangi bölümleri kapsar?", "cevap": "Bilgisayar Programcılığı, Bilgisayar Operatörlüğü, Bilgi Yönetimi ve ilgili bilişim önlisans programlarını kapsar." },
-      { "soru": "3249 ile hem tekniker hem VHKİ kadrolarına başvurulabilir mi?", "cevap": "Evet, ilanda 3249 kodu yer aldığı sürece her iki kadro türüne de başvurulabilir." }
-    ]
-  },
-  {
-    "kod": "3290",
-    "baslik": "Elektrik / Elektronik Teknolojisi Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Elektrik, Elektrik Enerjisi Üretim-İletim veya Elektronik Teknolojisi önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Elektrik", "Elektrik Enerjisi Üretim, İletim ve Dağıtımı", "Elektronik Teknolojisi"],
-    "ornekKadrolar": ["Tekniker (Elektrik)", "Bakım Onarım Teknikeri"],
-    "muafiyetNotu": "TEİAŞ, EÜAŞ, TCDD ve belediyelerde en çok aranan teknik kodlardan biridir.",
-    "sss": [
-      { "soru": "3290 mezunları KİT'lere başvurabilir mi?", "cevap": "Evet, TEİAŞ, TCDD ve EÜAŞ gibi KİT kurumları 3290 ile yüksek sayıda alım yapar." }
-    ]
-  },
-  {
-    "kod": "3319",
-    "baslik": "Makine / Mekatronik Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Makine, Makine Resim ve Konstrüksiyon veya Mekatronik önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Makine", "Makine Resim ve Konstrüksiyon", "Mekatronik"],
-    "ornekKadrolar": ["Tekniker (Makine)", "Atölye Teknikeri"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "3319 kodunda hangi kurumlar alım yapar?", "cevap": "TCDD, MKE, DHMİ ve üniversiteler 3319 koduyla tekniker alımı yapmaktadır." }
-    ]
-  },
-  {
-    "kod": "3366",
-    "baslik": "Özel Güvenlik ve Koruma Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Özel Güvenlik ve Koruma veya Savunma ve Güvenlik önlisans programlarından mezun olan adayları kapsar.",
-    "bolumler": ["Özel Güvenlik ve Koruma", "Savunma ve Güvenlik"],
-    "ornekKadrolar": ["Koruma ve Güvenlik Görevlisi", "İnfaz ve Koruma Memuru"],
-    "muafiyetNotu": "5188 sayılı Kanun gereği geçerli özel güvenlik kimlik kartına (silahlı/silahsız) sahip olmak ayrıca aranabilir.",
-    "sss": [
-      { "soru": "3366 mezunları silahlı güvenlik kimliği almak zorunda mı?", "cevap": "İlanda silahlı veya silahsız özel güvenlik kimlik kartı şartı ayrıca belirtilmişse evet, kartın geçerli olması gerekir." }
-    ]
-  },
-  {
-    "kod": "3389",
-    "baslik": "Sivil Savunma ve İtfaiyecilik Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Sivil Savunma ve İtfaiyecilik önlisans programından mezun olan adaylar için aranan nitelik kodudur.",
-    "bolumler": ["Sivil Savunma ve İtfaiyecilik", "İtfaiyecilik ve Yangın Güvenliği"],
-    "ornekKadrolar": ["İtfaiye Eri", "ARFF Memuru (DHMİ)", "Arama Kurtarma Teknikeri"],
-    "muafiyetNotu": "Belediye itfaiye eri alımlarında boy/kilo ve sürücü belgesi şartları da aranır.",
-    "sss": [
-      { "soru": "3389 ile DHMİ ARFF memuru olunabilir mi?", "cevap": "Evet, DHMİ ARFF memuru alımlarında 3389 nitelik kodu en temel şartlardan biridir." }
-    ]
-  },
-  {
-    "kod": "3393",
-    "baslik": "Lojistik Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Lojistik veya Lojistik Yönetimi önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Lojistik", "Lojistik Yönetimi"],
-    "ornekKadrolar": ["Ambar Memuru", "Memur", "Satınalma ve Lojistik Personeli"],
-    "muafiyetNotu": "TCDD, PTT ve KİT'lerde ambar/depo memurluğu için istenir.",
-    "sss": [
-      { "soru": "3393 mezunları hangi kurumlara başvurabilir?", "cevap": "TCDD, DHMİ, PTT ve üniversitelerin idari memur kadrolarına başvurabilirler." }
-    ]
-  },
-  {
-    "kod": "3401",
-    "baslik": "Sosyal Hizmetler Önlisans Mezunları",
-    "duzey": "Önlisans",
-    "aciklama": "Sosyal Hizmetler önlisans programından mezun olan adayları kapsar.",
-    "bolumler": ["Sosyal Hizmetler"],
-    "ornekKadrolar": ["Sosyal Hizmet Destek Personeli", "Yurt Yönetim Personeli", "Büro Personeli"],
-    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı alımlarında sıkça yer alır.",
-    "sss": [
-      { "soru": "AÖF Sosyal Hizmetler mezunları 3401'e başvurabilir mi?", "cevap": "Evet, AÖF Sosyal Hizmetler önlisans mezunları 3401 koduna başvurabilir." }
-    ]
-  },
-  {
-    "kod": "4001",
-    "baslik": "Herhangi Bir Lisans Programından Mezun Olmak",
-    "duzey": "Lisans",
-    "aciklama": "4 yıllık herhangi bir lisans (fakülte/yüksekokul) programından mezun olan tüm adayların başvurabildiği genel lisans nitelik kodudur.",
-    "bolumler": ["Tüm 4 Yıllık Lisans Programları"],
-    "ornekKadrolar": ["Memur", "VHKİ", "Büro Personeli", "Bilgisayar İşletmeni", "İcra Memuru", "Yurt Yönetim Memuru"],
-    "muafiyetNotu": "Bölüm şartı yoktur; ancak 6225 bilgisayar sertifikası veya YDS şartı eklenebilir.",
-    "sss": [
-      { "soru": "4001 nitelik koduna mühendislik veya fen-edebiyat mezunları başvurabilir mi?", "cevap": "Evet, bölüm ayrımı olmaksızın tüm 4 yıllık lisans mezunları başvurabilir." },
-      { "soru": "4001 için hangi KPSS puanı kullanılır?", "cevap": "Lisans düzeyi B grubu alımlarda KPSS P3 puan türü kullanılır." }
-    ]
-  },
-  {
-    "kod": "4419",
-    "baslik": "Hukuk Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Hukuk fakültelerinden mezun olan adaylar için aranan nitelik kodudur.",
-    "bolumler": ["Hukuk"],
-    "ornekKadrolar": ["Avukat", "Hukuk Müşaviri", "Uzman Yardımcısı"],
-    "muafiyetNotu": "Avukat kadroları için ayrıca 7205 (Avukatlık Ruhsatı) şartı aranır.",
-    "sss": [
-      { "soru": "4419 ile avukatlık kadrosuna başvuruda staj bitmiş olmalı mı?", "cevap": "Evet, avukatlık ruhsatına sahip olmak başvuru tarihine kadar tamamlanmış olmalıdır." }
-    ]
-  },
-  {
-    "kod": "4421",
-    "baslik": "Ekonomi / İktisat Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "İktisat, Ekonomi veya Ekonomi ve Finans lisans programlarından mezun olanları kapsar.",
-    "bolumler": ["İktisat", "Ekonomi", "Ekonomi ve Finans", "Çalışma Ekonomisi"],
-    "ornekKadrolar": ["Memur", "VHKİ", "Uzman Yardımcısı", "Müfettiş Yardımcısı", "Mali Hizmetler Uzmanı"],
-    "muafiyetNotu": "İİBF/SBF mezunları arasında en sık açılan kadro kodlarından biridir.",
-    "sss": [
-      { "soru": "4421 ile hangi kurumlara başvurulabilir?", "cevap": "SGK, Maliye, Ticaret Bakanlığı, belediyeler ve KİT'lere başvurulabilir." }
-    ]
-  },
-  {
-    "kod": "4429",
-    "baslik": "Çalışma Ekonomisi ve Endüstri İlişkileri Lisans",
-    "duzey": "Lisans",
-    "aciklama": "Çalışma Ekonomisi ve Endüstri İlişkileri lisans programından mezun olanları kapsar.",
-    "bolumler": ["Çalışma Ekonomisi ve Endüstri İlişkileri"],
-    "ornekKadrolar": ["İŞKUR İş ve Meslek Danışmanı", "SGK Denetmen Yardımcısı", "Büro Personeli"],
-    "muafiyetNotu": "Çalışma ve Sosyal Güvenlik Bakanlığı, SGK ve İŞKUR alımlarında öncelikli kodlardandır.",
-    "sss": [
-      { "soru": "4429 mezunları İŞKUR alımlarına başvurabilir mi?", "cevap": "Evet, İŞKUR ve SGK alımlarında 4429 sıkça istenir." }
-    ]
-  },
-  {
-    "kod": "4431",
-    "baslik": "İşletme Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "İşletme, İşletmecilik veya İşletme Mühendisliği lisans programlarından mezun olanları kapsar.",
-    "bolumler": ["İşletme", "İşletmecilik", "İşletme Yönetimi (Lisans)"],
-    "ornekKadrolar": ["Memur", "VHKİ", "Büro Personeli", "Satınalma Memuru", "Muhasebe Memuru"],
-    "muafiyetNotu": "İİBF alımlarında 4421 ve 4459 ile birlikte en yaygın kullanılan koddur.",
-    "sss": [
-      { "soru": "AÖF İşletme mezunları 4431 koduna başvurabilir mi?", "cevap": "Evet, 4 yıllık AÖF İşletme mezunları 4431 koduna başvurabilir." }
-    ]
-  },
-  {
-    "kod": "4459",
-    "baslik": "Maliye Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Maliye veya Maliye-Muhasebe lisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Maliye", "Kamu Maliyesi"],
-    "ornekKadrolar": ["Gelir Uzman Yardımcısı", "Muhasebe Memuru", "Memur", "VHKİ"],
-    "muafiyetNotu": "Hazine ve Maliye Bakanlığı, SGK ve belediye mali hizmetler birimlerinde sık istenir.",
-    "sss": [
-      { "soru": "4459 mezunları sadece KPSS P3 ile mi atanır?", "cevap": "B grubu kadrolara KPSS P3 ile, A grubu uzman yardımcılığı kadrolarına ise KPSS A puan türleriyle başvurulur." }
-    ]
-  },
-  {
-    "kod": "4503",
-    "baslik": "Kamu Yönetimi / Siyaset Bilimi Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi lisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Kamu Yönetimi", "Siyaset Bilimi ve Kamu Yönetimi"],
-    "ornekKadrolar": ["Memur", "Büro Personeli", "VHKİ", "Yurt Yönetim Memuru"],
-    "muafiyetNotu": "İçişleri Bakanlığı, belediyeler ve üniversitelerde sıkça istenir.",
-    "sss": [
-      { "soru": "4503 mezunları 4001 kadrolarına da başvurabilir mi?", "cevap": "Evet, her lisans mezunu gibi 4001 kadrolarına da başvurabilirler." }
-    ]
-  },
-  {
-    "kod": "4531",
-    "baslik": "Bilgisayar Mühendisliği / Yazılım Mühendisliği Lisans",
-    "duzey": "Lisans",
-    "aciklama": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Bilişim Sistemleri Mühendisliği mezunlarını kapsar.",
-    "bolumler": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği", "Bilişim Sistemleri Mühendisliği"],
-    "ornekKadrolar": ["Mühendis (Bilgisayar)", "Çözümleyici", "Programcı"],
-    "muafiyetNotu": "6225 bilgisayar sertifikasından tamamen muaftırlar.",
-    "sss": [
-      { "soru": "4531 ile sözleşmeli bilişim personeli olunabilir mi?", "cevap": "Evet, kamu kurumlarının sözleşmeli bilişim personeli ve mühendis alımlarında temel koddur." }
-    ]
-  },
-  {
-    "kod": "4611",
-    "baslik": "Elektrik / Elektronik Mühendisliği Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Elektrik Mühendisliği, Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği mezunlarını kapsar.",
-    "bolumler": ["Elektrik Mühendisliği", "Elektrik-Elektronik Mühendisliği", "Elektronik ve Haberleşme Mühendisliği"],
-    "ornekKadrolar": ["Mühendis (Elektrik-Elektronik)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "4611 mezunları hangi KİT'lerde çalışabilir?", "cevap": "TEİAŞ, EÜAŞ, TCDD, DHMİ ve BOTAŞ gibi kurumlarda yüksek kadro açılır." }
-    ]
-  },
-  {
-    "kod": "4639",
-    "baslik": "Makine Mühendisliği Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Makine Mühendisliği lisans programından mezun olan adayları kapsar.",
-    "bolumler": ["Makine Mühendisliği"],
-    "ornekKadrolar": ["Mühendis (Makine)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "4639 için KPSS P3 taban puanları nasıldır?", "cevap": "Kurum ve şehre göre değişmekle birlikte genellikle 84-91 puan aralığındadır." }
-    ]
-  },
-  {
-    "kod": "4669",
-    "baslik": "İnşaat Mühendisliği Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "İnşaat Mühendisliği lisans programından mezun olan adayları kapsar.",
-    "bolumler": ["İnşaat Mühendisliği"],
-    "ornekKadrolar": ["Mühendis (İnşaat)"],
-    "muafiyetNotu": "DSİ, Karayolları, Çevre Şehircilik ve belediyelerde sık açılır.",
-    "sss": [
-      { "soru": "4669 ile belediyelere nasıl başvurulur?", "cevap": "Belediyelerin açıktan atama ilanları veya ÖSYM merkezi yerleştirme kılavuzu üzerinden başvurulur." }
-    ]
-  },
-  {
-    "kod": "4747",
-    "baslik": "Mimarlık Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Mimarlık lisans programından mezun olan adayları kapsar.",
-    "bolumler": ["Mimarlık"],
-    "ornekKadrolar": ["Mimar"],
-    "muafiyetNotu": "Belediyeler, Kültür ve Turizm Bakanlığı ve üniversitelerde sık istenir.",
-    "sss": [
-      { "soru": "4747 için hangi KPSS puanı geçerlidir?", "cevap": "KPSS P3 puanı geçerlidir." }
-    ]
-  },
-  {
-    "kod": "4603",
-    "baslik": "Hemşirelik Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Hemşirelik veya Sağlık Memurluğu (Hemşirelik) lisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Hemşirelik", "Hemşirelik ve Sağlık Hizmetleri"],
-    "ornekKadrolar": ["Hemşire"],
-    "muafiyetNotu": "Sağlık Bakanlığı ve üniversite hastanelerinde en yüksek kontenjanlı lisans kodudur.",
-    "sss": [
-      { "soru": "4603 ile atamalarda taban puan kaçtır?", "cevap": "Yüksek kontenjanlı alımlarda KPSS P3 65-75 bandına kadar düşebilmektedir." }
-    ]
-  },
-  {
-    "kod": "6225",
-    "baslik": "M.E.B.'dan Onaylı Bilgisayar İşletmeni Sertifikası Sahibi Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "En az 160 saatlik MEB onaylı Bilgisayar İşletmenliği sertifikasına sahip olmayı veya okulda bilgisayar dersi aldığını belgelemeyi gerektiren özel şart kodudur.",
-    "bolumler": ["Tüm Bölümler (Sertifika veya Transkript ile)"],
-    "ornekKadrolar": ["VHKİ", "Bilgisayar İşletmeni", "Büro Personeli", "Zabıt Katibi", "Memur"],
-    "muafiyetNotu": "Örgün/AÖF lise, önlisans veya lisans öğrenimi sırasında zorunlu/seçmeli 'Bilgisayar', 'Temel Bilgi Teknolojileri' vb. dersi alıp geçtiğini transkript ile belgeleyenler 6225 sertifikasından MUAFTIR.",
-    "sss": [
-      { "soru": "Üniversitede bilgisayar dersi aldım, 6225 sertifikası almam gerekir mi?", "cevap": "Hayır. Transkriptinizde bilgisayar dersi (örneğin Temel Bilgi Teknolojileri) aldığınız ve geçtiğiniz görünüyorsa 6225 şartından muaf sayılırsınız." },
-      { "soru": "6225 sertifikası nereden alınır?", "cevap": "Halk Eğitim Merkezlerinden veya MEB onaylı özel bilgisayar kurslarından e-Devlet/MEB onaylı olarak alınabilir." }
-    ]
-  },
-  {
-    "kod": "6297",
-    "baslik": "Aşçılık Sertifikası / Ustalık veya Kalfalık Belgesi Sahibi Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "Aşçı veya mutfak destek personeli kadrolarında MEB onaylı aşçılık sertifikası, kalfalık veya ustalık belgesi arandığını gösteren özel şart kodudur.",
-    "bolumler": ["Sertifikalı Tüm Adaylar"],
-    "ornekKadrolar": ["Aşçı", "Destek Personeli (Aşçı)"],
-    "muafiyetNotu": "Lise veya önlisans Aşçılık / Yiyecek İçecek Hizmetleri bölümünden mezun olanlar 6297 sertifikasından muaftır.",
-    "sss": [
-      { "soru": "6297 belgesi Halk Eğitim'den alınabilir mi?", "cevap": "Evet, MEB onaylı Halk Eğitim Merkezlerinden alınan aşçılık kurs bitirme belgeleri geçerlidir." }
-    ]
-  },
-  {
-    "kod": "6506",
-    "baslik": "En Az B Sınıfı Sürücü Belgesine Sahip Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "Başvuru tarihi itibarıyla geçerli en az B sınıfı sürücü belgesine (ehliyet) sahip olmayı gerektiren özel şart kodudur.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Şoför", "Zabıta Memuru", "Paramedik", "Arazi Personeli"],
-    "muafiyetNotu": "Ehliyet şartında muafiyet yoktur; son başvuru tarihinden önce alınmış olması gerekir.",
-    "sss": [
-      { "soru": "6506 koduna otomatik vites B ehliyet geçerli mi?", "cevap": "İlanda aksi belirtilmedikçe geçerli B sınıfı sürücü belgesi kabul edilir." }
-    ]
-  },
-  {
-    "kod": "6510",
-    "baslik": "En Az C Sınıfı Sürücü Belgesine Sahip Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "Kamyon ve ağır vasıta kullanacak şoför veya itfaiye eri kadroları için en az C sınıfı sürücü belgesi şartıdır.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["İtfaiye Eri", "Şoför (Ağır Vasıta)"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "6510 koduna D sınıfı ehliyetle başvurulabilir mi?", "cevap": "'En az C sınıfı' ifadesi yer aldığında C sınıfını kapsayan üst sınıflar da kabul edilir." }
-    ]
-  },
-  {
-    "kod": "6514",
-    "baslik": "En Az D Sınıfı Sürücü Belgesine Sahip Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "Otobüs veya personel taşıma aracı kullanacak kadrolar için en az D sınıfı sürücü belgesi şartıdır.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Şoför", "Zabıta / İtfaiye Eri"],
-    "muafiyetNotu": "SRC ve Psikoteknik belgeleri ayrıca istenebilir.",
-    "sss": [
-      { "soru": "6514 için yaş sınırı var mı?", "cevap": "D sınıfı ehliyet mevzuatı gereği 24 yaş şartı bulunmaktadır." }
-    ]
-  },
-  {
-    "kod": "7105",
-    "baslik": "YDS'den En Az D Düzeyinde (60-69 Puan) Puan Almış Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "ÖSYM tarafından yapılan YDS veya e-YDS'den son 5 yıl içinde en az D düzeyinde (60 ve üzeri) puan almış olmayı gerektirir.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Mütercim", "Uzman Yardımcısı", "Büro Personeli (Yabancı Dil)"],
-    "muafiyetNotu": "YÖK/ÖSYM tarafından eşdeğerliği kabul edilen TOEFL vb. sınav sonuçları da geçerlidir.",
-    "sss": [
-      { "soru": "YÖKDİL puanı 7105 yerine geçer mi?", "cevap": "İlan metninde açıkça YÖKDİL kabul edildiği yazmıyorsa merkezi atamalarda sadece YDS/e-YDS ve eşdeğerleri kabul edilir." }
-    ]
-  },
-  {
-    "kod": "7111",
-    "baslik": "YDS'den En Az C Düzeyinde (70-79 Puan) Puan Almış Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "YDS veya e-YDS sınavından en az 70 puan (C düzeyi) almış olmayı gerektiren özel şart kodudur.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Dış İlişkiler Uzmanı", "Mühendis", "Çözümleyici"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "7111 puanının geçerlilik süresi kaç yıldır?", "cevap": "Merkezi yerleştirmelerde YDS puanı genellikle 5 yıl geçerlidir." }
-    ]
-  },
-  {
-    "kod": "7225",
-    "baslik": "Güvenlik Tahkikatının Olumlu Sonuçlanması",
-    "duzey": "Özel Şart",
-    "aciklama": "Atama öncesinde yapılacak arşiv araştırması ve güvenlik soruşturmasının olumlu sonuçlanması şartıdır.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Zabıt Katibi", "İnfaz Koruma Memuru", "Polis / Askeri Sivil Memur", "Bakanlık Kadroları"],
-    "muafiyetNotu": "Adayın başvuru sırasında ekstra belge sunmasına gerek yoktur; kurum tarafından yürütülür.",
-    "sss": [
-      { "soru": "7225 kodu başvuru yapmaya engel midir?", "cevap": "Hayır, herkes başvurabilir; ancak yerleştirme sonrası atama aşamasında güvenlik soruşturması yapılır." }
-    ]
-  },
-  {
-    "kod": "7257",
-    "baslik": "Seyahate ve Arazide Çalışmaya Elverişli Olmak",
-    "duzey": "Özel Şart",
-    "aciklama": "Görevin niteliği gereği şehir içi/şehir dışı seyahat etmeye ve arazi koşullarında çalışmaya engel sağlık durumunun bulunmamasını ifade eder.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Tekniker", "Mühendis", "Denetmen", "TCDD Personeli", "Destek Personeli"],
-    "muafiyetNotu": "Genellikle sağlık kurulu raporu veya beyan ile belgelenir.",
-    "sss": [
-      { "soru": "7257 nitelik kodu ne anlama gelir?", "cevap": "Adayın seyahat etmeye ve arazi şartlarında görev yapmaya elverişli olması gerektiğini belirtir." },
-      { "soru": "7257 için özel bir sertifika gerekir mi?", "cevap": "Hayır, sertifika gerekmez; atama aşamasında sağlık raporu istenebilir." }
-    ]
-  },
-  {
-    "kod": "7300",
-    "baslik": "Vardiyalı Sistemde Çalışmaya Engel Durumu Bulunmamak",
-    "duzey": "Özel Şart",
-    "aciklama": "7/24 esasına göre çalışan hastaneler, havalimanları, yurtlar ve güvenlik birimlerinde vardiyalı çalışabilme şartıdır.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["Hemşire", "Güvenlik Görevlisi", "Yurt Yönetim Memuru", "ARFF Memuru"],
-    "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [
-      { "soru": "7300 kodu hangi kurumlarda görülür?", "cevap": "Gençlik ve Spor Bakanlığı yurtları, hastaneler, DHMİ ve TCDD alımlarında sıkça görülür." }
-    ]
-  },
-  {
-    "kod": "7361",
-    "baslik": "İlgili Kurumun Özel Sağlık Şartlarını Taşımak",
-    "duzey": "Özel Şart",
-    "aciklama": "TCDD, DHMİ veya itfaiye gibi kurumların yönetmeliklerinde belirtilen özel sağlık kurulu raporu şartlarını sağlamayı ifade eder.",
-    "bolumler": ["Tüm Bölümler"],
-    "ornekKadrolar": ["ARFF Memuru", "Makinist", "Tren Teşkil Memuru", "İtfaiye Eri"],
-    "muafiyetNotu": "Tam teşekküllü devlet hastanesinden alınacak sağlık kurulu raporu gerektirir.",
-    "sss": [
-      { "soru": "7361 sağlık raporu başvuruda mı istenir?", "cevap": "Genellikle yerleştirme/kazanma sonrası atama aşamasında istenir." }
+      {
+        "soru": "2041 ile tekniker kadrosuna başvurulabilir mi?",
+        "cevap": "Hayır, tekniker kadroları önlisans (3000 serisi) mezuniyeti gerektirir; 2041 ile teknisyen kadrolarına başvurulur."
+      }
     ]
   },
   {
@@ -721,159 +194,2416 @@
     "baslik": "Endüstriyel Otomasyon Teknolojileri Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Meslek liselerinin Endüstriyel Otomasyon Teknolojileri alanından mezun olanları kapsar.",
-    "bolumler": ["Endüstriyel Otomasyon Teknolojileri", "Mekatronik (Lise)"],
-    "ornekKadrolar": ["Teknisyen"],
+    "bolumler": [
+      "Endüstriyel Otomasyon Teknolojileri",
+      "Mekatronik (Lise)"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "2045 ile hangi puan türü geçerlidir?", "cevap": "KPSS P94 puanı geçerlidir." }]
+    "sss": [
+      {
+        "soru": "2045 ile hangi puan türü geçerlidir?",
+        "cevap": "KPSS P94 puanı geçerlidir."
+      }
+    ]
+  },
+  {
+    "kod": "2055",
+    "baslik": "Ortaöğretim Gıda Teknolojisi",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Gıda Teknolojisi alanı ortaöğretim mezunlarını kapsar.",
+    "bolumler": [
+      "Gıda Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen",
+      "Laboratuvar Destek"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2055 nitelik kodu ne anlama gelir?",
+        "cevap": "Gıda Teknolojisi alanı ortaöğretim mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 2055 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Gıda Teknolojisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "2061",
+    "baslik": "Makine Teknolojisi Alanı Mezunları",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Meslek liselerinin Makine, Tesviye, CNC veya Torna-Tesviye dallarından mezun olanları kapsar.",
+    "bolumler": [
+      "Makine Teknolojisi",
+      "Tesviye",
+      "Bilgisayarlı Makine İmalatı"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Makine)",
+      "Bakım Onarım Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "2061 kodu hangi kurumlarda sık görülür?",
+        "cevap": "TCDD, MKE, belediyeler ve üniversitelerin teknik hizmetler sınıfı alımlarında görülür."
+      }
+    ]
+  },
+  {
+    "kod": "2071",
+    "baslik": "Ortaöğretim Mobilya ve İç Mekan Tasarımı",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Mobilya ve İç Mekan Tasarımı ortaöğretim mezunlarını kapsar.",
+    "bolumler": [
+      "Mobilya ve İç Mekan Tasarımı"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Mobilya)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2071 nitelik kodu ne anlama gelir?",
+        "cevap": "Mobilya ve İç Mekan Tasarımı ortaöğretim mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 2071 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Mobilya ve İç Mekan Tasarımı şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "2083",
+    "baslik": "İnşaat Teknolojisi Alanı Mezunları",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Meslek liselerinin İnşaat Teknolojisi, Yapı veya Harita-Kadastro alanlarından mezun olanları kapsar.",
+    "bolumler": [
+      "İnşaat Teknolojisi",
+      "Yapı Ressamlığı",
+      "Yapıcılık"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (İnşaat)",
+      "Teknik Destek Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "2083 ile hangi puan türü geçerlidir?",
+        "cevap": "Ortaöğretim KPSS P94 puanı ile başvuru yapılır."
+      }
+    ]
+  },
+  {
+    "kod": "2085",
+    "baslik": "Ortaöğretim Laboratuvar Hizmetleri",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Sağlık/meslek liseleri Laboratuvar Hizmetleri mezunlarını kapsar.",
+    "bolumler": [
+      "Laboratuvar Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Laboratuvar Teknisyeni"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "2085 nitelik kodu ne anlama gelir?",
+        "cevap": "Sağlık/meslek liseleri Laboratuvar Hizmetleri mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 2085 koduna başvurabilir?",
+        "cevap": "Ortaöğretim düzeyinde Laboratuvar Hizmetleri şartını taşıyan adaylar başvurabilir."
+      }
+    ]
   },
   {
     "kod": "2095",
     "baslik": "Kimya Teknolojisi Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Meslek liselerinin Kimya Teknolojisi veya Laboratuvar alanlarından mezun olanları kapsar.",
-    "bolumler": ["Kimya Teknolojisi", "Kimya"],
-    "ornekKadrolar": ["Teknisyen (Kimya)", "Laboratuvar Teknisyeni"],
+    "bolumler": [
+      "Kimya Teknolojisi",
+      "Kimya"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Kimya)",
+      "Laboratuvar Teknisyeni"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "2095 mezunları hangi kurumlara başvurabilir?", "cevap": "MKE, DSİ, Tarım Bakanlığı ve belediye su laboratuvarlarına başvurabilir." }]
+    "sss": [
+      {
+        "soru": "2095 mezunları hangi kurumlara başvurabilir?",
+        "cevap": "MKE, DSİ, Tarım Bakanlığı ve belediye su laboratuvarlarına başvurabilir."
+      }
+    ]
   },
   {
     "kod": "2105",
     "baslik": "Metal Teknolojisi Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Meslek liselerinin Metal Teknolojisi, Kaynakçılık veya Metal İşleri alanlarından mezun olanları kapsar.",
-    "bolumler": ["Metal Teknolojisi", "Metal İşleri", "Kaynakçılık"],
-    "ornekKadrolar": ["Teknisyen (Metal)", "Destek Personeli (Kaynak)"],
+    "bolumler": [
+      "Metal Teknolojisi",
+      "Metal İşleri",
+      "Kaynakçılık"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Metal)",
+      "Destek Personeli (Kaynak)"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "2105 kodunda KPSS şartı var mı?", "cevap": "Kamu memur/sözleşmeli alımlarında KPSS P94 puanı aranır." }]
+    "sss": [
+      {
+        "soru": "2105 kodunda KPSS şartı var mı?",
+        "cevap": "Kamu memur/sözleşmeli alımlarında KPSS P94 puanı aranır."
+      }
+    ]
+  },
+  {
+    "kod": "2111",
+    "baslik": "Motorlu Araçlar Teknolojisi Alanı Mezunları",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Ortaöğretim kurumlarının Motor, Otomotiv veya İş Makineleri alanlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Motorlu Araçlar Teknolojisi",
+      "Otomotiv Elektromekaniği",
+      "İş Makineleri"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Motor)",
+      "Şoför / Bakım Personeli"
+    ],
+    "muafiyetNotu": "Şoförlük kadrolarında ayrıca sürücü belgesi (6506-6514) istenebilir.",
+    "sss": [
+      {
+        "soru": "2111 mezunları şoför kadrosuna başvurabilir mi?",
+        "cevap": "İlanda sürücü belgesi ve 2111 şartı birlikte yer alıyorsa başvurabilirler."
+      }
+    ]
+  },
+  {
+    "kod": "2125",
+    "baslik": "Muhasebe ve Finansman Alanı Mezunları",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Ticaret meslek liseleri ve ilgili okulların Muhasebe ve Finansman alanından mezun olanları kapsar.",
+    "bolumler": [
+      "Muhasebe ve Finansman",
+      "Bilgisayarlı Muhasebe",
+      "Dış Ticaret"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "VHKİ",
+      "Veznedar",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Bilgisayarlı muhasebe dersi alanlar transkript ile 6225 muafiyeti talep edebilir.",
+    "sss": [
+      {
+        "soru": "2125 ile önlisans kadrolarına başvurulur mu?",
+        "cevap": "Hayır, önlisans kadroları için 3173 veya 3001 kodları gerekir."
+      }
+    ]
+  },
+  {
+    "kod": "2135",
+    "baslik": "Sağlık Hizmetleri / Hemşire Yardımcılığı Mezunları",
+    "duzey": "Ortaöğretim",
+    "aciklama": "Sağlık meslek liselerinin Hemşirelik, Hemşire Yardımcılığı veya Sağlık Hizmetleri alanlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Hemşire Yardımcılığı",
+      "Sağlık Bakım Teknisyenliği",
+      "Ebe Yardımcılığı"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknisyeni",
+      "Hemşire Yardımcısı"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "2135 alımları hangi bakanlıkta yoğunlaşır?",
+        "cevap": "Sağlık Bakanlığı ve üniversite hastanelerinin sözleşmeli personel alımlarında yoğunlaşır."
+      }
+    ]
   },
   {
     "kod": "2145",
     "baslik": "Tesisat Teknolojisi ve İklimlendirme Alanı Mezunları",
     "duzey": "Ortaöğretim",
     "aciklama": "Ortaöğretim kurumlarının Sıhhi Tesisat, Isıtma ve İklimlendirme alanlarından mezun olanları kapsar.",
-    "bolumler": ["Tesisat Teknolojisi ve İklimlendirme", "Sıhhi Tesisat"],
-    "ornekKadrolar": ["Teknisyen (Tesisat)", "Destek Personeli (İklimlendirme)"],
+    "bolumler": [
+      "Tesisat Teknolojisi ve İklimlendirme",
+      "Sıhhi Tesisat"
+    ],
+    "ornekKadrolar": [
+      "Teknisyen (Tesisat)",
+      "Destek Personeli (İklimlendirme)"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "2145 alımları nerede yoğunlaşır?", "cevap": "Üniversiteler, hastaneler ve MEB destek personeli alımlarında yoğunlaşır." }]
+    "sss": [
+      {
+        "soru": "2145 alımları nerede yoğunlaşır?",
+        "cevap": "Üniversiteler, hastaneler ve MEB destek personeli alımlarında yoğunlaşır."
+      }
+    ]
+  },
+  {
+    "kod": "3001",
+    "baslik": "Herhangi Bir Önlisans Programından Mezun Olmak",
+    "duzey": "Önlisans",
+    "aciklama": "2 yıllık herhangi bir önlisans programından mezun olan tüm adayların başvurabildiği en yaygın genel önlisans nitelik kodudur.",
+    "bolumler": [
+      "Tüm 2 Yıllık Önlisans Programları (AÖF, MYO dahil)"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "Memur",
+      "Veri Hazırlama ve Kontrol İşletmeni (VHKİ)",
+      "Bilgisayar İşletmeni",
+      "Zabıta Memuru",
+      "İnfaz Koruma Memuru"
+    ],
+    "muafiyetNotu": "Bölüm şartı yoktur; ancak 3001 kadrolarının büyük çoğunluğunda ek olarak 6225 (Bilgisayar İşletmenliği Sertifikası) veya sürücü belgesi istenir.",
+    "sss": [
+      {
+        "soru": "3001 nitelik koduna kimler başvurabilir?",
+        "cevap": "Açıköğretim veya örgün fark etmeksizin herhangi bir 2 yıllık önlisans programından mezun olan herkes başvurabilir."
+      },
+      {
+        "soru": "3001 ile atanmak için kaç KPSS P93 puanı gerekir?",
+        "cevap": "Kuruma ve şehre göre değişmekle birlikte merkezi atamalarda genellikle 82-90 arası, sözleşmeli alımlarda 70-82 bandında puanlar görülür."
+      }
+    ]
+  },
+  {
+    "kod": "3003",
+    "baslik": "Adalet / Hukuk Büro Yönetimi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Adalet Meslek Yüksekokulları veya Açıköğretim Adalet önlisans programından mezun olan adaylar için aranan nitelik kodudur.",
+    "bolumler": [
+      "Adalet",
+      "Hukuk Büro Yönetimi ve Sekreterliği"
+    ],
+    "ornekKadrolar": [
+      "Zabıt Katibi",
+      "İcra Katibi",
+      "Mübaşir",
+      "Büro Personeli",
+      "İnfaz Koruma Memuru"
+    ],
+    "muafiyetNotu": "Adalet mezunları genellikle Adalet Bakanlığı alımlarında öncelikli değerlendirilir ve bilgisayar dersi transkriptiyle 6225'ten muaf sayılabilir.",
+    "sss": [
+      {
+        "soru": "3003 kodu sadece Adalet Bakanlığı'nda mı geçerlidir?",
+        "cevap": "Ağırlıklı olarak Adalet Bakanlığı'nda istenir; ancak belediyeler ve üniversitelerin hukuk müşavirlikleri de 3003 koduyla alım yapmaktadır."
+      },
+      {
+        "soru": "AÖF Adalet mezunları 3003'e başvurabilir mi?",
+        "cevap": "Evet, YÖK denkliği olan AÖF Adalet mezunları 3003 kodlu tüm kadrolara başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3005",
+    "baslik": "Acil Durum ve Afet Yönetimi / İlk ve Acil Yardım Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İlk ve Acil Yardım (Paramedik) veya Acil Durum ve Afet Yönetimi önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "İlk ve Acil Yardım",
+      "Acil Durum ve Afet Yönetimi",
+      "Acil Yardım Teknikerliği"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Paramedik)",
+      "AFAD Arama Kurtarma Teknikeri",
+      "Ambulans ve Acil Bakım Teknikeri"
+    ],
+    "muafiyetNotu": "Paramedik kadrolarında ayrıca sürücü belgesi (B sınıfı) istenebilmektedir.",
+    "sss": [
+      {
+        "soru": "3005 ile Sağlık Bakanlığı'na nasıl başvurulur?",
+        "cevap": "ÖSYM tarafından yayımlanan KPSS-2026/5 veya 4/B sözleşmeli sağlık personeli tercih kılavuzu üzerinden başvuru yapılır."
+      }
+    ]
+  },
+  {
+    "kod": "3007",
+    "baslik": "İlk ve Acil Yardım (Paramedik) Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İlk ve Acil Yardım (Paramedik) önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "İlk ve Acil Yardım"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Paramedik)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3007 nitelik kodu ne anlama gelir?",
+        "cevap": "İlk ve Acil Yardım (Paramedik) önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3007 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde İlk ve Acil Yardım şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3011",
+    "baslik": "Ağız ve Diş Sağlığı Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Ağız ve Diş Sağlığı önlisans programından mezun olan sağlık teknikerlerini kapsar.",
+    "bolumler": [
+      "Ağız ve Diş Sağlığı"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Ağız ve Diş Sağlığı)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "3011 kadroları nerede açılır?",
+        "cevap": "Sağlık Bakanlığı Ağız ve Diş Sağlığı Merkezleri ile üniversite diş hekimliği fakültelerinde açılır."
+      }
+    ]
+  },
+  {
+    "kod": "3013",
+    "baslik": "Ameliyathane Hizmetleri Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Ameliyathane Hizmetleri önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Ameliyathane Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Ameliyathane)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3013 nitelik kodu ne anlama gelir?",
+        "cevap": "Ameliyathane Hizmetleri önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3013 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Ameliyathane Hizmetleri şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3017",
+    "baslik": "Anestezi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Anestezi veya Anestezi Teknikerliği önlisans programlarından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Anestezi",
+      "Anestezi Teknikerliği"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Anestezi)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "3017 için hangi KPSS puanı gerekir?",
+        "cevap": "KPSS P93 önlisans puanı kullanılır."
+      }
+    ]
+  },
+  {
+    "kod": "3021",
+    "baslik": "Diş Protez Teknolojisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Diş Protez Teknolojisi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Diş Protez Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Diş Protez)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3021 nitelik kodu ne anlama gelir?",
+        "cevap": "Diş Protez Teknolojisi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3021 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Diş Protez Teknolojisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
   },
   {
     "kod": "3023",
     "baslik": "Diyaliz Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Diyaliz önlisans programından mezun olan sağlık teknikerlerini kapsar.",
-    "bolumler": ["Diyaliz"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Diyaliz)"],
+    "bolumler": [
+      "Diyaliz"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Diyaliz)"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "3023 ile Sağlık Bakanlığı'na atanılabilir mi?", "cevap": "Evet, KPSS P93 puanıyla Sağlık Bakanlığı ve üniversite hastanelerine atanılabilir." }]
+    "sss": [
+      {
+        "soru": "3023 ile Sağlık Bakanlığı'na atanılabilir mi?",
+        "cevap": "Evet, KPSS P93 puanıyla Sağlık Bakanlığı ve üniversite hastanelerine atanılabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3025",
+    "baslik": "Elektronörofizyoloji Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Elektronörofizyoloji önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Elektronörofizyoloji"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3025 nitelik kodu ne anlama gelir?",
+        "cevap": "Elektronörofizyoloji önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3025 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Elektronörofizyoloji şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3027",
+    "baslik": "Engelli Bakımı ve Rehabilitasyon Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Engelli Bakımı ve Rehabilitasyon önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Engelli Bakımı ve Rehabilitasyon"
+    ],
+    "ornekKadrolar": [
+      "Bakım Personeli",
+      "Destek Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3027 nitelik kodu ne anlama gelir?",
+        "cevap": "Engelli Bakımı ve Rehabilitasyon önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3027 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Engelli Bakımı ve Rehabilitasyon şartını taşıyan adaylar başvurabilir."
+      }
+    ]
   },
   {
     "kod": "3035",
     "baslik": "Fizyoterapi Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Fizyoterapi veya Fizik Tedavi önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Fizyoterapi", "Fizik Tedavi"],
-    "ornekKadrolar": ["Sağlık Teknikeri (Fizik Tedavi)"],
+    "bolumler": [
+      "Fizyoterapi",
+      "Fizik Tedavi"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Fizik Tedavi)"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "3035 önlisans ile fizyoterapist kadrosuna başvurulur mu?", "cevap": "Hayır, fizyoterapist lisans (4 yıllık) gerektirir; 3035 ile sağlık teknikeri kadrosuna başvurulur." }]
+    "sss": [
+      {
+        "soru": "3035 önlisans ile fizyoterapist kadrosuna başvurulur mu?",
+        "cevap": "Hayır, fizyoterapist lisans (4 yıllık) gerektirir; 3035 ile sağlık teknikeri kadrosuna başvurulur."
+      }
+    ]
+  },
+  {
+    "kod": "3037",
+    "baslik": "İş ve Uğraşı Terapisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İş ve Uğraşı Terapisi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "İş ve Uğraşı Terapisi"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3037 nitelik kodu ne anlama gelir?",
+        "cevap": "İş ve Uğraşı Terapisi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3037 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde İş ve Uğraşı Terapisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3041",
+    "baslik": "Odyometri Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Odyometri önlisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Odyometri"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Odyometri)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3041 nitelik kodu ne anlama gelir?",
+        "cevap": "Odyometri önlisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 3041 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Odyometri şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3043",
+    "baslik": "Optisyenlik Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Optisyenlik önlisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Optisyenlik"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3043 nitelik kodu ne anlama gelir?",
+        "cevap": "Optisyenlik önlisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 3043 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Optisyenlik şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3045",
+    "baslik": "Ortopedik Protez ve Ortez Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Ortopedik Protez ve Ortez önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Ortopedik Protez ve Ortez"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3045 nitelik kodu ne anlama gelir?",
+        "cevap": "Ortopedik Protez ve Ortez önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3045 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Ortopedik Protez ve Ortez şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3047",
+    "baslik": "Tıbbi Dokümantasyon ve Sekreterlik Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Tıbbi Dokümantasyon ve Sekreterlik önlisans programından mezun olan adaylar için kullanılır.",
+    "bolumler": [
+      "Tıbbi Dokümantasyon ve Sekreterlik"
+    ],
+    "ornekKadrolar": [
+      "Tıbbi Sekreter",
+      "Sağlık Teknikeri",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Bilgisayar ve klavye dersleri transkriptte yer aldığından 6225 sertifikasından muaf tutulurlar.",
+    "sss": [
+      {
+        "soru": "3047 kodlu alımlar en çok hangi kurumda olur?",
+        "cevap": "Sağlık Bakanlığı devlet hastaneleri ve üniversite hastanelerinde çok sayıda alım yapılır."
+      }
+    ]
+  },
+  {
+    "kod": "3049",
+    "baslik": "Patoloji Laboratuvar Teknikleri Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Patoloji Laboratuvar Teknikleri önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Patoloji Laboratuvar Teknikleri"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3049 nitelik kodu ne anlama gelir?",
+        "cevap": "Patoloji Laboratuvar Teknikleri önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3049 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Patoloji Laboratuvar Teknikleri şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3051",
+    "baslik": "Tıbbi Görüntüleme Teknikleri (Radyoloji) Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Tıbbi Görüntüleme Teknikleri veya Radyoloji önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Tıbbi Görüntüleme Teknikleri",
+      "Radyoloji"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Röntgen / Radyoloji)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "3051 kadrolarında taban puanlar nasıldır?",
+        "cevap": "KPSS P93 puanıyla genellikle 78-84 bandında yerleşmeler görülmektedir."
+      }
+    ]
+  },
+  {
+    "kod": "3053",
+    "baslik": "Tıbbi Laboratuvar Teknikleri Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Tıbbi Laboratuvar Teknikleri veya Sağlık Laboratuvarı önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Tıbbi Laboratuvar Teknikleri",
+      "Tıbbi Laboratuvar",
+      "Sağlık Laboratuvarı"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Laboratuvar)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "3053 ile Tarım Bakanlığı laboratuvarlarına başvurulur mu?",
+        "cevap": "Tarım Bakanlığı genellikle Gıda veya Ziraat laboratuvarı kodlarını ister; 3053 sağlık kurumları içindir."
+      }
+    ]
+  },
+  {
+    "kod": "3055",
+    "baslik": "Radyoterapi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Radyoterapi önlisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Radyoterapi"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Radyoterapi)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3055 nitelik kodu ne anlama gelir?",
+        "cevap": "Radyoterapi önlisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 3055 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Radyoterapi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3059",
+    "baslik": "Yaşlı Bakımı Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Yaşlı Bakımı önlisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Yaşlı Bakımı"
+    ],
+    "ornekKadrolar": [
+      "Bakım Personeli",
+      "Sağlık Teknikeri"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3059 nitelik kodu ne anlama gelir?",
+        "cevap": "Yaşlı Bakımı önlisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 3059 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Yaşlı Bakımı şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3063",
+    "baslik": "Eczane Hizmetleri Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Eczane Hizmetleri önlisans programından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Eczane Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Sağlık Teknikeri (Eczane)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "3063 mezunları kamu hastanelerinde çalışabilir mi?",
+        "cevap": "Evet, kamu hastaneleri ve üniversite hastanelerinin eczane birimlerinde istihdam edilirler."
+      }
+    ]
   },
   {
     "kod": "3067",
     "baslik": "Aşçılık Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Aşçılık veya Mutfak Yönetimi önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Aşçılık"],
-    "ornekKadrolar": ["Aşçı", "Destek Personeli (Aşçı)"],
+    "bolumler": [
+      "Aşçılık"
+    ],
+    "ornekKadrolar": [
+      "Aşçı",
+      "Destek Personeli (Aşçı)"
+    ],
     "muafiyetNotu": "Aşçılık önlisans mezunları 6297 sertifikasından muaftır.",
-    "sss": [{ "soru": "3067 mezunları 6297 belgesi almak zorunda mı?", "cevap": "Hayır, bölümleri aşçılık olduğu için muaf tutulurlar." }]
+    "sss": [
+      {
+        "soru": "3067 mezunları 6297 belgesi almak zorunda mı?",
+        "cevap": "Hayır, bölümleri aşçılık olduğu için muaf tutulurlar."
+      }
+    ]
+  },
+  {
+    "kod": "3095",
+    "baslik": "Çocuk Gelişimi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Çocuk Gelişimi veya Çocuk Gelişimi ve Eğitimi önlisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Çocuk Gelişimi",
+      "Çocuk Gelişimi ve Eğitimi"
+    ],
+    "ornekKadrolar": [
+      "Çocuk Gelişimcisi",
+      "Yurt Yönetim Personeli",
+      "Sosyal Hizmet Destek Personeli"
+    ],
+    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı ile belediye kreşlerinde sıkça istenir.",
+    "sss": [
+      {
+        "soru": "3095 mezunları KPSS ile nerelere atanabilir?",
+        "cevap": "Aile ve Sosyal Hizmetler Bakanlığı, Gençlik ve Spor Bakanlığı ve belediyelere atanabilirler."
+      }
+    ]
   },
   {
     "kod": "3125",
     "baslik": "Grafik Tasarımı Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Grafik Tasarımı veya Grafik önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Grafik Tasarımı", "Grafik"],
-    "ornekKadrolar": ["Tekniker (Grafik)", "Büro Personeli"],
+    "bolumler": [
+      "Grafik Tasarımı",
+      "Grafik"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (Grafik)",
+      "Büro Personeli"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "3125 kadroları hangi kurumlarda açılır?", "cevap": "Belediyeler, üniversiteler ve bakanlıkların basın-yayın birimlerinde açılır." }]
+    "sss": [
+      {
+        "soru": "3125 kadroları hangi kurumlarda açılır?",
+        "cevap": "Belediyeler, üniversiteler ve bakanlıkların basın-yayın birimlerinde açılır."
+      }
+    ]
   },
   {
     "kod": "3149",
     "baslik": "Çağrı Merkezi Hizmetleri Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Çağrı Merkezi Hizmetleri önlisans programından mezun olanları kapsar.",
-    "bolumler": ["Çağrı Merkezi Hizmetleri"],
-    "ornekKadrolar": ["Büro Personeli", "112 Acil Çağrı Personeli", "Memur"],
+    "bolumler": [
+      "Çağrı Merkezi Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "112 Acil Çağrı Personeli",
+      "Memur"
+    ],
     "muafiyetNotu": "112 Acil Çağrı Merkezleri alımlarında sıkça istenir.",
-    "sss": [{ "soru": "AÖF Çağrı Merkezi Hizmetleri 3149'a başvurabilir mi?", "cevap": "Evet, AÖF mezunları da başvurabilir." }]
+    "sss": [
+      {
+        "soru": "AÖF Çağrı Merkezi Hizmetleri 3149'a başvurabilir mi?",
+        "cevap": "Evet, AÖF mezunları da başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3163",
+    "baslik": "Halkla İlişkiler ve Tanıtım Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Halkla İlişkiler, Halkla İlişkiler ve Tanıtım veya İletişim önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Halkla İlişkiler",
+      "Halkla İlişkiler ve Tanıtım",
+      "Halkla İlişkiler ve Reklamcılık"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "Memur",
+      "VHKİ",
+      "Basın ve Halkla İlişkiler Memuru"
+    ],
+    "muafiyetNotu": "Örgün/AÖF programlarında bilgisayar dersi alanlar transkript ile 6225 muafiyeti alabilir.",
+    "sss": [
+      {
+        "soru": "3163 kodu belediyelerde sık açılıyor mu?",
+        "cevap": "Evet, özellikle büyükşehir ve ilçe belediyelerinin basın-yayın ve memur alımlarında sıkça yer alır."
+      }
+    ]
+  },
+  {
+    "kod": "3173",
+    "baslik": "Muhasebe ve Vergi Uygulamaları Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Muhasebe ve Vergi Uygulamaları",
+      "Muhasebe",
+      "Bilgisayar Destekli Muhasebe",
+      "İşletme-Muhasebe"
+    ],
+    "ornekKadrolar": [
+      "Muhasebeci",
+      "Veznedar",
+      "Memur",
+      "VHKİ",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Bilgisayarlı muhasebe veya temel bilgi teknolojileri dersi görenler 6225 sertifikasından muaftır.",
+    "sss": [
+      {
+        "soru": "3173 mezunları 6225 sertifikası almak zorunda mı?",
+        "cevap": "Transkriptinde bilgisayar veya bilgisayarlı muhasebe dersi bulunan 3173 mezunları 6225'ten muaftır."
+      },
+      {
+        "soru": "3173 için en çok alım yapan kurumlar hangileri?",
+        "cevap": "SGK, Gelir İdaresi Başkanlığı, üniversiteler ve belediyeler sık alım yapar."
+      }
+    ]
+  },
+  {
+    "kod": "3175",
+    "baslik": "İnsan Kaynakları Yönetimi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İnsan Kaynakları Yönetimi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "İnsan Kaynakları Yönetimi"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "Memur"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3175 nitelik kodu ne anlama gelir?",
+        "cevap": "İnsan Kaynakları Yönetimi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3175 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde İnsan Kaynakları Yönetimi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3179",
+    "baslik": "Büro Yönetimi ve Yönetici Asistanlığı Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Büro Yönetimi, Büro Yönetimi ve Yönetici Asistanlığı veya Sekreterlik önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Büro Yönetimi ve Yönetici Asistanlığı",
+      "Büro Yönetimi ve Sekreterlik",
+      "Yönetici Asistanlığı"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "VHKİ",
+      "Memur",
+      "Sekreter"
+    ],
+    "muafiyetNotu": "Büro Yönetimi mezunları müfredatta bilgisayar ve klavye dersleri olduğu için 6225 sertifikasından muaf tutulur.",
+    "sss": [
+      {
+        "soru": "3179 kodu ile hangi kadrolara başvurulur?",
+        "cevap": "Bakanlıklar, üniversiteler ve SGK/İŞKUR gibi kurumların büro personeli ve VHKİ kadrolarına başvurulur."
+      }
+    ]
+  },
+  {
+    "kod": "3181",
+    "baslik": "Dış Ticaret Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Dış Ticaret veya Dış Ticaret ve Avrupa Birliği önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Dış Ticaret"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3181 nitelik kodu ne anlama gelir?",
+        "cevap": "Dış Ticaret veya Dış Ticaret ve Avrupa Birliği önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3181 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Dış Ticaret şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3183",
+    "baslik": "İşletme Yönetimi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "İşletme, İşletme Yönetimi veya İşletmecilik önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "İşletme Yönetimi",
+      "İşletmecilik",
+      "Sevk ve İdare"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Büro Personeli",
+      "VHKİ",
+      "Ambar Memuru"
+    ],
+    "muafiyetNotu": "Transkriptte bilgisayar dersi varsa 6225 muafiyeti geçerlidir.",
+    "sss": [
+      {
+        "soru": "AÖF İşletme Yönetimi mezunları 3183 koduna başvurabilir mi?",
+        "cevap": "Evet, YÖK tarafından denk kabul edilen AÖF İşletme Yönetimi mezunları başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3185",
+    "baslik": "Emlak Yönetimi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Emlak Yönetimi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Emlak Yönetimi"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3185 nitelik kodu ne anlama gelir?",
+        "cevap": "Emlak Yönetimi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3185 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Emlak Yönetimi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3189",
+    "baslik": "Bankacılık ve Sigortacılık Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Bankacılık, Sigortacılık veya Bankacılık ve Sigortacılık önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Bankacılık ve Sigortacılık",
+      "Bankacılık",
+      "Sigortacılık",
+      "Finans"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Veznedar",
+      "Büro Personeli",
+      "Mali Hizmetler Personeli"
+    ],
+    "muafiyetNotu": "Transkriptte bilgisayar dersi bulunması halinde 6225 muafiyeti uygulanabilir.",
+    "sss": [
+      {
+        "soru": "3189 mezunları SGK alımlarına başvurabilir mi?",
+        "cevap": "Evet, SGK ve Ziraat/Halkbank iştirakleri ile KİT'lerin memur alımlarında 3189 sıkça yer alır."
+      }
+    ]
   },
   {
     "kod": "3215",
     "baslik": "Gıda Teknolojisi Önlisans Mezunları",
     "duzey": "Önlisans",
     "aciklama": "Gıda Teknolojisi veya Gıda Kalite Kontrolü önlisans programlarından mezun olanları kapsar.",
-    "bolumler": ["Gıda Teknolojisi", "Gıda Kalite Kontrolü ve Analizi"],
-    "ornekKadrolar": ["Tekniker (Gıda)", "Laborant"],
+    "bolumler": [
+      "Gıda Teknolojisi",
+      "Gıda Kalite Kontrolü ve Analizi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (Gıda)",
+      "Laborant"
+    ],
     "muafiyetNotu": "Tarım ve Orman Bakanlığı ile belediyelerde sıkça yer alır.",
-    "sss": [{ "soru": "3215 için hangi puan türü geçerlidir?", "cevap": "KPSS P93 puanı geçerlidir." }]
+    "sss": [
+      {
+        "soru": "3215 için hangi puan türü geçerlidir?",
+        "cevap": "KPSS P93 puanı geçerlidir."
+      }
+    ]
   },
   {
-    "kod": "4435",
-    "baslik": "Uluslararası İlişkiler Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Uluslararası İlişkiler veya Siyaset Bilimi ve Uluslararası İlişkiler lisans mezunlarını kapsar.",
-    "bolumler": ["Uluslararası İlişkiler", "Siyaset Bilimi ve Uluslararası İlişkiler"],
-    "ornekKadrolar": ["Memur", "Uzman Yardımcısı", "VHKİ"],
+    "kod": "3223",
+    "baslik": "İklimlendirme ve Soğutma Teknolojisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İklimlendirme ve Soğutma Teknolojisi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "İklimlendirme ve Soğutma Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3223 nitelik kodu ne anlama gelir?",
+        "cevap": "İklimlendirme ve Soğutma Teknolojisi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3223 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde İklimlendirme ve Soğutma Teknolojisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3225",
+    "baslik": "Harita ve Kadastro Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Harita ve Kadastro, Harita Teknikerliği veya Tapu ve Kadastro önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Harita ve Kadastro",
+      "Tapu ve Kadastro",
+      "Harita Teknikerliği"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (Harita)",
+      "Tapu Kadastro Teknikeri"
+    ],
+    "muafiyetNotu": "Tapu ve Kadastro Genel Müdürlüğü (TKGM) ve belediyelerin imar birimlerinde yoğun alım yapılır.",
+    "sss": [
+      {
+        "soru": "3225 için taban puanlar nasıldır?",
+        "cevap": "TKGM alımlarında genellikle 76-82 KPSS P93 puan aralığında yerleşme olur."
+      }
+    ]
+  },
+  {
+    "kod": "3231",
+    "baslik": "İnşaat Teknolojisi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "İnşaat Teknolojisi veya İnşaat Teknikerliği önlisans programlarından mezun olan adayları kapsar.",
+    "bolumler": [
+      "İnşaat Teknolojisi",
+      "İnşaat",
+      "Yapı Denetimi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (İnşaat)",
+      "Kontrol Teknikeri"
+    ],
+    "muafiyetNotu": "Karayolları, DSİ, Çevre Şehircilik ve belediyelerde sıkça istenir.",
+    "sss": [
+      {
+        "soru": "3231 ile hangi kurumlara atanılabilir?",
+        "cevap": "Belediyeler, DSİ, Karayolları Genel Müdürlüğü ve üniversitelerin yapı işleri dairelerine atanılabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3246",
+    "baslik": "Bilgisayar Programcılığı / Bilgisayar Teknolojisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Bilgisayar Programcılığı, Bilgisayar Teknolojisi veya İnternet ve Ağ Teknolojileri önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Bilgisayar Teknolojisi",
+      "Web Tasarımı ve Kodlama"
+    ],
+    "ornekKadrolar": [
+      "Bilgisayar İşletmeni",
+      "Tekniker (Bilgisayar)",
+      "Programcı Yardımcısı",
+      "VHKİ"
+    ],
+    "muafiyetNotu": "Bilgisayar bölümü mezunları 6225 bilgisayar sertifikasından tamamen muaftır.",
+    "sss": [
+      {
+        "soru": "3246 ile 3249 arasındaki fark nedir?",
+        "cevap": "3246 doğrudan Bilgisayar Programcılığı/Teknolojisi odaklıdır; 3249 ise daha geniş bir bilişim/programcılık grubunu veya eşdeğer kodları ifade eder. İlan metnindeki her iki kod da kontrol edilmelidir."
+      },
+      {
+        "soru": "3246 mezunları 6225 sertifikası ister mi?",
+        "cevap": "Hayır, bilgisayar bölümü mezunu oldukları için 6225 şartından muaftırlar."
+      }
+    ]
+  },
+  {
+    "kod": "3249",
+    "baslik": "Bilgisayar Programcılığı, İnternet ve Ağ Teknolojileri Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Bilgisayar Programcılığı, Bilgisayar Operatörlüğü, Bilgi Yönetimi ve İnternet-Ağ Teknolojileri önlisans mezunlarının en sık başvurduğu kodlardandır.",
+    "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Bilgisayar Operatörlüğü",
+      "Bilgi Yönetimi",
+      "İnternet ve Ağ Teknolojileri"
+    ],
+    "ornekKadrolar": [
+      "Bilgisayar İşletmeni",
+      "Veri Hazırlama ve Kontrol İşletmeni (VHKİ)",
+      "Tekniker",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "3249 kapsamındaki bölüm mezunları 6225 Bilgisayar İşletmenliği sertifikasından otomatik muaf sayılır.",
+    "sss": [
+      {
+        "soru": "3249 nitelik kodu hangi bölümleri kapsar?",
+        "cevap": "Bilgisayar Programcılığı, Bilgisayar Operatörlüğü, Bilgi Yönetimi ve ilgili bilişim önlisans programlarını kapsar."
+      },
+      {
+        "soru": "3249 ile hem tekniker hem VHKİ kadrolarına başvurulabilir mi?",
+        "cevap": "Evet, ilanda 3249 kodu yer aldığı sürece her iki kadro türüne de başvurulabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3281",
+    "baslik": "Otomotiv Teknolojisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Otomotiv Teknolojisi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Otomotiv Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3281 nitelik kodu ne anlama gelir?",
+        "cevap": "Otomotiv Teknolojisi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3281 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Otomotiv Teknolojisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3290",
+    "baslik": "Elektrik / Elektronik Teknolojisi Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Elektrik, Elektrik Enerjisi Üretim-İletim veya Elektronik Teknolojisi önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Elektrik",
+      "Elektrik Enerjisi Üretim, İletim ve Dağıtımı",
+      "Elektronik Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (Elektrik)",
+      "Bakım Onarım Teknikeri"
+    ],
+    "muafiyetNotu": "TEİAŞ, EÜAŞ, TCDD ve belediyelerde en çok aranan teknik kodlardan biridir.",
+    "sss": [
+      {
+        "soru": "3290 mezunları KİT'lere başvurabilir mi?",
+        "cevap": "Evet, TEİAŞ, TCDD ve EÜAŞ gibi KİT kurumları 3290 ile yüksek sayıda alım yapar."
+      }
+    ]
+  },
+  {
+    "kod": "3293",
+    "baslik": "Elektronik Haberleşme Teknolojisi Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "Elektronik Haberleşme Teknolojisi önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "Elektronik Haberleşme Teknolojisi"
+    ],
+    "ornekKadrolar": [
+      "Tekniker"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3293 nitelik kodu ne anlama gelir?",
+        "cevap": "Elektronik Haberleşme Teknolojisi önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3293 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde Elektronik Haberleşme Teknolojisi şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3315",
+    "baslik": "İş Sağlığı ve Güvenliği Önlisans",
+    "duzey": "Önlisans",
+    "aciklama": "İş Sağlığı ve Güvenliği önlisans mezunlarını kapsar.",
+    "bolumler": [
+      "İş Sağlığı ve Güvenliği"
+    ],
+    "ornekKadrolar": [
+      "Tekniker",
+      "İSG Uzman Yardımcısı"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "3315 nitelik kodu ne anlama gelir?",
+        "cevap": "İş Sağlığı ve Güvenliği önlisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 3315 koduna başvurabilir?",
+        "cevap": "Önlisans düzeyinde İş Sağlığı ve Güvenliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "3319",
+    "baslik": "Makine / Mekatronik Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Makine, Makine Resim ve Konstrüksiyon veya Mekatronik önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Makine",
+      "Makine Resim ve Konstrüksiyon",
+      "Mekatronik"
+    ],
+    "ornekKadrolar": [
+      "Tekniker (Makine)",
+      "Atölye Teknikeri"
+    ],
     "muafiyetNotu": "Özel muafiyet yoktur.",
-    "sss": [{ "soru": "4435 mezunları 4001 kadrolarına başvurabilir mi?", "cevap": "Evet, başvurabilirler." }]
+    "sss": [
+      {
+        "soru": "3319 kodunda hangi kurumlar alım yapar?",
+        "cevap": "TCDD, MKE, DHMİ ve üniversiteler 3319 koduyla tekniker alımı yapmaktadır."
+      }
+    ]
   },
   {
-    "kod": "4453",
-    "baslik": "Muhasebe ve Finans Yönetimi Lisans Mezunları",
-    "duzey": "Lisans",
-    "aciklama": "Muhasebe, Muhasebe ve Finans Yönetimi veya Muhasebe ve Denetim lisans mezunlarını kapsar.",
-    "bolumler": ["Muhasebe ve Finans Yönetimi", "Muhasebe ve Denetim"],
-    "ornekKadrolar": ["Muhasebeci", "Mali Hizmetler Uzman Yardımcısı", "Memur"],
-    "muafiyetNotu": "Bilgisayarlı muhasebe dersi varsa 6225 muafiyeti uygulanabilir.",
-    "sss": [{ "soru": "4453 için hangi puan türü kullanılır?", "cevap": "B grubunda KPSS P3 kullanılır." }]
+    "kod": "3366",
+    "baslik": "Özel Güvenlik ve Koruma Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Özel Güvenlik ve Koruma veya Savunma ve Güvenlik önlisans programlarından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Özel Güvenlik ve Koruma",
+      "Savunma ve Güvenlik"
+    ],
+    "ornekKadrolar": [
+      "Koruma ve Güvenlik Görevlisi",
+      "İnfaz ve Koruma Memuru"
+    ],
+    "muafiyetNotu": "5188 sayılı Kanun gereği geçerli özel güvenlik kimlik kartına (silahlı/silahsız) sahip olmak ayrıca aranabilir.",
+    "sss": [
+      {
+        "soru": "3366 mezunları silahlı güvenlik kimliği almak zorunda mı?",
+        "cevap": "İlanda silahlı veya silahsız özel güvenlik kimlik kartı şartı ayrıca belirtilmişse evet, kartın geçerli olması gerekir."
+      }
+    ]
   },
   {
-    "kod": "4177",
-    "baslik": "Sosyal Hizmet Lisans Mezunları",
+    "kod": "3389",
+    "baslik": "Sivil Savunma ve İtfaiyecilik Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Sivil Savunma ve İtfaiyecilik önlisans programından mezun olan adaylar için aranan nitelik kodudur.",
+    "bolumler": [
+      "Sivil Savunma ve İtfaiyecilik",
+      "İtfaiyecilik ve Yangın Güvenliği"
+    ],
+    "ornekKadrolar": [
+      "İtfaiye Eri",
+      "ARFF Memuru (DHMİ)",
+      "Arama Kurtarma Teknikeri"
+    ],
+    "muafiyetNotu": "Belediye itfaiye eri alımlarında boy/kilo ve sürücü belgesi şartları da aranır.",
+    "sss": [
+      {
+        "soru": "3389 ile DHMİ ARFF memuru olunabilir mi?",
+        "cevap": "Evet, DHMİ ARFF memuru alımlarında 3389 nitelik kodu en temel şartlardan biridir."
+      }
+    ]
+  },
+  {
+    "kod": "3393",
+    "baslik": "Lojistik Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Lojistik veya Lojistik Yönetimi önlisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Lojistik",
+      "Lojistik Yönetimi"
+    ],
+    "ornekKadrolar": [
+      "Ambar Memuru",
+      "Memur",
+      "Satınalma ve Lojistik Personeli"
+    ],
+    "muafiyetNotu": "TCDD, PTT ve KİT'lerde ambar/depo memurluğu için istenir.",
+    "sss": [
+      {
+        "soru": "3393 mezunları hangi kurumlara başvurabilir?",
+        "cevap": "TCDD, DHMİ, PTT ve üniversitelerin idari memur kadrolarına başvurabilirler."
+      }
+    ]
+  },
+  {
+    "kod": "3401",
+    "baslik": "Sosyal Hizmetler Önlisans Mezunları",
+    "duzey": "Önlisans",
+    "aciklama": "Sosyal Hizmetler önlisans programından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Sosyal Hizmetler"
+    ],
+    "ornekKadrolar": [
+      "Sosyal Hizmet Destek Personeli",
+      "Yurt Yönetim Personeli",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı alımlarında sıkça yer alır.",
+    "sss": [
+      {
+        "soru": "AÖF Sosyal Hizmetler mezunları 3401'e başvurabilir mi?",
+        "cevap": "Evet, AÖF Sosyal Hizmetler önlisans mezunları 3401 koduna başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4001",
+    "baslik": "Herhangi Bir Lisans Programından Mezun Olmak",
     "duzey": "Lisans",
-    "aciklama": "Sosyal Hizmet veya Sosyal Hizmetler 4 yıllık lisans programından mezun olanları kapsar.",
-    "bolumler": ["Sosyal Hizmet", "Sosyal Hizmetler"],
-    "ornekKadrolar": ["Sosyal Çalışmacı", "ASDEP Personeli"],
-    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı'nda en çok aranan lisans kodudur.",
-    "sss": [{ "soru": "4177 ile 3401 arasındaki fark nedir?", "cevap": "3401 önlisans (2 yıllık), 4177 ise lisans (4 yıllık) Sosyal Hizmet kodudur." }]
+    "aciklama": "4 yıllık herhangi bir lisans (fakülte/yüksekokul) programından mezun olan tüm adayların başvurabildiği genel lisans nitelik kodudur.",
+    "bolumler": [
+      "Tüm 4 Yıllık Lisans Programları"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "VHKİ",
+      "Büro Personeli",
+      "Bilgisayar İşletmeni",
+      "İcra Memuru",
+      "Yurt Yönetim Memuru"
+    ],
+    "muafiyetNotu": "Bölüm şartı yoktur; ancak 6225 bilgisayar sertifikası veya YDS şartı eklenebilir.",
+    "sss": [
+      {
+        "soru": "4001 nitelik koduna mühendislik veya fen-edebiyat mezunları başvurabilir mi?",
+        "cevap": "Evet, bölüm ayrımı olmaksızın tüm 4 yıllık lisans mezunları başvurabilir."
+      },
+      {
+        "soru": "4001 için hangi KPSS puanı kullanılır?",
+        "cevap": "Lisans düzeyi B grubu alımlarda KPSS P3 puan türü kullanılır."
+      }
+    ]
+  },
+  {
+    "kod": "4131",
+    "baslik": "Sosyoloji Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Sosyoloji 4 yıllık lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Sosyoloji"
+    ],
+    "ornekKadrolar": [
+      "Sosyolog",
+      "ASDEP Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4131 nitelik kodu ne anlama gelir?",
+        "cevap": "Sosyoloji 4 yıllık lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4131 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Sosyoloji şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4139",
+    "baslik": "Rehberlik ve Psikolojik Danışmanlık Lisans",
+    "duzey": "Lisans",
+    "aciklama": "PDR 4 yıllık lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Rehberlik ve Psikolojik Danışmanlık"
+    ],
+    "ornekKadrolar": [
+      "Psikolojik Danışman",
+      "ASDEP Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4139 nitelik kodu ne anlama gelir?",
+        "cevap": "PDR 4 yıllık lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4139 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Rehberlik ve Psikolojik Danışmanlık şartını taşıyan adaylar başvurabilir."
+      }
+    ]
   },
   {
     "kod": "4145",
     "baslik": "Psikoloji Lisans Mezunları",
     "duzey": "Lisans",
     "aciklama": "Psikoloji 4 yıllık lisans programından mezun olan adayları kapsar.",
-    "bolumler": ["Psikoloji"],
-    "ornekKadrolar": ["Psikolog"],
+    "bolumler": [
+      "Psikoloji"
+    ],
+    "ornekKadrolar": [
+      "Psikolog"
+    ],
     "muafiyetNotu": "Sağlık Bakanlığı, Adalet Bakanlığı ve Aile Bakanlığı'nda sık açılır.",
-    "sss": [{ "soru": "4145 ile psikolog kadrosuna KPSS P3 ile mi başvurulur?", "cevap": "Evet, KPSS P3 puanı esas alınır." }]
+    "sss": [
+      {
+        "soru": "4145 ile psikolog kadrosuna KPSS P3 ile mi başvurulur?",
+        "cevap": "Evet, KPSS P3 puanı esas alınır."
+      }
+    ]
+  },
+  {
+    "kod": "4155",
+    "baslik": "Fizyoterapi ve Rehabilitasyon Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Fizyoterapi ve Rehabilitasyon lisans mezunlarını kapsar.",
+    "bolumler": [
+      "Fizyoterapi ve Rehabilitasyon"
+    ],
+    "ornekKadrolar": [
+      "Fizyoterapist"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4155 nitelik kodu ne anlama gelir?",
+        "cevap": "Fizyoterapi ve Rehabilitasyon lisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 4155 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Fizyoterapi ve Rehabilitasyon şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4161",
+    "baslik": "Beslenme ve Diyetetik Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Beslenme ve Diyetetik 4 yıllık lisans mezunlarını kapsar.",
+    "bolumler": [
+      "Beslenme ve Diyetetik"
+    ],
+    "ornekKadrolar": [
+      "Diyetisyen"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4161 nitelik kodu ne anlama gelir?",
+        "cevap": "Beslenme ve Diyetetik 4 yıllık lisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 4161 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Beslenme ve Diyetetik şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4167",
+    "baslik": "Ebelik Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Ebelik 4 yıllık lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Ebelik"
+    ],
+    "ornekKadrolar": [
+      "Ebe"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4167 nitelik kodu ne anlama gelir?",
+        "cevap": "Ebelik 4 yıllık lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4167 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Ebelik şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4177",
+    "baslik": "Sosyal Hizmet Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Sosyal Hizmet veya Sosyal Hizmetler 4 yıllık lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Sosyal Hizmet",
+      "Sosyal Hizmetler"
+    ],
+    "ornekKadrolar": [
+      "Sosyal Çalışmacı",
+      "ASDEP Personeli"
+    ],
+    "muafiyetNotu": "Aile ve Sosyal Hizmetler Bakanlığı'nda en çok aranan lisans kodudur.",
+    "sss": [
+      {
+        "soru": "4177 ile 3401 arasındaki fark nedir?",
+        "cevap": "3401 önlisans (2 yıllık), 4177 ise lisans (4 yıllık) Sosyal Hizmet kodudur."
+      }
+    ]
+  },
+  {
+    "kod": "4419",
+    "baslik": "Hukuk Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Hukuk fakültelerinden mezun olan adaylar için aranan nitelik kodudur.",
+    "bolumler": [
+      "Hukuk"
+    ],
+    "ornekKadrolar": [
+      "Avukat",
+      "Hukuk Müşaviri",
+      "Uzman Yardımcısı"
+    ],
+    "muafiyetNotu": "Avukat kadroları için ayrıca 7205 (Avukatlık Ruhsatı) şartı aranır.",
+    "sss": [
+      {
+        "soru": "4419 ile avukatlık kadrosuna başvuruda staj bitmiş olmalı mı?",
+        "cevap": "Evet, avukatlık ruhsatına sahip olmak başvuru tarihine kadar tamamlanmış olmalıdır."
+      }
+    ]
+  },
+  {
+    "kod": "4421",
+    "baslik": "Ekonomi / İktisat Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "İktisat, Ekonomi veya Ekonomi ve Finans lisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "İktisat",
+      "Ekonomi",
+      "Ekonomi ve Finans",
+      "Çalışma Ekonomisi"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "VHKİ",
+      "Uzman Yardımcısı",
+      "Müfettiş Yardımcısı",
+      "Mali Hizmetler Uzmanı"
+    ],
+    "muafiyetNotu": "İİBF/SBF mezunları arasında en sık açılan kadro kodlarından biridir.",
+    "sss": [
+      {
+        "soru": "4421 ile hangi kurumlara başvurulabilir?",
+        "cevap": "SGK, Maliye, Ticaret Bakanlığı, belediyeler ve KİT'lere başvurulabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4429",
+    "baslik": "Çalışma Ekonomisi ve Endüstri İlişkileri Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Çalışma Ekonomisi ve Endüstri İlişkileri lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Çalışma Ekonomisi ve Endüstri İlişkileri"
+    ],
+    "ornekKadrolar": [
+      "İŞKUR İş ve Meslek Danışmanı",
+      "SGK Denetmen Yardımcısı",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Çalışma ve Sosyal Güvenlik Bakanlığı, SGK ve İŞKUR alımlarında öncelikli kodlardandır.",
+    "sss": [
+      {
+        "soru": "4429 mezunları İŞKUR alımlarına başvurabilir mi?",
+        "cevap": "Evet, İŞKUR ve SGK alımlarında 4429 sıkça istenir."
+      }
+    ]
+  },
+  {
+    "kod": "4431",
+    "baslik": "İşletme Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "İşletme, İşletmecilik veya İşletme Mühendisliği lisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "İşletme",
+      "İşletmecilik",
+      "İşletme Yönetimi (Lisans)"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "VHKİ",
+      "Büro Personeli",
+      "Satınalma Memuru",
+      "Muhasebe Memuru"
+    ],
+    "muafiyetNotu": "İİBF alımlarında 4421 ve 4459 ile birlikte en yaygın kullanılan koddur.",
+    "sss": [
+      {
+        "soru": "AÖF İşletme mezunları 4431 koduna başvurabilir mi?",
+        "cevap": "Evet, 4 yıllık AÖF İşletme mezunları 4431 koduna başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4435",
+    "baslik": "Uluslararası İlişkiler Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Uluslararası İlişkiler veya Siyaset Bilimi ve Uluslararası İlişkiler lisans mezunlarını kapsar.",
+    "bolumler": [
+      "Uluslararası İlişkiler",
+      "Siyaset Bilimi ve Uluslararası İlişkiler"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Uzman Yardımcısı",
+      "VHKİ"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "4435 mezunları 4001 kadrolarına başvurabilir mi?",
+        "cevap": "Evet, başvurabilirler."
+      }
+    ]
+  },
+  {
+    "kod": "4453",
+    "baslik": "Muhasebe ve Finans Yönetimi Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Muhasebe, Muhasebe ve Finans Yönetimi veya Muhasebe ve Denetim lisans mezunlarını kapsar.",
+    "bolumler": [
+      "Muhasebe ve Finans Yönetimi",
+      "Muhasebe ve Denetim"
+    ],
+    "ornekKadrolar": [
+      "Muhasebeci",
+      "Mali Hizmetler Uzman Yardımcısı",
+      "Memur"
+    ],
+    "muafiyetNotu": "Bilgisayarlı muhasebe dersi varsa 6225 muafiyeti uygulanabilir.",
+    "sss": [
+      {
+        "soru": "4453 için hangi puan türü kullanılır?",
+        "cevap": "B grubunda KPSS P3 kullanılır."
+      }
+    ]
+  },
+  {
+    "kod": "4459",
+    "baslik": "Maliye Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Maliye veya Maliye-Muhasebe lisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Maliye",
+      "Kamu Maliyesi"
+    ],
+    "ornekKadrolar": [
+      "Gelir Uzman Yardımcısı",
+      "Muhasebe Memuru",
+      "Memur",
+      "VHKİ"
+    ],
+    "muafiyetNotu": "Hazine ve Maliye Bakanlığı, SGK ve belediye mali hizmetler birimlerinde sık istenir.",
+    "sss": [
+      {
+        "soru": "4459 mezunları sadece KPSS P3 ile mi atanır?",
+        "cevap": "B grubu kadrolara KPSS P3 ile, A grubu uzman yardımcılığı kadrolarına ise KPSS A puan türleriyle başvurulur."
+      }
+    ]
+  },
+  {
+    "kod": "4503",
+    "baslik": "Kamu Yönetimi / Siyaset Bilimi Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi lisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Kamu Yönetimi",
+      "Siyaset Bilimi ve Kamu Yönetimi"
+    ],
+    "ornekKadrolar": [
+      "Memur",
+      "Büro Personeli",
+      "VHKİ",
+      "Yurt Yönetim Memuru"
+    ],
+    "muafiyetNotu": "İçişleri Bakanlığı, belediyeler ve üniversitelerde sıkça istenir.",
+    "sss": [
+      {
+        "soru": "4503 mezunları 4001 kadrolarına da başvurabilir mi?",
+        "cevap": "Evet, her lisans mezunu gibi 4001 kadrolarına da başvurabilirler."
+      }
+    ]
+  },
+  {
+    "kod": "4531",
+    "baslik": "Bilgisayar Mühendisliği / Yazılım Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Bilişim Sistemleri Mühendisliği mezunlarını kapsar.",
+    "bolumler": [
+      "Bilgisayar Mühendisliği",
+      "Yazılım Mühendisliği",
+      "Bilişim Sistemleri Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Bilgisayar)",
+      "Çözümleyici",
+      "Programcı"
+    ],
+    "muafiyetNotu": "6225 bilgisayar sertifikasından tamamen muaftırlar.",
+    "sss": [
+      {
+        "soru": "4531 ile sözleşmeli bilişim personeli olunabilir mi?",
+        "cevap": "Evet, kamu kurumlarının sözleşmeli bilişim personeli ve mühendis alımlarında temel koddur."
+      }
+    ]
+  },
+  {
+    "kod": "4587",
+    "baslik": "İstatistik Lisans",
+    "duzey": "Lisans",
+    "aciklama": "İstatistik 4 yıllık lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "İstatistik"
+    ],
+    "ornekKadrolar": [
+      "İstatistikçi",
+      "Araştırmacı"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4587 nitelik kodu ne anlama gelir?",
+        "cevap": "İstatistik 4 yıllık lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4587 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde İstatistik şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4603",
+    "baslik": "Hemşirelik Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Hemşirelik veya Sağlık Memurluğu (Hemşirelik) lisans programlarından mezun olanları kapsar.",
+    "bolumler": [
+      "Hemşirelik",
+      "Hemşirelik ve Sağlık Hizmetleri"
+    ],
+    "ornekKadrolar": [
+      "Hemşire"
+    ],
+    "muafiyetNotu": "Sağlık Bakanlığı ve üniversite hastanelerinde en yüksek kontenjanlı lisans kodudur.",
+    "sss": [
+      {
+        "soru": "4603 ile atamalarda taban puan kaçtır?",
+        "cevap": "Yüksek kontenjanlı alımlarda KPSS P3 65-75 bandına kadar düşebilmektedir."
+      }
+    ]
+  },
+  {
+    "kod": "4611",
+    "baslik": "Elektrik / Elektronik Mühendisliği Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Elektrik Mühendisliği, Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği mezunlarını kapsar.",
+    "bolumler": [
+      "Elektrik Mühendisliği",
+      "Elektrik-Elektronik Mühendisliği",
+      "Elektronik ve Haberleşme Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Elektrik-Elektronik)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "4611 mezunları hangi KİT'lerde çalışabilir?",
+        "cevap": "TEİAŞ, EÜAŞ, TCDD, DHMİ ve BOTAŞ gibi kurumlarda yüksek kadro açılır."
+      }
+    ]
+  },
+  {
+    "kod": "4639",
+    "baslik": "Makine Mühendisliği Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Makine Mühendisliği lisans programından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Makine Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Makine)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "4639 için KPSS P3 taban puanları nasıldır?",
+        "cevap": "Kurum ve şehre göre değişmekle birlikte genellikle 84-91 puan aralığındadır."
+      }
+    ]
+  },
+  {
+    "kod": "4669",
+    "baslik": "İnşaat Mühendisliği Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "İnşaat Mühendisliği lisans programından mezun olan adayları kapsar.",
+    "bolumler": [
+      "İnşaat Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (İnşaat)"
+    ],
+    "muafiyetNotu": "DSİ, Karayolları, Çevre Şehircilik ve belediyelerde sık açılır.",
+    "sss": [
+      {
+        "soru": "4669 ile belediyelere nasıl başvurulur?",
+        "cevap": "Belediyelerin açıktan atama ilanları veya ÖSYM merkezi yerleştirme kılavuzu üzerinden başvurulur."
+      }
+    ]
+  },
+  {
+    "kod": "4677",
+    "baslik": "Endüstri Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Endüstri Mühendisliği lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Endüstri Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Endüstri)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4677 nitelik kodu ne anlama gelir?",
+        "cevap": "Endüstri Mühendisliği lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4677 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Endüstri Mühendisliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4685",
+    "baslik": "Çevre Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Çevre Mühendisliği lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Çevre Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Çevre)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4685 nitelik kodu ne anlama gelir?",
+        "cevap": "Çevre Mühendisliği lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4685 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Çevre Mühendisliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4703",
+    "baslik": "Gıda Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Gıda Mühendisliği lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Gıda Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Gıda)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4703 nitelik kodu ne anlama gelir?",
+        "cevap": "Gıda Mühendisliği lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4703 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Gıda Mühendisliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4729",
+    "baslik": "Harita Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Harita veya Geomatik Mühendisliği lisans mezunlarını kapsar.",
+    "bolumler": [
+      "Harita Mühendisliği",
+      "Geomatik Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Harita)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4729 nitelik kodu ne anlama gelir?",
+        "cevap": "Harita veya Geomatik Mühendisliği lisans mezunlarını kapsar."
+      },
+      {
+        "soru": "Kimler 4729 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Harita Mühendisliği, Geomatik Mühendisliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "4747",
+    "baslik": "Mimarlık Lisans Mezunları",
+    "duzey": "Lisans",
+    "aciklama": "Mimarlık lisans programından mezun olan adayları kapsar.",
+    "bolumler": [
+      "Mimarlık"
+    ],
+    "ornekKadrolar": [
+      "Mimar"
+    ],
+    "muafiyetNotu": "Belediyeler, Kültür ve Turizm Bakanlığı ve üniversitelerde sık istenir.",
+    "sss": [
+      {
+        "soru": "4747 için hangi KPSS puanı geçerlidir?",
+        "cevap": "KPSS P3 puanı geçerlidir."
+      }
+    ]
+  },
+  {
+    "kod": "4771",
+    "baslik": "Ziraat Mühendisliği Lisans",
+    "duzey": "Lisans",
+    "aciklama": "Ziraat Mühendisliği lisans programından mezun olanları kapsar.",
+    "bolumler": [
+      "Ziraat Mühendisliği"
+    ],
+    "ornekKadrolar": [
+      "Mühendis (Ziraat)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "4771 nitelik kodu ne anlama gelir?",
+        "cevap": "Ziraat Mühendisliği lisans programından mezun olanları kapsar."
+      },
+      {
+        "soru": "Kimler 4771 koduna başvurabilir?",
+        "cevap": "Lisans düzeyinde Ziraat Mühendisliği şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "6225",
+    "baslik": "M.E.B.'dan Onaylı Bilgisayar İşletmeni Sertifikası Sahibi Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "En az 160 saatlik MEB onaylı Bilgisayar İşletmenliği sertifikasına sahip olmayı veya okulda bilgisayar dersi aldığını belgelemeyi gerektiren özel şart kodudur.",
+    "bolumler": [
+      "Tüm Bölümler (Sertifika veya Transkript ile)"
+    ],
+    "ornekKadrolar": [
+      "VHKİ",
+      "Bilgisayar İşletmeni",
+      "Büro Personeli",
+      "Zabıt Katibi",
+      "Memur"
+    ],
+    "muafiyetNotu": "Örgün/AÖF lise, önlisans veya lisans öğrenimi sırasında zorunlu/seçmeli 'Bilgisayar', 'Temel Bilgi Teknolojileri' vb. dersi alıp geçtiğini transkript ile belgeleyenler 6225 sertifikasından MUAFTIR.",
+    "sss": [
+      {
+        "soru": "Üniversitede bilgisayar dersi aldım, 6225 sertifikası almam gerekir mi?",
+        "cevap": "Hayır. Transkriptinizde bilgisayar dersi (örneğin Temel Bilgi Teknolojileri) aldığınız ve geçtiğiniz görünüyorsa 6225 şartından muaf sayılırsınız."
+      },
+      {
+        "soru": "6225 sertifikası nereden alınır?",
+        "cevap": "Halk Eğitim Merkezlerinden veya MEB onaylı özel bilgisayar kurslarından e-Devlet/MEB onaylı olarak alınabilir."
+      }
+    ]
+  },
+  {
+    "kod": "6229",
+    "baslik": "Daktilo / Bilgisayar Klavye Sertifikası",
+    "duzey": "Özel Şart",
+    "aciklama": "MEB onaylı on parmak klavye veya daktilo sertifikası şartıdır.",
+    "bolumler": [
+      "Sertifikalı Tüm Adaylar"
+    ],
+    "ornekKadrolar": [
+      "Zabıt Katibi",
+      "Büro Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "6229 nitelik kodu ne anlama gelir?",
+        "cevap": "MEB onaylı on parmak klavye veya daktilo sertifikası şartıdır."
+      },
+      {
+        "soru": "Kimler 6229 koduna başvurabilir?",
+        "cevap": "Özel Şart düzeyinde Sertifikalı Tüm Adaylar şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "6297",
+    "baslik": "Aşçılık Sertifikası / Ustalık veya Kalfalık Belgesi Sahibi Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "Aşçı veya mutfak destek personeli kadrolarında MEB onaylı aşçılık sertifikası, kalfalık veya ustalık belgesi arandığını gösteren özel şart kodudur.",
+    "bolumler": [
+      "Sertifikalı Tüm Adaylar"
+    ],
+    "ornekKadrolar": [
+      "Aşçı",
+      "Destek Personeli (Aşçı)"
+    ],
+    "muafiyetNotu": "Lise veya önlisans Aşçılık / Yiyecek İçecek Hizmetleri bölümünden mezun olanlar 6297 sertifikasından muaftır.",
+    "sss": [
+      {
+        "soru": "6297 belgesi Halk Eğitim'den alınabilir mi?",
+        "cevap": "Evet, MEB onaylı Halk Eğitim Merkezlerinden alınan aşçılık kurs bitirme belgeleri geçerlidir."
+      }
+    ]
+  },
+  {
+    "kod": "6506",
+    "baslik": "En Az B Sınıfı Sürücü Belgesine Sahip Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "Başvuru tarihi itibarıyla geçerli en az B sınıfı sürücü belgesine (ehliyet) sahip olmayı gerektiren özel şart kodudur.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Şoför",
+      "Zabıta Memuru",
+      "Paramedik",
+      "Arazi Personeli"
+    ],
+    "muafiyetNotu": "Ehliyet şartında muafiyet yoktur; son başvuru tarihinden önce alınmış olması gerekir.",
+    "sss": [
+      {
+        "soru": "6506 koduna otomatik vites B ehliyet geçerli mi?",
+        "cevap": "İlanda aksi belirtilmedikçe geçerli B sınıfı sürücü belgesi kabul edilir."
+      }
+    ]
+  },
+  {
+    "kod": "6510",
+    "baslik": "En Az C Sınıfı Sürücü Belgesine Sahip Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "Kamyon ve ağır vasıta kullanacak şoför veya itfaiye eri kadroları için en az C sınıfı sürücü belgesi şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "İtfaiye Eri",
+      "Şoför (Ağır Vasıta)"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "6510 koduna D sınıfı ehliyetle başvurulabilir mi?",
+        "cevap": "'En az C sınıfı' ifadesi yer aldığında C sınıfını kapsayan üst sınıflar da kabul edilir."
+      }
+    ]
+  },
+  {
+    "kod": "6512",
+    "baslik": "En Az CE Sınıfı Sürücü Belgesi",
+    "duzey": "Özel Şart",
+    "aciklama": "Başvuru tarihi itibarıyla geçerli en az CE sınıfı sürücü belgesi şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Şoför (Ağır Vasıta / Tır)"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "6512 nitelik kodu ne anlama gelir?",
+        "cevap": "Başvuru tarihi itibarıyla geçerli en az CE sınıfı sürücü belgesi şartıdır."
+      },
+      {
+        "soru": "Kimler 6512 koduna başvurabilir?",
+        "cevap": "Özel Şart düzeyinde Tüm Bölümler şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "6514",
+    "baslik": "En Az D Sınıfı Sürücü Belgesine Sahip Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "Otobüs veya personel taşıma aracı kullanacak kadrolar için en az D sınıfı sürücü belgesi şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Şoför",
+      "Zabıta / İtfaiye Eri"
+    ],
+    "muafiyetNotu": "SRC ve Psikoteknik belgeleri ayrıca istenebilir.",
+    "sss": [
+      {
+        "soru": "6514 için yaş sınırı var mı?",
+        "cevap": "D sınıfı ehliyet mevzuatı gereği 24 yaş şartı bulunmaktadır."
+      }
+    ]
+  },
+  {
+    "kod": "7105",
+    "baslik": "YDS'den En Az D Düzeyinde (60-69 Puan) Puan Almış Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "ÖSYM tarafından yapılan YDS veya e-YDS'den son 5 yıl içinde en az D düzeyinde (60 ve üzeri) puan almış olmayı gerektirir.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Mütercim",
+      "Uzman Yardımcısı",
+      "Büro Personeli (Yabancı Dil)"
+    ],
+    "muafiyetNotu": "YÖK/ÖSYM tarafından eşdeğerliği kabul edilen TOEFL vb. sınav sonuçları da geçerlidir.",
+    "sss": [
+      {
+        "soru": "YÖKDİL puanı 7105 yerine geçer mi?",
+        "cevap": "İlan metninde açıkça YÖKDİL kabul edildiği yazmıyorsa merkezi atamalarda sadece YDS/e-YDS ve eşdeğerleri kabul edilir."
+      }
+    ]
+  },
+  {
+    "kod": "7111",
+    "baslik": "YDS'den En Az C Düzeyinde (70-79 Puan) Puan Almış Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "YDS veya e-YDS sınavından en az 70 puan (C düzeyi) almış olmayı gerektiren özel şart kodudur.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Dış İlişkiler Uzmanı",
+      "Mühendis",
+      "Çözümleyici"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "7111 puanının geçerlilik süresi kaç yıldır?",
+        "cevap": "Merkezi yerleştirmelerde YDS puanı genellikle 5 yıl geçerlidir."
+      }
+    ]
   },
   {
     "kod": "7205",
     "baslik": "Avukatlık Ruhsatnamesine Sahip Olmak",
     "duzey": "Özel Şart",
     "aciklama": "Başvuru tarihi itibarıyla barodan alınmış geçerli Avukatlık Ruhsatnamesine sahip olmayı gerektiren özel şart kodudur.",
-    "bolumler": ["Hukuk"],
-    "ornekKadrolar": ["Avukat"],
+    "bolumler": [
+      "Hukuk"
+    ],
+    "ornekKadrolar": [
+      "Avukat"
+    ],
     "muafiyetNotu": "Avukatlık stajının tamamlanmış ve ruhsatın düzenlenmiş olması gerekir.",
-    "sss": [{ "soru": "Stajım bitmek üzere, 7205'e başvurabilir miyim?", "cevap": "Son başvuru tarihi itibarıyla ruhsata sahip değilseniz başvuru geçersiz sayılır." }]
+    "sss": [
+      {
+        "soru": "Stajım bitmek üzere, 7205'e başvurabilir miyim?",
+        "cevap": "Son başvuru tarihi itibarıyla ruhsata sahip değilseniz başvuru geçersiz sayılır."
+      }
+    ]
+  },
+  {
+    "kod": "7225",
+    "baslik": "Güvenlik Tahkikatının Olumlu Sonuçlanması",
+    "duzey": "Özel Şart",
+    "aciklama": "Atama öncesinde yapılacak arşiv araştırması ve güvenlik soruşturmasının olumlu sonuçlanması şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Zabıt Katibi",
+      "İnfaz Koruma Memuru",
+      "Polis / Askeri Sivil Memur",
+      "Bakanlık Kadroları"
+    ],
+    "muafiyetNotu": "Adayın başvuru sırasında ekstra belge sunmasına gerek yoktur; kurum tarafından yürütülür.",
+    "sss": [
+      {
+        "soru": "7225 kodu başvuru yapmaya engel midir?",
+        "cevap": "Hayır, herkes başvurabilir; ancak yerleştirme sonrası atama aşamasında güvenlik soruşturması yapılır."
+      }
+    ]
+  },
+  {
+    "kod": "7257",
+    "baslik": "Seyahate ve Arazide Çalışmaya Elverişli Olmak",
+    "duzey": "Özel Şart",
+    "aciklama": "Görevin niteliği gereği şehir içi/şehir dışı seyahat etmeye ve arazi koşullarında çalışmaya engel sağlık durumunun bulunmamasını ifade eder.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Tekniker",
+      "Mühendis",
+      "Denetmen",
+      "TCDD Personeli",
+      "Destek Personeli"
+    ],
+    "muafiyetNotu": "Genellikle sağlık kurulu raporu veya beyan ile belgelenir.",
+    "sss": [
+      {
+        "soru": "7257 nitelik kodu ne anlama gelir?",
+        "cevap": "Adayın seyahat etmeye ve arazi şartlarında görev yapmaya elverişli olması gerektiğini belirtir."
+      },
+      {
+        "soru": "7257 için özel bir sertifika gerekir mi?",
+        "cevap": "Hayır, sertifika gerekmez; atama aşamasında sağlık raporu istenebilir."
+      }
+    ]
+  },
+  {
+    "kod": "7259",
+    "baslik": "Yüksekte ve Kapalı Alanda Çalışmaya Elverişli",
+    "duzey": "Özel Şart",
+    "aciklama": "Görevin niteliği gereği yüksekte veya kapalı alanda çalışmaya engel olmaması şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Tekniker",
+      "İtfaiye Eri",
+      "Teknisyen"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "7259 nitelik kodu ne anlama gelir?",
+        "cevap": "Görevin niteliği gereği yüksekte veya kapalı alanda çalışmaya engel olmaması şartıdır."
+      },
+      {
+        "soru": "Kimler 7259 koduna başvurabilir?",
+        "cevap": "Özel Şart düzeyinde Tüm Bölümler şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "7300",
+    "baslik": "Vardiyalı Sistemde Çalışmaya Engel Durumu Bulunmamak",
+    "duzey": "Özel Şart",
+    "aciklama": "7/24 esasına göre çalışan hastaneler, havalimanları, yurtlar ve güvenlik birimlerinde vardiyalı çalışabilme şartıdır.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Hemşire",
+      "Güvenlik Görevlisi",
+      "Yurt Yönetim Memuru",
+      "ARFF Memuru"
+    ],
+    "muafiyetNotu": "Özel muafiyet yoktur.",
+    "sss": [
+      {
+        "soru": "7300 kodu hangi kurumlarda görülür?",
+        "cevap": "Gençlik ve Spor Bakanlığı yurtları, hastaneler, DHMİ ve TCDD alımlarında sıkça görülür."
+      }
+    ]
+  },
+  {
+    "kod": "7322",
+    "baslik": "İlan Edilen İlde İkamet Şartı",
+    "duzey": "Özel Şart",
+    "aciklama": "Bazı yerel/sözleşmeli alımlarda belirtilen ilde ikamet etme şartını ifade eder.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "Büro Personeli",
+      "Destek Personeli"
+    ],
+    "muafiyetNotu": "Özel muafiyet bilgisi için başvuru kılavuzunu ve ilan metnini kontrol ediniz.",
+    "sss": [
+      {
+        "soru": "7322 nitelik kodu ne anlama gelir?",
+        "cevap": "Bazı yerel/sözleşmeli alımlarda belirtilen ilde ikamet etme şartını ifade eder."
+      },
+      {
+        "soru": "Kimler 7322 koduna başvurabilir?",
+        "cevap": "Özel Şart düzeyinde Tüm Bölümler şartını taşıyan adaylar başvurabilir."
+      }
+    ]
+  },
+  {
+    "kod": "7361",
+    "baslik": "İlgili Kurumun Özel Sağlık Şartlarını Taşımak",
+    "duzey": "Özel Şart",
+    "aciklama": "TCDD, DHMİ veya itfaiye gibi kurumların yönetmeliklerinde belirtilen özel sağlık kurulu raporu şartlarını sağlamayı ifade eder.",
+    "bolumler": [
+      "Tüm Bölümler"
+    ],
+    "ornekKadrolar": [
+      "ARFF Memuru",
+      "Makinist",
+      "Tren Teşkil Memuru",
+      "İtfaiye Eri"
+    ],
+    "muafiyetNotu": "Tam teşekküllü devlet hastanesinden alınacak sağlık kurulu raporu gerektirir.",
+    "sss": [
+      {
+        "soru": "7361 sağlık raporu başvuruda mı istenir?",
+        "cevap": "Genellikle yerleştirme/kazanma sonrası atama aşamasında istenir."
+      }
+    ]
   },
   {
     "kod": "7368",
     "baslik": "5188 Sayılı Kanun Gereği Özel Güvenlik Kimlik Kartı Sahibi Olmak",
     "duzey": "Özel Şart",
     "aciklama": "Geçerlilik süresi dolmamış silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmayı gerektiren özel şart kodudur.",
-    "bolumler": ["Tüm Bölümler (Kart Sahibi Adaylar)"],
-    "ornekKadrolar": ["Koruma ve Güvenlik Görevlisi"],
+    "bolumler": [
+      "Tüm Bölümler (Kart Sahibi Adaylar)"
+    ],
+    "ornekKadrolar": [
+      "Koruma ve Güvenlik Görevlisi"
+    ],
     "muafiyetNotu": "3366 mezunları dahil tüm adaylarda geçerli kimlik kartı aranır.",
-    "sss": [{ "soru": "7368 için kart süresinin dolmamış olması şart mı?", "cevap": "Evet, başvuru tarihi itibarıyla geçerli özel güvenlik kimlik kartı gereklidir." }]
+    "sss": [
+      {
+        "soru": "7368 için kart süresinin dolmamış olması şart mı?",
+        "cevap": "Evet, başvuru tarihi itibarıyla geçerli özel güvenlik kimlik kartı gereklidir."
+      }
+    ]
   }
 ]
