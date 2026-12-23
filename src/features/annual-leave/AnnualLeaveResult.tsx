@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import type { AnnualLeaveResult as Result } from "./types";
 import { formatTRY } from "@/lib/utils/format";
+import PdfExportButton from "@/components/PdfExportButton";
 
 /**
  * AnnualLeaveResult.tsx — Yıllık İzin Sonuç Ekranı (İki Katmanlı)
@@ -21,7 +22,8 @@ export default function AnnualLeaveResult({ result }: AnnualLeaveResultProps) {
 
   return (
     <div className="w-full flex flex-col gap-4">
-      {/* Özet Kartı — Brüt İzin Ücreti */}
+      <div id="annual-leave-pdf-content" className="w-full flex flex-col gap-4">
+        {/* Özet Kartı — Brüt İzin Ücreti */}
       <div className="bg-white border border-teal-200 rounded-xl p-5 sm:p-6 shadow-xs flex flex-col items-center text-center">
         <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E]">
           Kullanılmayan İzin Brüt Ücreti
@@ -109,6 +111,15 @@ export default function AnnualLeaveResult({ result }: AnnualLeaveResultProps) {
       <p className="text-xs text-slate-500 text-center italic">
         Bu sonuç bilgilendirme amaçlıdır. İşten çıkış sebebi, sözleşme koşulları ve hizmet kırılımlarına göre değişebilir.
       </p>
+      </div>
+
+      {/* PDF Rapor İndir */}
+      <div className="w-full flex justify-center pt-1">
+        <PdfExportButton
+          targetId="annual-leave-pdf-content"
+          fileName="HakkimNedir_Yillik_Izin_Raporu_2026.pdf"
+        />
+      </div>
     </div>
   );
 }

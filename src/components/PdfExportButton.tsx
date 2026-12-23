@@ -126,6 +126,22 @@ function isolateInlineStylesForHtml2Canvas(clonedDoc: Document, clonedElement: H
   // Tüm harici stylesheet ve gömülü <style> etiketlerini tamamen kaldır
   clonedDoc.querySelectorAll('link[rel="stylesheet"], style').forEach((node) => node.remove());
 
+  // PDF çıktısının en üstüne sade inline-stilli başlık şeridi ekle
+  const header = clonedDoc.createElement("div");
+  header.setAttribute(
+    "style",
+    "display: flex; justify-content: space-between; align-items: center; padding: 0 0 10px 0; margin: 0 0 16px 0; border-bottom: 1px solid #e2e8f0; font-family: Arial, sans-serif; font-size: 12px; color: #0f172a; background-color: #ffffff;"
+  );
+  const brand = clonedDoc.createElement("span");
+  brand.textContent = "hakkimnedir.com.tr";
+  brand.setAttribute("style", "font-weight: 700; color: #0B1F33;");
+  const dateEl = clonedDoc.createElement("span");
+  dateEl.textContent = new Date().toLocaleDateString("tr-TR");
+  dateEl.setAttribute("style", "color: #475569;");
+  header.appendChild(brand);
+  header.appendChild(dateEl);
+  clonedElement.insertBefore(header, clonedElement.firstChild);
+
   clonedDoc.documentElement.setAttribute(
     "style",
     "background-color: #ffffff; color: #0f172a; font-family: Arial, sans-serif;"
