@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-12-23T07:31:01.826Z",
+  "sonGuncelleme": "2026-12-23T09:00:18.580Z",
   "ilanlar": [
     {
       "id": "munzur-universitesi-rektorlugu-4-b-sozlesmeli-personel-alim-ilani",
@@ -725,9 +725,9 @@
       "bolumler": [
         "İşletme"
       ],
-      "detayMetni": "İşçi İlanları, — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI",
+      "detayMetni": "İşçi İlanları, — PERSONEL DAİRESİ BAŞKANLIĞI",
       "sartMaddeleri": [
-        "İşçi İlanları, — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI"
+        "İşçi İlanları, — PERSONEL DAİRESİ BAŞKANLIĞI"
       ],
       "kontenjan": 77,
       "kontenjanDagilimi": null,
@@ -742,7 +742,7 @@
       "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
       "kaynakUrl": "https://kariyerkapisi.gov.tr/isealim",
       "ozetSartlar": [
-        "İşçi İlanları, — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI"
+        "İşçi İlanları, — PERSONEL DAİRESİ BAŞKANLIĞI"
       ]
     },
     {
@@ -1440,9 +1440,9 @@
       "bolumler": [
         "İşletme"
       ],
-      "detayMetni": "Sözleşmeli Personel İlanları — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI",
+      "detayMetni": "Sözleşmeli Personel İlanları — PERSONEL DAİRESİ BAŞKANLIĞI",
       "sartMaddeleri": [
-        "Sözleşmeli Personel İlanları — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI"
+        "Sözleşmeli Personel İlanları — PERSONEL DAİRESİ BAŞKANLIĞI"
       ],
       "kontenjan": 3,
       "kontenjanDagilimi": null,
@@ -1457,7 +1457,7 @@
       "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
       "kaynakUrl": "https://kariyerkapisi.gov.tr/isealim",
       "ozetSartlar": [
-        "Sözleşmeli Personel İlanları — İNSAN KAYNAKLARI DAİRESİ BAŞKANLIĞI"
+        "Sözleşmeli Personel İlanları — PERSONEL DAİRESİ BAŞKANLIĞI"
       ]
     },
     {
@@ -1655,6 +1655,38 @@
       ]
     },
     {
+      "id": "balikesir-universitesi-2-sozlesmeli-personel-alacak",
+      "slug": "balikesir-universitesi-2-sozlesmeli-personel-alacak-ac027c",
+      "kurum": "Balıkesir Üniversitesi",
+      "kurumTuru": "Üniversite",
+      "baslik": "2 Sözleşmeli Personel Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 2,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-23",
+      "bitisTarihi": "2027-01-06",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-23",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "saglik-bakanligi-8939-surekli-isci-alacak",
       "slug": "saglik-bakanligi-8939-surekli-isci-alacak-saglik-bakanligi-8939-sure-0d6f18",
       "kurum": "Sağlık Bakanlığı 8939 Sürekli İşçi Alacak",
@@ -1719,38 +1751,6 @@
       ]
     },
     {
-      "id": "balikesir-universitesi-2-sozlesmeli-personel-alacak",
-      "slug": "balikesir-universitesi-2-sozlesmeli-personel-alacak-ac027c",
-      "kurum": "Balıkesir Üniversitesi",
-      "kurumTuru": "Üniversite",
-      "baslik": "2 Sözleşmeli Personel Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 2,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-23",
-      "bitisTarihi": "2027-01-06",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-23",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak",
       "slug": "vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak-vakiflar-genel-856fdd",
       "kurum": "Vakıflar Genel Müdürlüğü 8 Müfettiş Yardımcısı Alacak",
@@ -1805,6 +1805,38 @@
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-21",
       "bitisTarihi": "2026-12-25",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-21",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+      "slug": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak-e92cf1",
+      "kurum": "Devlet Arşivleri Başkanlığı",
+      "kurumTuru": "KİT / Başkanlık",
+      "baslik": "30 Sözleşmeli Personel Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 30,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-21",
+      "bitisTarihi": "2026-12-31",
       "durum": "aktif",
       "aktif": true,
       "ilkGorulmeTarihi": "2026-12-21",
@@ -2102,38 +2134,6 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
-      "slug": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak-e92cf1",
-      "kurum": "Devlet Arşivleri Başkanlığı",
-      "kurumTuru": "KİT / Başkanlık",
-      "baslik": "30 Sözleşmeli Personel Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 30,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-21",
-      "bitisTarihi": "2026-12-31",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-21",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -2595,38 +2595,6 @@
       ]
     },
     {
-      "id": "icisleri-bakanligisure-uzatim-ilani",
-      "slug": "icisleri-bakanligisure-uzatim-ilani-icisleri-bakanligisure-uzatim-il-c8164d",
-      "kurum": "İçişleri Bakanlığısüre Uzatım İlanı",
-      "kurumTuru": "Bakanlık",
-      "baslik": "İçişleri Bakanlığısüre Uzatım İlanı",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 1,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-14",
-      "bitisTarihi": "2026-12-24",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alacak",
       "slug": "turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alac-37d96f",
       "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 20 Alan Uzmanı Alacak",
@@ -2647,6 +2615,38 @@
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-14",
       "bitisTarihi": "2026-12-23",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "icisleri-bakanligisure-uzatim-ilani",
+      "slug": "icisleri-bakanligisure-uzatim-ilani-icisleri-bakanligisure-uzatim-il-c8164d",
+      "kurum": "İçişleri Bakanlığısüre Uzatım İlanı",
+      "kurumTuru": "Bakanlık",
+      "baslik": "İçişleri Bakanlığısüre Uzatım İlanı",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 1,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-14",
+      "bitisTarihi": "2026-12-24",
       "durum": "aktif",
       "aktif": true,
       "ilkGorulmeTarihi": "2026-12-18",
@@ -2789,40 +2789,6 @@
       ]
     },
     {
-      "id": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alacak",
-      "slug": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alaca-117985",
-      "kurum": "Nükleer Düzenleme Kurumu 7 Veri Hazırlama ve Kontrol İşletmeni Alacak",
-      "kurumTuru": "KİT / Başkanlık",
-      "baslik": "Nükleer Düzenleme Kurumu 7 Veri Hazırlama ve Kontrol İşletmeni Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [
-        "İşletme"
-      ],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 7,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-21",
-      "bitisTarihi": "2026-12-31",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "munzur-universitesi-10-sozlesmeli-personel-alacak",
       "slug": "munzur-universitesi-10-sozlesmeli-personel-alacak-1d590b",
       "kurum": "Munzur Üniversitesi",
@@ -2914,40 +2880,6 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak",
-      "slug": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-yardimc-cb7b97",
-      "kurum": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak",
-      "kurumTuru": "KİT / Başkanlık",
-      "baslik": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [
-        "İşletme"
-      ],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 3,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-08",
-      "bitisTarihi": "2027-01-08",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -3081,6 +3013,40 @@
       ]
     },
     {
+      "id": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alacak",
+      "slug": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alaca-117985",
+      "kurum": "Nükleer Düzenleme Kurumu 7 Veri Hazırlama ve Kontrol İşletmeni Alacak",
+      "kurumTuru": "KİT / Başkanlık",
+      "baslik": "Nükleer Düzenleme Kurumu 7 Veri Hazırlama ve Kontrol İşletmeni Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [
+        "İşletme"
+      ],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 7,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-21",
+      "bitisTarihi": "2026-12-31",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak",
       "slug": "gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak-gel-83d228",
       "kurum": "Gelir İdaresi Başkanlığı 40 Devlet Gelir Uzman Yardımcısı Alacak",
@@ -3172,6 +3138,40 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak",
+      "slug": "t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-yardimc-cb7b97",
+      "kurum": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak",
+      "kurumTuru": "KİT / Başkanlık",
+      "baslik": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [
+        "İşletme"
+      ],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 3,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-08",
+      "bitisTarihi": "2027-01-08",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -3401,11 +3401,11 @@
       ]
     },
     {
-      "id": "anadolu-universitesi-30-ogretim-uyesi-alacak",
-      "slug": "anadolu-universitesi-30-ogretim-uyesi-alacak-anadolu-universitesi-30-a7826e",
-      "kurum": "Anadolu Üniversitesi 30 Öğretim Üyesi Alacak",
+      "id": "agri-ibrahim-cecen-universitesi-1-ogretim-elemani-alacak",
+      "slug": "agri-ibrahim-cecen-universitesi-1-ogretim-elemani-alacak-agri-ibrahi-543e80",
+      "kurum": "Ağrı İbrahim Çeçen Üniversitesi 1 Öğretim Elemanı Alacak",
       "kurumTuru": "Üniversite",
-      "baslik": "Anadolu Üniversitesi 30 Öğretim Üyesi Alacak",
+      "baslik": "Ağrı İbrahim Çeçen Üniversitesi 1 Öğretim Elemanı Alacak",
       "istihdamTuru": "4/B Sözleşmeli",
       "ogrenimDuzeyi": "Karma",
       "kpssPuanTuru": "Belirtilmedi / İlan metninde",
@@ -3416,11 +3416,11 @@
       "sartMaddeleri": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ],
-      "kontenjan": 30,
+      "kontenjan": 1,
       "kontenjanDagilimi": null,
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-22",
-      "bitisTarihi": "2027-01-05",
+      "bitisTarihi": "2027-01-06",
       "durum": "aktif",
       "aktif": true,
       "ilkGorulmeTarihi": "2026-12-22",
@@ -3465,6 +3465,70 @@
       ]
     },
     {
+      "id": "anadolu-universitesi-30-ogretim-uyesi-alacak",
+      "slug": "anadolu-universitesi-30-ogretim-uyesi-alacak-anadolu-universitesi-30-a7826e",
+      "kurum": "Anadolu Üniversitesi 30 Öğretim Üyesi Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "Anadolu Üniversitesi 30 Öğretim Üyesi Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 30,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-22",
+      "bitisTarihi": "2027-01-05",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-22",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "mersin-universitesiiptal-ilani",
+      "slug": "mersin-universitesiiptal-ilani-mersin-universitesiiptal-ilani-034d85",
+      "kurum": "Mersin Üniversitesiiptal İlanı",
+      "kurumTuru": "Üniversite",
+      "baslik": "Mersin Üniversitesiiptal İlanı",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 1,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-22",
+      "bitisTarihi": "2026-12-29",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-22",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "gebze-teknik-universitesi-5-adet-ogretim-uyesi-alacak",
       "slug": "gebze-teknik-universitesi-5-adet-ogretim-uyesi-alacak-cbb283",
       "kurum": "Gebze Teknik Üniversitesi",
@@ -3492,38 +3556,6 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "agri-ibrahim-cecen-universitesi-1-ogretim-elemani-alacak",
-      "slug": "agri-ibrahim-cecen-universitesi-1-ogretim-elemani-alacak-agri-ibrahi-543e80",
-      "kurum": "Ağrı İbrahim Çeçen Üniversitesi 1 Öğretim Elemanı Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "Ağrı İbrahim Çeçen Üniversitesi 1 Öğretim Elemanı Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 1,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-22",
-      "bitisTarihi": "2027-01-06",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-22",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -3593,75 +3625,11 @@
       ]
     },
     {
-      "id": "mersin-universitesiiptal-ilani",
-      "slug": "mersin-universitesiiptal-ilani-mersin-universitesiiptal-ilani-034d85",
-      "kurum": "Mersin Üniversitesiiptal İlanı",
-      "kurumTuru": "Üniversite",
-      "baslik": "Mersin Üniversitesiiptal İlanı",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 1,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-22",
-      "bitisTarihi": "2026-12-29",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-22",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "izmir-demokrasi-universitesi-6-ogretim-uyesi-alacak",
       "slug": "izmir-demokrasi-universitesi-6-ogretim-uyesi-alacak-izmir-demokrasi-495fb2",
       "kurum": "İzmir Demokrasi Üniversitesi 6 Öğretim Üyesi Alacak",
       "kurumTuru": "Üniversite",
       "baslik": "İzmir Demokrasi Üniversitesi 6 Öğretim Üyesi Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 6,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-21",
-      "bitisTarihi": "2027-01-04",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-21",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "izmir-demokrasi-universitesi-6-ogretim-elemani-alacak",
-      "slug": "izmir-demokrasi-universitesi-6-ogretim-elemani-alacak-izmir-demokras-bc858b",
-      "kurum": "İzmir Demokrasi Üniversitesi 6 Öğretim Elemanı Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "İzmir Demokrasi Üniversitesi 6 Öğretim Elemanı Alacak",
       "istihdamTuru": "4/B Sözleşmeli",
       "ogrenimDuzeyi": "Karma",
       "kpssPuanTuru": "Belirtilmedi / İlan metninde",
@@ -3721,6 +3689,70 @@
       ]
     },
     {
+      "id": "necmettin-erbakan-universitesi-02-12-2026-tarih-ve-33448-sayili-resmi-gazete-yay",
+      "slug": "necmettin-erbakan-universitesi-02-12-2026-tarih-ve-33448-sayili-resm-756d7f",
+      "kurum": "Necmettin Erbakan Üniversitesi 02.12.2026 Tarih ve 33448 Sayılı Resmi Gazete Yayımlanan",
+      "kurumTuru": "Üniversite",
+      "baslik": "1 Adet Araştırma Görevlisi Kadrosunun İlan İptali",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 1,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-19",
+      "bitisTarihi": "2027-01-04",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-21",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "erzincan-binali-yildirim-universitesi-18-ogretim-uyesi-alacak",
+      "slug": "erzincan-binali-yildirim-universitesi-18-ogretim-uyesi-alacak-erzinc-a2f94a",
+      "kurum": "Erzincan Binali Yıldırım Üniversitesi 18 Öğretim Üyesi Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "Erzincan Binali Yıldırım Üniversitesi 18 Öğretim Üyesi Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 18,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-18",
+      "bitisTarihi": "2027-01-04",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "bursa-teknik-universitesi-1-ogretim-uyesi-alacak",
       "slug": "bursa-teknik-universitesi-1-ogretim-uyesi-alacak-bursa-teknik-univer-efa787",
       "kurum": "Bursa Teknik Üniversitesi 1 Öğretim Üyesi Alacak",
@@ -3753,11 +3785,11 @@
       ]
     },
     {
-      "id": "erzincan-binali-yildirim-universitesi-18-ogretim-uyesi-alacak",
-      "slug": "erzincan-binali-yildirim-universitesi-18-ogretim-uyesi-alacak-erzinc-a2f94a",
-      "kurum": "Erzincan Binali Yıldırım Üniversitesi 18 Öğretim Üyesi Alacak",
+      "id": "gaziantep-universitesi-40-ogretim-uyesi-alacak",
+      "slug": "gaziantep-universitesi-40-ogretim-uyesi-alacak-gaziantep-universites-dcce64",
+      "kurum": "Gaziantep Üniversitesi 40 Öğretim Üyesi Alacak",
       "kurumTuru": "Üniversite",
-      "baslik": "Erzincan Binali Yıldırım Üniversitesi 18 Öğretim Üyesi Alacak",
+      "baslik": "Gaziantep Üniversitesi 40 Öğretim Üyesi Alacak",
       "istihdamTuru": "4/B Sözleşmeli",
       "ogrenimDuzeyi": "Karma",
       "kpssPuanTuru": "Belirtilmedi / İlan metninde",
@@ -3768,7 +3800,7 @@
       "sartMaddeleri": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ],
-      "kontenjan": 18,
+      "kontenjan": 40,
       "kontenjanDagilimi": null,
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-18",
@@ -3817,6 +3849,38 @@
       ]
     },
     {
+      "id": "izmir-demokrasi-universitesi-6-ogretim-elemani-alacak",
+      "slug": "izmir-demokrasi-universitesi-6-ogretim-elemani-alacak-izmir-demokras-bc858b",
+      "kurum": "İzmir Demokrasi Üniversitesi 6 Öğretim Elemanı Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "İzmir Demokrasi Üniversitesi 6 Öğretim Elemanı Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 6,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-21",
+      "bitisTarihi": "2027-01-04",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-21",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "samsun-universitesi-8-ogretim-uyesi-alacak",
       "slug": "samsun-universitesi-8-ogretim-uyesi-alacak-samsun-universitesi-8-ogr-34546d",
       "kurum": "Samsun Üniversitesi 8 Öğretim Üyesi Alacak",
@@ -3849,38 +3913,6 @@
       ]
     },
     {
-      "id": "necmettin-erbakan-universitesi-02-12-2026-tarih-ve-33448-sayili-resmi-gazete-yay",
-      "slug": "necmettin-erbakan-universitesi-02-12-2026-tarih-ve-33448-sayili-resm-756d7f",
-      "kurum": "Necmettin Erbakan Üniversitesi 02.12.2026 Tarih ve 33448 Sayılı Resmi Gazete Yayımlanan",
-      "kurumTuru": "Üniversite",
-      "baslik": "1 Adet Araştırma Görevlisi Kadrosunun İlan İptali",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 1,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-19",
-      "bitisTarihi": "2027-01-04",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-21",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "samsun-universitesi-2-arastirma-gorevlisi-alacak",
       "slug": "samsun-universitesi-2-arastirma-gorevlisi-alacak-samsun-universitesi-8ffcbe",
       "kurum": "Samsun Üniversitesi 2 Araştırma Görevlisi Alacak",
@@ -3908,38 +3940,6 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "gaziantep-universitesi-40-ogretim-uyesi-alacak",
-      "slug": "gaziantep-universitesi-40-ogretim-uyesi-alacak-gaziantep-universites-dcce64",
-      "kurum": "Gaziantep Üniversitesi 40 Öğretim Üyesi Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "Gaziantep Üniversitesi 40 Öğretim Üyesi Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 40,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-18",
-      "bitisTarihi": "2027-01-04",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -4009,11 +4009,11 @@
       ]
     },
     {
-      "id": "bogazici-universitesi-2-ogretim-elemani-alacak",
-      "slug": "bogazici-universitesi-2-ogretim-elemani-alacak-bogazici-universitesi-caf2d5",
-      "kurum": "Boğaziçi Üniversitesi 2 Öğretim Elemanı Alacak",
+      "id": "bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alacak",
+      "slug": "bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alacak-bolu-ab-b1dff7",
+      "kurum": "Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alacak",
       "kurumTuru": "Üniversite",
-      "baslik": "Boğaziçi Üniversitesi 2 Öğretim Elemanı Alacak",
+      "baslik": "Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alacak",
       "istihdamTuru": "4/B Sözleşmeli",
       "ogrenimDuzeyi": "Karma",
       "kpssPuanTuru": "Belirtilmedi / İlan metninde",
@@ -4024,7 +4024,7 @@
       "sartMaddeleri": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ],
-      "kontenjan": 2,
+      "kontenjan": 64,
       "kontenjanDagilimi": null,
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-16",
@@ -4196,6 +4196,38 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "bogazici-universitesi-2-ogretim-elemani-alacak",
+      "slug": "bogazici-universitesi-2-ogretim-elemani-alacak-bogazici-universitesi-caf2d5",
+      "kurum": "Boğaziçi Üniversitesi 2 Öğretim Elemanı Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "Boğaziçi Üniversitesi 2 Öğretim Elemanı Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 2,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-16",
+      "bitisTarihi": "2026-12-30",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
@@ -4489,38 +4521,6 @@
       ]
     },
     {
-      "id": "bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alacak",
-      "slug": "bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alacak-bolu-ab-b1dff7",
-      "kurum": "Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 64,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-16",
-      "bitisTarihi": "2026-12-30",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-edildi",
       "slug": "aydin-adnan-menderes-universitesi-1-arastirma-gorevlisi-ilani-iptal-44e3c6",
       "kurum": "Aydın Adnan Menderes Üniversitesi 1 Araştırma Görevlisi İlanı İptal Edildi",
@@ -4617,38 +4617,6 @@
       ]
     },
     {
-      "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
-      "slug": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak-alanya-4712a6",
-      "kurum": "Alanya Alaaddin Keykubat Üniversitesi 16 Öğretim Üyesi Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "Alanya Alaaddin Keykubat Üniversitesi 16 Öğretim Üyesi Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 16,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-10",
-      "bitisTarihi": "2026-12-24",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
       "id": "ankara-haci-bayram-veli-universitesiiptal-ilani",
       "slug": "ankara-haci-bayram-veli-universitesiiptal-ilani-ankara-haci-bayram-v-b7d1e9",
       "kurum": "Ankara Hacı Bayram Veli Üniversitesiiptal İlanı",
@@ -4665,6 +4633,38 @@
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ],
       "kontenjan": 1,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-10",
+      "bitisTarihi": "2026-12-24",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
+      "id": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak",
+      "slug": "alanya-alaaddin-keykubat-universitesi-16-ogretim-uyesi-alacak-alanya-4712a6",
+      "kurum": "Alanya Alaaddin Keykubat Üniversitesi 16 Öğretim Üyesi Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "Alanya Alaaddin Keykubat Üniversitesi 16 Öğretim Üyesi Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 16,
       "kontenjanDagilimi": null,
       "sehir": "Türkiye Geneli",
       "baslangicTarihi": "2026-12-10",
@@ -4841,6 +4841,38 @@
       ]
     },
     {
+      "id": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak",
+      "slug": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak-ankara-a78a4f",
+      "kurum": "Ankara Hacı Bayram Veli Üniversitesi 20 Öğretim Üyesi Alacak",
+      "kurumTuru": "Üniversite",
+      "baslik": "Ankara Hacı Bayram Veli Üniversitesi 20 Öğretim Üyesi Alacak",
+      "istihdamTuru": "4/B Sözleşmeli",
+      "ogrenimDuzeyi": "Karma",
+      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
+      "tabanPuan": null,
+      "nitelikKodlari": [],
+      "bolumler": [],
+      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+      "sartMaddeleri": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ],
+      "kontenjan": 20,
+      "kontenjanDagilimi": null,
+      "sehir": "Türkiye Geneli",
+      "baslangicTarihi": "2026-12-09",
+      "bitisTarihi": "2026-12-23",
+      "durum": "aktif",
+      "aktif": true,
+      "ilkGorulmeTarihi": "2026-12-18",
+      "arsivlenmeTarihi": null,
+      "kaynak": "SBB Kamu İlan",
+      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
+      "ozetSartlar": [
+        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
+      ]
+    },
+    {
       "id": "bozkoy-belediye-baskanligi-1-zabita-memuru-alacak",
       "slug": "bozkoy-belediye-baskanligi-1-zabita-memuru-alacak-c15e85",
       "kurum": "Bozköy Belediye Başkanlığı",
@@ -4932,38 +4964,6 @@
       "kaynak": "SBB Kamu İlan",
       "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
       "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270125-4.htm",
-      "ozetSartlar": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ]
-    },
-    {
-      "id": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak",
-      "slug": "ankara-haci-bayram-veli-universitesi-20-ogretim-uyesi-alacak-ankara-a78a4f",
-      "kurum": "Ankara Hacı Bayram Veli Üniversitesi 20 Öğretim Üyesi Alacak",
-      "kurumTuru": "Üniversite",
-      "baslik": "Ankara Hacı Bayram Veli Üniversitesi 20 Öğretim Üyesi Alacak",
-      "istihdamTuru": "4/B Sözleşmeli",
-      "ogrenimDuzeyi": "Karma",
-      "kpssPuanTuru": "Belirtilmedi / İlan metninde",
-      "tabanPuan": null,
-      "nitelikKodlari": [],
-      "bolumler": [],
-      "detayMetni": "ARADIĞINIZ SAYFA BULUNAMADI. 404 İlanları başkanlığımız sayfasından takip ediniz T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
-      "sartMaddeleri": [
-        "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
-      ],
-      "kontenjan": 20,
-      "kontenjanDagilimi": null,
-      "sehir": "Türkiye Geneli",
-      "baslangicTarihi": "2026-12-09",
-      "bitisTarihi": "2026-12-23",
-      "durum": "aktif",
-      "aktif": true,
-      "ilkGorulmeTarihi": "2026-12-18",
-      "arsivlenmeTarihi": null,
-      "kaynak": "SBB Kamu İlan",
-      "basvuruUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
-      "kaynakUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm",
       "ozetSartlar": [
         "Karma düzeyi, Belirtilmedi / İlan metninde puan türü."
       ]
