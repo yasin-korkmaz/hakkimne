@@ -44,28 +44,19 @@ function toSafeColor(raw: string, fallback: string, ctx: CanvasRenderingContext2
 }
 
 /**
- * Klonlanan dokümandaki <style> etiketleri ile hedef ve alt elementlerin
- * html2canvas'ın ayrıştıramadığı modern CSS renklerini güvenli değerlere dönüştürür.
+ * Klonlanan dokümandaki tüm <link rel="stylesheet"> ve <style> etiketlerini kaldırır;
+ * hedef element ile alt elementlerini Tailwind sınıflarından arındırıp güvenli inline
+ * HEX/RGB stillerle yeniden biçimlendirir. Böylece html2canvas Tailwind v4 CSS'teki
+ * lab()/oklch()/color() fonksiyonlarını hiç ayrıştırmaz.
  */
-function sanitizeColorsForHtml2Canvas(clonedDoc: Document, clonedElement: HTMLElement): void {
+function isolateInlineStylesForHtml2Canvas(clonedDoc: Document, clonedElement: HTMLElement): void {
   const probe = clonedDoc.createElement("canvas");
   probe.width = 1;
   probe.height = 1;
   const ctx = probe.getContext("2d");
-
-  clonedDoc.querySelectorAll("style").forEach((styleEl) => {
-    const css = styleEl.textContent || "";
-    if (!UNSUPPORTED_COLOR_RE.test(css)) return;
-    UNSUPPORTED_COLOR_RE.lastIndex = 0;
-    styleEl.textContent = css.replace(UNSUPPORTED_COLOR_RE, (match) =>
-      toSafeColor(match, "#0f172a", ctx)
-    );
-  });
-
   const view = clonedDoc.defaultView;
-  if (!view) return;
 
-  const colorProps: Array<{ prop: string; fallback: string }> = [
+  const safeColorProps: Array<{ prop: string; fallback: string }> = [
     { prop: "color", fallback: "#0f172a" },
     { prop: "background-color", fallback: "#ffffff" },
     { prop: "border-top-color", fallback: "#e2e8f0" },
@@ -79,32 +70,70 @@ function sanitizeColorsForHtml2Canvas(clonedDoc: Document, clonedElement: HTMLEl
   ];
 
   const targets: HTMLElement[] = [
-    clonedDoc.documentElement,
-    clonedDoc.body,
     clonedElement,
     ...Array.from(clonedElement.querySelectorAll<HTMLElement>("*")),
   ];
 
-  for (const el of targets) {
-    const computed = view.getComputedStyle(el);
-    for (const { prop, fallback } of colorProps) {
-      const value = computed.getPropertyValue(prop);
-      if (value && UNSUPPORTED_COLOR_RE.test(value)) {
-        UNSUPPORTED_COLOR_RE.lastIndex = 0;
-        el.style.setProperty(prop, toSafeColor(value, fallback, ctx), "important");
+  // Stil etiketleri silinmeden önce güvenli inline stilleri elementlere kilitle
+  if (view) {
+    for (const el of targets) {
+      const computed = view.getComputedStyle(el);
+      const inline: string[] = [
+        `display: ${computed.display}`,
+        `font-family: Arial, sans-serif`,
+        `font-size: ${computed.fontSize}`,
+        `font-weight: ${computed.fontWeight}`,
+        `line-height: ${computed.lineHeight}`,
+        `text-align: ${computed.textAlign}`,
+        `padding: ${computed.padding}`,
+        `margin: ${computed.margin}`,
+        `border-width: ${computed.borderWidth}`,
+        `border-style: ${computed.borderStyle}`,
+        `border-radius: ${computed.borderRadius}`,
+        `box-sizing: border-box`,
+        `box-shadow: none`,
+        `text-shadow: none`,
+        `outline: none`,
+      ];
+
+      if (computed.display === "flex" || computed.display === "inline-flex") {
+        inline.push(
+          `flex-direction: ${computed.flexDirection}`,
+          `justify-content: ${computed.justifyContent}`,
+          `align-items: ${computed.alignItems}`,
+          `gap: ${computed.gap}`
+        );
       }
-    }
-    const boxShadow = computed.getPropertyValue("box-shadow");
-    if (boxShadow && UNSUPPORTED_COLOR_RE.test(boxShadow)) {
-      UNSUPPORTED_COLOR_RE.lastIndex = 0;
-      el.style.setProperty("box-shadow", "none", "important");
-    }
-    const textShadow = computed.getPropertyValue("text-shadow");
-    if (textShadow && UNSUPPORTED_COLOR_RE.test(textShadow)) {
-      UNSUPPORTED_COLOR_RE.lastIndex = 0;
-      el.style.setProperty("text-shadow", "none", "important");
+
+      if (computed.backgroundImage && !UNSUPPORTED_COLOR_RE.test(computed.backgroundImage)) {
+        UNSUPPORTED_COLOR_RE.lastIndex = 0;
+        inline.push(`background-image: ${computed.backgroundImage}`);
+      } else {
+        UNSUPPORTED_COLOR_RE.lastIndex = 0;
+        inline.push(`background-image: none`);
+      }
+
+      for (const { prop, fallback } of safeColorProps) {
+        const value = computed.getPropertyValue(prop);
+        inline.push(`${prop}: ${toSafeColor(value, fallback, ctx)}`);
+      }
+
+      el.setAttribute("style", inline.join("; "));
+      el.removeAttribute("class");
     }
   }
+
+  // Tüm harici stylesheet ve gömülü <style> etiketlerini tamamen kaldır
+  clonedDoc.querySelectorAll('link[rel="stylesheet"], style').forEach((node) => node.remove());
+
+  clonedDoc.documentElement.setAttribute(
+    "style",
+    "background-color: #ffffff; color: #0f172a; font-family: Arial, sans-serif;"
+  );
+  clonedDoc.body.setAttribute(
+    "style",
+    "background-color: #ffffff; color: #0f172a; font-family: Arial, sans-serif; margin: 0; padding: 0;"
+  );
 }
 
 export default function PdfExportButton({
@@ -140,7 +169,7 @@ export default function PdfExportButton({
         logging: false,
         backgroundColor: "#ffffff",
         onclone: (clonedDoc, clonedElement) => {
-          sanitizeColorsForHtml2Canvas(clonedDoc, clonedElement);
+          isolateInlineStylesForHtml2Canvas(clonedDoc, clonedElement);
         },
       });
 
