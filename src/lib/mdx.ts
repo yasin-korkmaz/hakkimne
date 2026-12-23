@@ -39,7 +39,7 @@ const CONTENT_DIR = path.join(process.cwd(), "content", "rehber");
  * Klasör yoksa hata fırlatmaz, boş dizi döner.
  * Yasal Dayanak: 4857 sayılı Kanun ve 1475 sayılı Kanun md. 14 bilgilendirme arşivi.
  */
-export function getAllPosts(): Post[] {
+export function getAllPosts(now: Date = new Date()): Post[] {
   try {
     if (!fs.existsSync(CONTENT_DIR)) {
       return [];
@@ -49,12 +49,19 @@ export function getAllPosts(): Post[] {
     const mdxFiles = fileNames.filter((file) => /\.mdx?$/.test(file));
 
     const posts: Post[] = [];
+    const nowMs = now.getTime();
 
     for (const fileName of mdxFiles) {
       const slug = fileName.replace(/\.mdx?$/, "");
       const fullPath = path.join(CONTENT_DIR, fileName);
       const fileContents = fs.readFileSync(fullPath, "utf-8");
       const { data, content } = matter(fileContents);
+
+      const dateStr = (data.publishedAt as string) || (data.date as string) || "";
+      const publishedMs = Date.parse(dateStr);
+      if (dateStr && !Number.isNaN(publishedMs) && publishedMs > nowMs) {
+        continue;
+      }
 
       posts.push({
         slug,
@@ -87,7 +94,7 @@ export function getAllPosts(): Post[] {
  * frontmatter ve ham markdown içeriğini döndürür; bulamazsa null döner.
  * Yasal Dayanak: 4857 sayılı Kanun md. 24 ve 1475 sayılı Kanun md. 14 rehber detayları.
  */
-export function getPostBySlug(slug: string): Post | null {
+export function getPostBySlug(slug: string, now: Date = new Date()): Post | null {
   try {
     if (!fs.existsSync(CONTENT_DIR)) {
       return null;
@@ -110,6 +117,12 @@ export function getPostBySlug(slug: string): Post | null {
 
     const fileContents = fs.readFileSync(targetPath, "utf-8");
     const { data, content } = matter(fileContents);
+
+    const dateStr = (data.publishedAt as string) || (data.date as string) || "";
+    const publishedMs = Date.parse(dateStr);
+    if (dateStr && !Number.isNaN(publishedMs) && publishedMs > now.getTime()) {
+      return null;
+    }
 
     return {
       slug: cleanSlug,

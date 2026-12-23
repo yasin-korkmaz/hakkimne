@@ -2,6 +2,7 @@ name: Zamanlanmış Cloudflare Build
 
 on:
   schedule:
+    - cron: "0 5 23 12 *"
     - cron: "0 6 * * *"
   workflow_dispatch:
 
