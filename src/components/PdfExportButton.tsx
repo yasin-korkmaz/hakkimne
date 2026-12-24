@@ -49,7 +49,11 @@ function toSafeColor(raw: string, fallback: string, ctx: CanvasRenderingContext2
  * HEX/RGB stillerle yeniden biçimlendirir. Böylece html2canvas Tailwind v4 CSS'teki
  * lab()/oklch()/color() fonksiyonlarını hiç ayrıştırmaz.
  */
-function isolateInlineStylesForHtml2Canvas(clonedDoc: Document, clonedElement: HTMLElement): void {
+function isolateInlineStylesForHtml2Canvas(
+  clonedDoc: Document,
+  clonedElement: HTMLElement,
+  logoDataUrl: string | null
+): void {
   const probe = clonedDoc.createElement("canvas");
   probe.width = 1;
   probe.height = 1;
@@ -133,7 +137,7 @@ function isolateInlineStylesForHtml2Canvas(clonedDoc: Document, clonedElement: H
     "padding: 0 0 10px 0; margin: 0 0 16px 0; border-bottom: 1px solid #e2e8f0; text-align: center; background-color: #ffffff;"
   );
   const logoImg = clonedDoc.createElement("img");
-  logoImg.setAttribute("src", "/logo-icon.png");
+  logoImg.setAttribute("src", logoDataUrl || "/logo-icon.png");
   logoImg.setAttribute("alt", "hakkimnedir.com.tr");
   logoImg.setAttribute(
     "style",
@@ -197,14 +201,21 @@ export default function PdfExportButton({
         return;
       }
 
-      // Logonun önbelleğe alındığından emin ol (html2canvas görseli düzgün yakalasın)
-      await new Promise<void>((resolve) => {
-        const img = new Image();
-        img.crossOrigin = "anonymous";
-        img.onload = () => resolve();
-        img.onerror = () => resolve();
-        img.src = "/logo-icon.png";
-      });
+      // Logoyu base64 data URL'ye çevir (html2canvas klonunda anında render edilsin)
+      const logoDataUrl = await fetch("/logo-icon.png")
+        .then((res) => (res.ok ? res.blob() : null))
+        .then(
+          (blob) =>
+            new Promise<string | null>((resolve) => {
+              if (!blob) return resolve(null);
+              const reader = new FileReader();
+              reader.onloadend = () =>
+                resolve(typeof reader.result === "string" ? reader.result : null);
+              reader.onerror = () => resolve(null);
+              reader.readAsDataURL(blob);
+            })
+        )
+        .catch(() => null);
 
       // Elementi yüksek çözünürlüklü canvas'a çevir (lab/oklch renklerini onclone ile temizle)
       const canvas = await html2canvas(element, {
@@ -213,7 +224,7 @@ export default function PdfExportButton({
         logging: false,
         backgroundColor: "#ffffff",
         onclone: (clonedDoc, clonedElement) => {
-          isolateInlineStylesForHtml2Canvas(clonedDoc, clonedElement);
+          isolateInlineStylesForHtml2Canvas(clonedDoc, clonedElement, logoDataUrl);
         },
       });
 

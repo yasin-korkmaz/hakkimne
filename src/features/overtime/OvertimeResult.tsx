@@ -61,15 +61,18 @@ export default function OvertimeResultView({
           <span className="text-lg sm:text-xl font-extrabold text-slate-800">{extraHours25} saat</span>
           <span className="text-xs text-slate-400">{formatTRY(grossPay25)}</span>
         </div>
-        <div className="bg-blue-600 border border-blue-600 rounded-xl p-4 shadow-xs text-center flex flex-col gap-1">
-          <span className="text-xs text-white/80 font-medium">%50 Zamlı Süre (md. 41/2)</span>
-          <span className="text-lg sm:text-xl font-extrabold text-white">{extraHours50} saat</span>
-          <span className="text-xs text-white/90 font-medium">{formatTRY(grossPay50)}</span>
+        <div
+          className="bg-blue-600 border border-blue-600 rounded-xl p-4 shadow-xs text-center flex flex-col gap-1"
+          style={{ backgroundColor: "#2563eb", borderColor: "#2563eb", color: "#ffffff" }}
+        >
+          <span className="text-xs text-white/80 font-medium" style={{ color: "#dbeafe" }}>%50 Zamlı Süre (md. 41/2)</span>
+          <span className="text-lg sm:text-xl font-extrabold text-white" style={{ color: "#ffffff" }}>{extraHours50} saat</span>
+          <span className="text-xs text-white/90 font-medium" style={{ color: "#eff6ff" }}>{formatTRY(grossPay50)}</span>
         </div>
       </div>
 
       {/* 3. Ayrıntılı Fiş Toggle Butonu */}
-      <div className="w-full flex justify-center pt-1">
+      <div className="w-full flex justify-center pt-1" data-html2canvas-ignore="true">
         <button
           type="button"
           onClick={() => setShowDetails((prev) => !prev)}
