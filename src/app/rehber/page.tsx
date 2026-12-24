@@ -68,8 +68,8 @@ export default function RehberPage() {
                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-[#1769E0] border border-blue-100">
                       {post.frontmatter.category || "Rehber"}
                     </span>
-                    <time dateTime={post.frontmatter.date} className="text-xs text-slate-400 font-medium">
-                      {post.frontmatter.date}
+                    <time dateTime={post.frontmatter.date} className="text-xs text-slate-400 font-medium whitespace-nowrap">
+                      {post.frontmatter.date?.slice(0, 10)}
                     </time>
                   </div>
                   <h2 className="text-lg font-bold text-slate-900 group-hover:text-[#1769E0] transition-colors leading-snug mb-2">
