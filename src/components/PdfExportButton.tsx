@@ -126,21 +126,40 @@ function isolateInlineStylesForHtml2Canvas(clonedDoc: Document, clonedElement: H
   // Tüm harici stylesheet ve gömülü <style> etiketlerini tamamen kaldır
   clonedDoc.querySelectorAll('link[rel="stylesheet"], style').forEach((node) => node.remove());
 
-  // PDF çıktısının en üstüne sade inline-stilli başlık şeridi ekle
+  // PDF çıktısının en üstüne ortalanmış logo ve ince ayırıcı çizgi ekle
   const header = clonedDoc.createElement("div");
   header.setAttribute(
     "style",
-    "display: flex; justify-content: space-between; align-items: center; padding: 0 0 10px 0; margin: 0 0 16px 0; border-bottom: 1px solid #e2e8f0; font-family: Arial, sans-serif; font-size: 12px; color: #0f172a; background-color: #ffffff;"
+    "padding: 0 0 10px 0; margin: 0 0 16px 0; border-bottom: 1px solid #e2e8f0; text-align: center; background-color: #ffffff;"
+  );
+  const logoImg = clonedDoc.createElement("img");
+  logoImg.setAttribute("src", "/logo-icon.png");
+  logoImg.setAttribute("alt", "hakkimnedir.com.tr");
+  logoImg.setAttribute(
+    "style",
+    "height: 44px; width: auto; object-fit: contain; display: block; margin: 0 auto 12px auto;"
+  );
+  header.appendChild(logoImg);
+  clonedElement.insertBefore(header, clonedElement.firstChild);
+
+  // PDF çıktısının en altına ortalanmış site adı ve sağ altta oluşturma tarihi ekle
+  const footer = clonedDoc.createElement("div");
+  footer.setAttribute(
+    "style",
+    "position: relative; padding: 10px 0 0 0; margin: 16px 0 0 0; border-top: 1px solid #e2e8f0; text-align: center; font-family: Arial, sans-serif; font-size: 11px; color: #64748b; background-color: #ffffff;"
   );
   const brand = clonedDoc.createElement("span");
   brand.textContent = "hakkimnedir.com.tr";
-  brand.setAttribute("style", "font-weight: 700; color: #0B1F33;");
+  brand.setAttribute("style", "color: #64748b; font-size: 11px; font-weight: 600;");
   const dateEl = clonedDoc.createElement("span");
   dateEl.textContent = new Date().toLocaleDateString("tr-TR");
-  dateEl.setAttribute("style", "color: #475569;");
-  header.appendChild(brand);
-  header.appendChild(dateEl);
-  clonedElement.insertBefore(header, clonedElement.firstChild);
+  dateEl.setAttribute(
+    "style",
+    "position: absolute; right: 0; top: 10px; color: #94a3b8; font-size: 10px;"
+  );
+  footer.appendChild(brand);
+  footer.appendChild(dateEl);
+  clonedElement.appendChild(footer);
 
   clonedDoc.documentElement.setAttribute(
     "style",
@@ -177,6 +196,15 @@ export default function PdfExportButton({
         console.warn("PDF dışa aktarımı için hedef element bulunamadı:", targetId);
         return;
       }
+
+      // Logonun önbelleğe alındığından emin ol (html2canvas görseli düzgün yakalasın)
+      await new Promise<void>((resolve) => {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload = () => resolve();
+        img.onerror = () => resolve();
+        img.src = "/logo-icon.png";
+      });
 
       // Elementi yüksek çözünürlüklü canvas'a çevir (lab/oklch renklerini onclone ile temizle)
       const canvas = await html2canvas(element, {
